@@ -91,6 +91,18 @@
         "web_sha256": "374dd6f94ed1964792348b58a870d8b04112b771edb70e0d3a8b9b7d47901378",
         "branch_id": "b-7-cars-arret-plage-a65414a056"
       }
+    ],
+    "claude/project-thread-9tbu2o": [
+      {
+        "tag": "snapshot-b-claude-project-thread-9tbu2o-7a1c7310cb-5f786d9d7229",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-9tbu2o-7a1c7310cb-5f786d9d7229/manifest.json",
+        "content_version": 9,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-28T22:29:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-9tbu2o-7a1c7310cb-5f786d9d7229/TinyWorld-web.zip",
+        "web_sha256": "b0449a61cac782e1c66054bb8065adb2f6e2ff872f56d9d8c226345420486b26",
+        "branch_id": "b-claude-project-thread-9tbu2o-7a1c7310cb"
+      }
     ]
   }
 }
