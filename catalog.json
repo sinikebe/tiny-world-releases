@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "branches": {
+    "main": [
+      {
+        "tag": "v0.1.0+2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.1.0%2B2/manifest.json",
+        "content_version": 2,
+        "version_name": "0.1.0",
+        "released_at": "2026-12-28T18:53:13Z"
+      }
+    ]
+  }
+}
