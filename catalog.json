@@ -81,28 +81,6 @@
         "web_sha256": "374dd6f94ed1964792348b58a870d8b04112b771edb70e0d3a8b9b7d47901378",
         "branch_id": "b-7-cars-arret-plage-a65414a056"
       }
-    ],
-    "claude/project-thread-t32s19": [
-      {
-        "tag": "snapshot-b-claude-project-thread-t32s19-75ee020323-ea6265806b75",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-ea6265806b75/manifest.json",
-        "content_version": 12,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-28T22:20:22Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-ea6265806b75/TinyWorld-web.zip",
-        "web_sha256": "2c1ca684397c877e08778ba48ebe0819bfbdf902217702fe7782a79b0c2d345d",
-        "branch_id": "b-claude-project-thread-t32s19-75ee020323"
-      },
-      {
-        "tag": "snapshot-b-claude-project-thread-t32s19-75ee020323-9619be642e78",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-9619be642e78/manifest.json",
-        "content_version": 11,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-28T22:12:57Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-9619be642e78/TinyWorld-web.zip",
-        "web_sha256": "bd7882f35484409d6763c23d1c69af07867a34d0c32181c2f06a3ce97f4c11ed",
-        "branch_id": "b-claude-project-thread-t32s19-75ee020323"
-      }
     ]
   }
 }
