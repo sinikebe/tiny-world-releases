@@ -19,13 +19,6 @@
         "released_at": "2026-12-28T19:36:55Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B3/TinyWorld-web.zip",
         "web_sha256": "ba365d32e9b1afb253d874a1b12eb3b98ed35f3840c60e7e01d71a59e8146bbc"
-      },
-      {
-        "tag": "v0.1.0+2",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.1.0%2B2/manifest.json",
-        "content_version": 2,
-        "version_name": "0.1.0",
-        "released_at": "2026-12-28T18:53:13Z"
       }
     ],
     "docs/agents-workflow": [
