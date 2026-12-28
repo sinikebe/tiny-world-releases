@@ -84,6 +84,16 @@
     ],
     "claude/project-thread-t32s19": [
       {
+        "tag": "snapshot-b-claude-project-thread-t32s19-75ee020323-ea6265806b75",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-ea6265806b75/manifest.json",
+        "content_version": 12,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-28T22:20:22Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-ea6265806b75/TinyWorld-web.zip",
+        "web_sha256": "2c1ca684397c877e08778ba48ebe0819bfbdf902217702fe7782a79b0c2d345d",
+        "branch_id": "b-claude-project-thread-t32s19-75ee020323"
+      },
+      {
         "tag": "snapshot-b-claude-project-thread-t32s19-75ee020323-9619be642e78",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-t32s19-75ee020323-9619be642e78/manifest.json",
         "content_version": 11,
