@@ -32,6 +32,16 @@
     ],
     "7-cars-arret-plage": [
       {
+        "tag": "snapshot-b-7-cars-arret-plage-a65414a056-8c264aa40829",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-7-cars-arret-plage-a65414a056-8c264aa40829/manifest.json",
+        "content_version": 8,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-28T21:24:52Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-7-cars-arret-plage-a65414a056-8c264aa40829/TinyWorld-web.zip",
+        "web_sha256": "47fc3a0d04a7b9e5347c6e222b170708370d10f170946493fcc4ca6ae19fd69e",
+        "branch_id": "b-7-cars-arret-plage-a65414a056"
+      },
+      {
         "tag": "snapshot-b-7-cars-arret-plage-a65414a056-b0c48a842ee0",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-7-cars-arret-plage-a65414a056-b0c48a842ee0/manifest.json",
         "content_version": 7,
