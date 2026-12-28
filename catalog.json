@@ -27,6 +27,18 @@
         "version_name": "0.1.0",
         "released_at": "2026-12-28T18:53:13Z"
       }
+    ],
+    "docs/agents-workflow": [
+      {
+        "tag": "snapshot-b-docs-agents-workflow-6867ef0afe-a0995aa284f1",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-docs-agents-workflow-6867ef0afe-a0995aa284f1/manifest.json",
+        "content_version": 7,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-28T19:44:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-docs-agents-workflow-6867ef0afe-a0995aa284f1/TinyWorld-web.zip",
+        "web_sha256": "cd24d1d72240988639d2f1b81eee9ad8cee54fcdd5d79597ef9d263a05f4d863",
+        "branch_id": "b-docs-agents-workflow-6867ef0afe"
+      }
     ]
   }
 }
