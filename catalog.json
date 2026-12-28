@@ -9,6 +9,18 @@
         "version_name": "0.1.0",
         "released_at": "2026-12-28T18:53:13Z"
       }
+    ],
+    "feature-branch-builds-web": [
+      {
+        "tag": "snapshot-b-feature-branch-builds-web-06b6e914ca-4ee05c52de53",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-feature-branch-builds-web-06b6e914ca-4ee05c52de53/manifest.json",
+        "content_version": 5,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-28T19:32:23Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-feature-branch-builds-web-06b6e914ca-4ee05c52de53/TinyWorld-web.zip",
+        "web_sha256": "453194dcf71f0ec72b92b06e0b70dbb8a4c4f1b6e9b6db464fb385ba213aef8b",
+        "branch_id": "b-feature-branch-builds-web-06b6e914ca"
+      }
     ]
   }
 }
