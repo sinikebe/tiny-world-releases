@@ -18,18 +18,6 @@
         "version_name": "0.1.0",
         "released_at": "2026-12-28T18:53:13Z"
       }
-    ],
-    "fix-merged-branch-cleanup": [
-      {
-        "tag": "snapshot-b-fix-merged-branch-cleanup-263b7c5582-15cc12ebc489",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-fix-merged-branch-cleanup-263b7c5582-15cc12ebc489/manifest.json",
-        "content_version": 4,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-28T19:38:41Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-fix-merged-branch-cleanup-263b7c5582-15cc12ebc489/TinyWorld-web.zip",
-        "web_sha256": "f6e1146cd2a7353d39c0386494516abe1baba4e4970f0506ac8669b96b2aedc3",
-        "branch_id": "b-fix-merged-branch-cleanup-263b7c5582"
-      }
     ]
   }
 }
