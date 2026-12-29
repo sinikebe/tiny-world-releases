@@ -165,28 +165,6 @@
         "branch_id": "b-creer-et-personnaliser-les-perso-ae8ffa29e4"
       }
     ],
-    "6-generation-personnages": [
-      {
-        "tag": "snapshot-b-6-generation-personnages-07c4b801fe-bd49e57659f8",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-bd49e57659f8/manifest.json",
-        "content_version": 63,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T03:05:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-bd49e57659f8/TinyWorld-web.zip",
-        "web_sha256": "947758275c51decc9cd1eae520e83527f2b5ee7dd68316ebce52b640ecebe837",
-        "branch_id": "b-6-generation-personnages-07c4b801fe"
-      },
-      {
-        "tag": "snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713/manifest.json",
-        "content_version": 62,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T02:54:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713/TinyWorld-web.zip",
-        "web_sha256": "7bf41a0985a63a12ac67ff1db3c8b7536c8aede3c69abe3871b4db4890604030",
-        "branch_id": "b-6-generation-personnages-07c4b801fe"
-      }
-    ],
     "selecteur-de-vitesse": [
       {
         "tag": "snapshot-b-selecteur-de-vitesse-a9008f5261-339a95d2be46",
