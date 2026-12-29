@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import shutil
 from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
 from zipfile import ZipFile
@@ -88,6 +89,58 @@ def add_build_link(game: Path, site: Path, branch: str, tag: str) -> None:
     index.write_text(contents, encoding="utf-8")
 
 
+def share_engine(game: Path, site: Path) -> int:
+    """Keep one copy of each Godot engine while each build keeps its own pack."""
+    index = game / "index.html"
+    wasm = game / "index.wasm"
+    javascript = game / "index.js"
+    if not wasm.is_file() or not javascript.is_file():
+        return 0
+    contents = index.read_text(encoding="utf-8")
+    match = re.search(
+        r"(?m)^(?P<prefix>[ \t]*const GODOT_CONFIG = )(?P<config>\{[^\n]*\})(?P<suffix>;[ \t]*)$",
+        contents,
+    )
+    if not match:
+        return 0
+    config = json.loads(match["config"])
+    sizes = config.get("fileSizes")
+    if config.get("executable") != "index" or not isinstance(sizes, dict) or "index.wasm" not in sizes:
+        return 0
+    shared = [wasm]
+    for name in ("index.audio.worklet.js", "index.audio.position.worklet.js", "index.side.wasm"):
+        worklet = game / name
+        if worklet.is_file():
+            shared.append(worklet)
+    digest = hashlib.sha256()
+    for source in [javascript, *shared]:
+        digest.update(source.name.encode("utf-8"))
+        with source.open("rb") as file:
+            while chunk := file.read(1024 * 1024):
+                digest.update(chunk)
+    engine = site / "engines" / digest.hexdigest()
+    saved = sum(source.stat().st_size for source in shared) if engine.exists() else 0
+    engine.mkdir(parents=True, exist_ok=True)
+    # Emscripten can resolve a worker script relative to its WASM base path.
+    engine_javascript = engine / "index.js"
+    if not engine_javascript.exists():
+        shutil.copy2(javascript, engine_javascript)
+    for source in shared:
+        destination = engine / source.name
+        if destination.exists():
+            source.unlink()
+        else:
+            shutil.move(source, destination)
+    executable = os.path.relpath(engine / "index", game).replace(os.sep, "/")
+    config["executable"] = executable
+    config["mainPack"] = "index.pck"
+    sizes[executable + ".wasm"] = sizes.pop("index.wasm")
+    contents = (contents[:match.start()] + match["prefix"] + json.dumps(config, separators=(",", ":"))
+                + match["suffix"] + contents[match.end():])
+    index.write_text(contents, encoding="utf-8")
+    return saved
+
+
 def page(body: str, title: str) -> str:
     return ("<!doctype html><html lang='fr'><meta charset='utf-8'>"
             "<meta name='viewport' content='width=device-width, initial-scale=1'>"
@@ -144,7 +197,7 @@ def build(catalog_path: Path, output: Path, repo: str) -> None:
             archive = output.parent / f"web-{len(groups)}-{number}.zip"
             try:
                 download_web(entry, repo, archive)
-                size += extract_web(archive, location)
+                size += extract_web(archive, location) - share_engine(location, output)
                 if size > MAX_SITE_SIZE:
                     raise ValueError("Web builds exceed the Pages site size limit")
                 add_build_link(location, output, branch, tag)
