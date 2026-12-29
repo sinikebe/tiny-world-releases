@@ -474,18 +474,6 @@
         "web_sha256": "4eb524982da14b2c42e68d312d680072e209072536f80a5668a4d5049c645cde",
         "branch_id": "b-53-cabriolets-e90d5c0902"
       }
-    ],
-    "tous-les-jobs-worker": [
-      {
-        "tag": "snapshot-b-tous-les-jobs-worker-3c105e96bd-dfaada62c156",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tous-les-jobs-worker-3c105e96bd-dfaada62c156/manifest.json",
-        "content_version": 128,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T14:43:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tous-les-jobs-worker-3c105e96bd-dfaada62c156/TinyWorld-web.zip",
-        "web_sha256": "34a1d4e9168e3faf11ec7c07b5f5c9270d14a84fc64d7d20e9d3d410620364ce",
-        "branch_id": "b-tous-les-jobs-worker-3c105e96bd"
-      }
     ]
   }
 }
