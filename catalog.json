@@ -59,18 +59,6 @@
         "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
-    ],
-    "14-choisir-build-web": [
-      {
-        "tag": "snapshot-b-14-choisir-build-web-ba0aec987f-5e0cbe713583",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-14-choisir-build-web-ba0aec987f-5e0cbe713583/manifest.json",
-        "content_version": 42,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T00:55:39Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-14-choisir-build-web-ba0aec987f-5e0cbe713583/TinyWorld-web.zip",
-        "web_sha256": "afec283140a493a8fbdd8093aac6a84fd98514778c661e0384e90d452fd259cc",
-        "branch_id": "b-14-choisir-build-web-ba0aec987f"
-      }
     ]
   }
 }
