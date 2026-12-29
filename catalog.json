@@ -334,6 +334,18 @@
         "web_sha256": "254d3ad50b7b1fabe5b2b43d9ffd3a503fd654e46c1da2d285ef69447f772974",
         "branch_id": "b-paris-montmartre-fab0e6ada8"
       }
+    ],
+    "hud-sans-superposition": [
+      {
+        "tag": "snapshot-b-hud-sans-superposition-436772f19b-b5eff22735d8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-hud-sans-superposition-436772f19b-b5eff22735d8/manifest.json",
+        "content_version": 167,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T17:33:12Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-hud-sans-superposition-436772f19b-b5eff22735d8/TinyWorld-web.zip",
+        "web_sha256": "6c4e7371e720a510f8881d3b6fd5cb1f99b505d8b4380d1e249f98845ee01ab0",
+        "branch_id": "b-hud-sans-superposition-436772f19b"
+      }
     ]
   }
 }
