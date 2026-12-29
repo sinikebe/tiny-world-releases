@@ -226,6 +226,18 @@
         "web_sha256": "8271f27b68e552275f9a482c4cf24950996072a9fc609232d171a57d6b4fbd1e",
         "branch_id": "b-9-besoins-hud-sims-dd6a0b4a47"
       }
+    ],
+    "relier-les-villes-en-voiture": [
+      {
+        "tag": "snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-f5f7f854b5a2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-f5f7f854b5a2/manifest.json",
+        "content_version": 198,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T20:48:11Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-f5f7f854b5a2/TinyWorld-web.zip",
+        "web_sha256": "aa9a76df1fc5afdc812eca9de47695ef009a8cf340ea524d5f4bfa1d89bbad20",
+        "branch_id": "b-relier-les-villes-en-voiture-fb5aaa52c8"
+      }
     ]
   }
 }
