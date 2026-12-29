@@ -324,6 +324,18 @@
         "web_sha256": "254d3ad50b7b1fabe5b2b43d9ffd3a503fd654e46c1da2d285ef69447f772974",
         "branch_id": "b-paris-montmartre-fab0e6ada8"
       }
+    ],
+    "61-nettoyage-builds": [
+      {
+        "tag": "snapshot-b-61-nettoyage-builds-c540783203-28b19d0ccb30",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-61-nettoyage-builds-c540783203-28b19d0ccb30/manifest.json",
+        "content_version": 163,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T17:16:18Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-61-nettoyage-builds-c540783203-28b19d0ccb30/TinyWorld-web.zip",
+        "web_sha256": "c9d48482810f5f5447a858a7edca5130567541fd93b9267e937846bb746de7e6",
+        "branch_id": "b-61-nettoyage-builds-c540783203"
+      }
     ]
   }
 }
