@@ -227,6 +227,16 @@
     ],
     "9-besoins-hud-sims": [
       {
+        "tag": "snapshot-b-9-besoins-hud-sims-dd6a0b4a47-624632dbefc3",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-besoins-hud-sims-dd6a0b4a47-624632dbefc3/manifest.json",
+        "content_version": 214,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T22:31:02Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-besoins-hud-sims-dd6a0b4a47-624632dbefc3/TinyWorld-web.zip",
+        "web_sha256": "8663058272888ef0012ec1cb7c2c8f825eaff3c569939cede73cc328367ccca7",
+        "branch_id": "b-9-besoins-hud-sims-dd6a0b4a47"
+      },
+      {
         "tag": "snapshot-b-9-besoins-hud-sims-dd6a0b4a47-cc90da05f597",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-besoins-hud-sims-dd6a0b4a47-cc90da05f597/manifest.json",
         "content_version": 200,
