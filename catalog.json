@@ -183,38 +183,6 @@
         "web_sha256": "0e3c2248ed83522fb3bc9d08b4abeb127204b7613c83ea6420515abb37e6b09d"
       }
     ],
-    "44-galerie-tous-modes": [
-      {
-        "tag": "snapshot-b-44-galerie-tous-modes-b4f5670f84-4c271d3553b5",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-4c271d3553b5/manifest.json",
-        "content_version": 126,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T11:54:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-4c271d3553b5/TinyWorld-web.zip",
-        "web_sha256": "18be413cc8f578b54d278639f8e72218e6613aaf41c28f25d076a336c6886200",
-        "branch_id": "b-44-galerie-tous-modes-b4f5670f84"
-      },
-      {
-        "tag": "snapshot-b-44-galerie-tous-modes-b4f5670f84-1bc338601ba9",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-1bc338601ba9/manifest.json",
-        "content_version": 118,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T05:48:13Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-1bc338601ba9/TinyWorld-web.zip",
-        "web_sha256": "c284963286241b7b38dacc39ea1cbc82ffc3fc5a8a0fb2b01ace7909fa9c48a3",
-        "branch_id": "b-44-galerie-tous-modes-b4f5670f84"
-      },
-      {
-        "tag": "snapshot-b-44-galerie-tous-modes-b4f5670f84-159d8d9ec86e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-159d8d9ec86e/manifest.json",
-        "content_version": 111,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T05:38:46Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-159d8d9ec86e/TinyWorld-web.zip",
-        "web_sha256": "b4428487eb7f7c852a12359522d923ea6e1d301445e6d760395fb84fc578d89d",
-        "branch_id": "b-44-galerie-tous-modes-b4f5670f84"
-      }
-    ],
     "paris-montmartre": [
       {
         "tag": "snapshot-b-paris-montmartre-fab0e6ada8-f652d38a6e32",
