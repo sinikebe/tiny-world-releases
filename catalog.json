@@ -164,6 +164,18 @@
         "web_sha256": "9afd7096f81fe8d63cc6271ec3aa890e86b524eafe318825aa6b9835ab03cb7e",
         "branch_id": "b-creer-et-personnaliser-les-perso-ae8ffa29e4"
       }
+    ],
+    "6-generation-personnages": [
+      {
+        "tag": "snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713/manifest.json",
+        "content_version": 62,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T02:54:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713/TinyWorld-web.zip",
+        "web_sha256": "7bf41a0985a63a12ac67ff1db3c8b7536c8aede3c69abe3871b4db4890604030",
+        "branch_id": "b-6-generation-personnages-07c4b801fe"
+      }
     ]
   }
 }
