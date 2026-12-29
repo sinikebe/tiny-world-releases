@@ -176,6 +176,16 @@
     ],
     "10-autonomie-vendeur": [
       {
+        "tag": "snapshot-b-10-autonomie-vendeur-56c8af443d-a38cc9715d0c",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-a38cc9715d0c/manifest.json",
+        "content_version": 96,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T04:40:23Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-a38cc9715d0c/TinyWorld-web.zip",
+        "web_sha256": "1b2b187eb79dcc320d00c9bba2a1c9a4d02feae9c0fe1bcdc6acc67ff477930f",
+        "branch_id": "b-10-autonomie-vendeur-56c8af443d"
+      },
+      {
         "tag": "snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9/manifest.json",
         "content_version": 83,
