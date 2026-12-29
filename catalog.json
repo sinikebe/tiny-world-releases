@@ -99,6 +99,18 @@
         "web_sha256": "1fd7fcc1e24ac709bb779e57c4b4b2d918155059ace77b80c6c7d64e2c290910",
         "branch_id": "b-parametres-graphiques-e8e597a789"
       }
+    ],
+    "20-style-simulation": [
+      {
+        "tag": "snapshot-b-20-style-simulation-a688054304-75291090d7e9",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-20-style-simulation-a688054304-75291090d7e9/manifest.json",
+        "content_version": 45,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T01:39:18Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-20-style-simulation-a688054304-75291090d7e9/TinyWorld-web.zip",
+        "web_sha256": "ee2b77c9d05d655abc2144958f2cfea795ee253b781d58068a821f4ab71b2108",
+        "branch_id": "b-20-style-simulation-a688054304"
+      }
     ]
   }
 }
