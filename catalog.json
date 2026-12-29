@@ -185,6 +185,16 @@
     ],
     "paris-montmartre": [
       {
+        "tag": "snapshot-b-paris-montmartre-fab0e6ada8-faca3ac17053",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-montmartre-fab0e6ada8-faca3ac17053/manifest.json",
+        "content_version": 179,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T17:03:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-montmartre-fab0e6ada8-faca3ac17053/TinyWorld-web.zip",
+        "web_sha256": "41e6ee56bc41ff4af51f93849edc837ab84951f0a3dc8b1fa45b4d782ec4be21",
+        "branch_id": "b-paris-montmartre-fab0e6ada8"
+      },
+      {
         "tag": "snapshot-b-paris-montmartre-fab0e6ada8-f652d38a6e32",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-montmartre-fab0e6ada8-f652d38a6e32/manifest.json",
         "content_version": 136,
