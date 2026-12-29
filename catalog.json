@@ -124,18 +124,6 @@
         "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
-    ],
-    "26-ci-ready": [
-      {
-        "tag": "snapshot-b-26-ci-ready-ffb2404d5f-dea1d9dec3a5",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-26-ci-ready-ffb2404d5f-dea1d9dec3a5/manifest.json",
-        "content_version": 54,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T02:07:47Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-26-ci-ready-ffb2404d5f-dea1d9dec3a5/TinyWorld-web.zip",
-        "web_sha256": "a1f9490b48cb3af13361337b8eeb7026843348ac3cfedc9784f1db853d997df8",
-        "branch_id": "b-26-ci-ready-ffb2404d5f"
-      }
     ]
   }
 }
