@@ -216,6 +216,18 @@
         "web_sha256": "254d3ad50b7b1fabe5b2b43d9ffd3a503fd654e46c1da2d285ef69447f772974",
         "branch_id": "b-paris-montmartre-fab0e6ada8"
       }
+    ],
+    "43-metro-new-york": [
+      {
+        "tag": "snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312/manifest.json",
+        "content_version": 117,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T06:28:50Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312/TinyWorld-web.zip",
+        "web_sha256": "318a81f3c7f938f951d6744903ff7eb8619ef1e59625e0384ea03cac3120df86",
+        "branch_id": "b-43-metro-new-york-36716cff41"
+      }
     ]
   }
 }
