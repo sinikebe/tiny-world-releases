@@ -248,6 +248,18 @@
         "web_sha256": "318a81f3c7f938f951d6744903ff7eb8619ef1e59625e0384ea03cac3120df86",
         "branch_id": "b-43-metro-new-york-36716cff41"
       }
+    ],
+    "10-besoins-et-ventes-du-vendeur": [
+      {
+        "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e/manifest.json",
+        "content_version": 116,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T06:46:38Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e/TinyWorld-web.zip",
+        "web_sha256": "31ecc7784c21db3e2678d9cc06be53902b31b32f38e4a520118deac7cf5e9e64",
+        "branch_id": "b-10-besoins-et-ventes-du-vendeur-22bfb437d0"
+      }
     ]
   }
 }
