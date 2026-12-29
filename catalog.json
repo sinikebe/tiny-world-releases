@@ -158,6 +158,18 @@
         "web_sha256": "40b10c7b8b3d2f24cdca34773307d385708434ab9bc4f603837529086606cb79",
         "branch_id": "b-physique-de-conduite-3462b0cd52"
       }
+    ],
+    "9-sims-new-york": [
+      {
+        "tag": "snapshot-b-9-sims-new-york-feabb0f914-2b310caa8c31",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-sims-new-york-feabb0f914-2b310caa8c31/manifest.json",
+        "content_version": 83,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T03:32:48Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-sims-new-york-feabb0f914-2b310caa8c31/TinyWorld-web.zip",
+        "web_sha256": "518b1097fb17e95dfd52960760a05b6c023f6e77bb927ca631c933dd6f3e9edb",
+        "branch_id": "b-9-sims-new-york-feabb0f914"
+      }
     ]
   }
 }
