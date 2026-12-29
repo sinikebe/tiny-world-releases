@@ -246,48 +246,6 @@
         "web_sha256": "8271f27b68e552275f9a482c4cf24950996072a9fc609232d171a57d6b4fbd1e",
         "branch_id": "b-9-besoins-hud-sims-dd6a0b4a47"
       }
-    ],
-    "telephone-maison-courses": [
-      {
-        "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-441a573fe78b",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-441a573fe78b/manifest.json",
-        "content_version": 232,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T22:57:17Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-441a573fe78b/TinyWorld-web.zip",
-        "web_sha256": "6e1a11b3b48f1f2e7429975ef8b1b4df7701642eda0f26557e7a62d7421b3d2c",
-        "branch_id": "b-telephone-maison-courses-b540edf5cd"
-      },
-      {
-        "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-bc20ee568616",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-bc20ee568616/manifest.json",
-        "content_version": 230,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T22:47:50Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-bc20ee568616/TinyWorld-web.zip",
-        "web_sha256": "acd6ded80a6346e8be84baf5750c3e02bc81c0cc46304b95ea622abe5dfb0f11",
-        "branch_id": "b-telephone-maison-courses-b540edf5cd"
-      },
-      {
-        "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-8a58d2f10f50",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-8a58d2f10f50/manifest.json",
-        "content_version": 227,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T22:37:05Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-8a58d2f10f50/TinyWorld-web.zip",
-        "web_sha256": "9607599970e7807718d2698b4b5db1a011540e8604b697b59115e60c8cfb7010",
-        "branch_id": "b-telephone-maison-courses-b540edf5cd"
-      },
-      {
-        "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-09cae8d76b52",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-09cae8d76b52/manifest.json",
-        "content_version": 202,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T21:00:08Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-09cae8d76b52/TinyWorld-web.zip",
-        "web_sha256": "73b420afafc9afb90a1681a5970119edf7d865ada72fde202773517fa37d9760",
-        "branch_id": "b-telephone-maison-courses-b540edf5cd"
-      }
     ]
   }
 }
