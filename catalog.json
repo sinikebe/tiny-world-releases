@@ -474,6 +474,18 @@
         "web_sha256": "4eb524982da14b2c42e68d312d680072e209072536f80a5668a4d5049c645cde",
         "branch_id": "b-53-cabriolets-e90d5c0902"
       }
+    ],
+    "58-import-un-seul-thread": [
+      {
+        "tag": "snapshot-b-58-import-un-seul-thread-4bec5e7b1a-f463dbfc78e4",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-58-import-un-seul-thread-4bec5e7b1a-f463dbfc78e4/manifest.json",
+        "content_version": 130,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T14:59:20Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-58-import-un-seul-thread-4bec5e7b1a-f463dbfc78e4/TinyWorld-web.zip",
+        "web_sha256": "96ca17d35243ccc492c3cba3ec06c670fb66d46aacb93f59dcb1ac83ed42244d",
+        "branch_id": "b-58-import-un-seul-thread-4bec5e7b1a"
+      }
     ]
   }
 }
