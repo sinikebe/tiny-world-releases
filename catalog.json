@@ -423,6 +423,16 @@
     ],
     "53-cabriolets": [
       {
+        "tag": "snapshot-b-53-cabriolets-e90d5c0902-4f345d8b36b0",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-53-cabriolets-e90d5c0902-4f345d8b36b0/manifest.json",
+        "content_version": 140,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T15:18:10Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-53-cabriolets-e90d5c0902-4f345d8b36b0/TinyWorld-web.zip",
+        "web_sha256": "67f479d95259467a27b9aa948900b03077f78cf59358fffec7d0362042ef2971",
+        "branch_id": "b-53-cabriolets-e90d5c0902"
+      },
+      {
         "tag": "snapshot-b-53-cabriolets-e90d5c0902-4070861596b9",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-53-cabriolets-e90d5c0902-4070861596b9/manifest.json",
         "content_version": 128,
