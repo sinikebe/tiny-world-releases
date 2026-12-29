@@ -97,28 +97,6 @@
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
     ],
-    "parametres-graphiques": [
-      {
-        "tag": "snapshot-b-parametres-graphiques-e8e597a789-fed2c8c980a1",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parametres-graphiques-e8e597a789-fed2c8c980a1/manifest.json",
-        "content_version": 49,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T01:44:51Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parametres-graphiques-e8e597a789-fed2c8c980a1/TinyWorld-web.zip",
-        "web_sha256": "1868084a797580467934351e9714d361b71f00d814d1242629e988813956640d",
-        "branch_id": "b-parametres-graphiques-e8e597a789"
-      },
-      {
-        "tag": "snapshot-b-parametres-graphiques-e8e597a789-ba8ac1360424",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parametres-graphiques-e8e597a789-ba8ac1360424/manifest.json",
-        "content_version": 47,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T01:33:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parametres-graphiques-e8e597a789-ba8ac1360424/TinyWorld-web.zip",
-        "web_sha256": "1fd7fcc1e24ac709bb779e57c4b4b2d918155059ace77b80c6c7d64e2c290910",
-        "branch_id": "b-parametres-graphiques-e8e597a789"
-      }
-    ],
     "22-runner-release": [
       {
         "tag": "snapshot-b-22-runner-release-94c284fe3d-acb6dd5e6fef",
