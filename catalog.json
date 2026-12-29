@@ -115,38 +115,6 @@
         "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
-    ],
-    "22-runner-release": [
-      {
-        "tag": "snapshot-b-22-runner-release-94c284fe3d-1cbcc4438abf",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-1cbcc4438abf/manifest.json",
-        "content_version": 57,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T01:56:43Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-1cbcc4438abf/TinyWorld-web.zip",
-        "web_sha256": "9c3a25e1e9cb52a0d93b68544980359ee35114f1b853e483e3587c015f3de824",
-        "branch_id": "b-22-runner-release-94c284fe3d"
-      },
-      {
-        "tag": "snapshot-b-22-runner-release-94c284fe3d-acb6dd5e6fef",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-acb6dd5e6fef/manifest.json",
-        "content_version": 50,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T01:44:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-acb6dd5e6fef/TinyWorld-web.zip",
-        "web_sha256": "b44ce030d1c42315395fc11a2a8d682dce01fb002f3e1273d57c512ded2cf3c6",
-        "branch_id": "b-22-runner-release-94c284fe3d"
-      },
-      {
-        "tag": "snapshot-b-22-runner-release-94c284fe3d-bdf09f8dc860",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-bdf09f8dc860/manifest.json",
-        "content_version": 47,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T01:40:01Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-bdf09f8dc860/TinyWorld-web.zip",
-        "web_sha256": "02602b76f79bfdb5633172f19ab5b8da1cb6312684d00a18ac63f32ca7a669dc",
-        "branch_id": "b-22-runner-release-94c284fe3d"
-      }
     ]
   }
 }
