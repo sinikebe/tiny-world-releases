@@ -250,6 +250,18 @@
         "web_sha256": "73b420afafc9afb90a1681a5970119edf7d865ada72fde202773517fa37d9760",
         "branch_id": "b-telephone-maison-courses-b540edf5cd"
       }
+    ],
+    "effacer-fichiers-release": [
+      {
+        "tag": "snapshot-b-effacer-fichiers-release-ac6df5297b-4890b76aaf23",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-effacer-fichiers-release-ac6df5297b-4890b76aaf23/manifest.json",
+        "content_version": 201,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T22:05:40Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-effacer-fichiers-release-ac6df5297b-4890b76aaf23/TinyWorld-web.zip",
+        "web_sha256": "dcadabea25ce91098324eafbdc511206bf46ed2c68cec09680b2f91cbb62874e",
+        "branch_id": "b-effacer-fichiers-release-ac6df5297b"
+      }
     ]
   }
 }
