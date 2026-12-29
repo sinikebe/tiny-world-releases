@@ -185,6 +185,16 @@
     ],
     "prendre-le-metro-et-le-train": [
       {
+        "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-1b4eb211eef1",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-1b4eb211eef1/manifest.json",
+        "content_version": 102,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T04:56:29Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-1b4eb211eef1/TinyWorld-web.zip",
+        "web_sha256": "d8fe1fb0fd114676fbf35d73d8b7cd9831baeeb7f6caace78e29326a5cb68a53",
+        "branch_id": "b-prendre-le-metro-et-le-train-0e1e7a76f8"
+      },
+      {
         "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-b2cf30fa95a0",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-b2cf30fa95a0/manifest.json",
         "content_version": 90,
