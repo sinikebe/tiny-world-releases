@@ -229,6 +229,16 @@
     ],
     "43-metro-new-york": [
       {
+        "tag": "snapshot-b-43-metro-new-york-36716cff41-3d50a9465cc2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-3d50a9465cc2/manifest.json",
+        "content_version": 118,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T06:31:53Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-3d50a9465cc2/TinyWorld-web.zip",
+        "web_sha256": "60c071da957c3186bfed787b8d4e4fa16b9e2da092c8753c4b99cade1af497dd",
+        "branch_id": "b-43-metro-new-york-36716cff41"
+      },
+      {
         "tag": "snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312/manifest.json",
         "content_version": 117,
