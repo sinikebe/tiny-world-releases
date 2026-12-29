@@ -182,28 +182,6 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B64/TinyWorld-web.zip",
         "web_sha256": "6b2db25c886e28e6eb523cec4de9d446f1630d3627783eada548bebb52e56ed0"
       }
-    ],
-    "hud-sans-superposition": [
-      {
-        "tag": "snapshot-b-hud-sans-superposition-436772f19b-b93938a9ac70",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-hud-sans-superposition-436772f19b-b93938a9ac70/manifest.json",
-        "content_version": 193,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T19:04:42Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-hud-sans-superposition-436772f19b-b93938a9ac70/TinyWorld-web.zip",
-        "web_sha256": "4d2baff0f3e28f8cef431acbf0d28313552bad6e4af7ea3093b48bde57c69fee",
-        "branch_id": "b-hud-sans-superposition-436772f19b"
-      },
-      {
-        "tag": "snapshot-b-hud-sans-superposition-436772f19b-b5eff22735d8",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-hud-sans-superposition-436772f19b-b5eff22735d8/manifest.json",
-        "content_version": 167,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T17:33:12Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-hud-sans-superposition-436772f19b-b5eff22735d8/TinyWorld-web.zip",
-        "web_sha256": "6c4e7371e720a510f8881d3b6fd5cb1f99b505d8b4380d1e249f98845ee01ab0",
-        "branch_id": "b-hud-sans-superposition-436772f19b"
-      }
     ]
   }
 }
