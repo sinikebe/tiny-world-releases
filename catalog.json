@@ -38,6 +38,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B3/TinyWorld-web.zip",
         "web_sha256": "ba365d32e9b1afb253d874a1b12eb3b98ed35f3840c60e7e01d71a59e8146bbc"
       }
+    ],
+    "9-conduire-et-personnaliser-sa-voiture": [
+      {
+        "tag": "snapshot-b-9-conduire-et-personnaliser-sa-v-1bb5917dba-63bb4fdc5e18",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-conduire-et-personnaliser-sa-v-1bb5917dba-63bb4fdc5e18/manifest.json",
+        "content_version": 43,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T00:54:08Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-conduire-et-personnaliser-sa-v-1bb5917dba-63bb4fdc5e18/TinyWorld-web.zip",
+        "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
+        "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
+      }
     ]
   }
 }
