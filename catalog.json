@@ -349,6 +349,16 @@
     ],
     "10-besoins-et-ventes-du-vendeur": [
       {
+        "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-4c2319933104",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-4c2319933104/manifest.json",
+        "content_version": 138,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T15:01:33Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-4c2319933104/TinyWorld-web.zip",
+        "web_sha256": "c231d6d9094fed7468bcd4ccdb55bd45022f1c42867a632ad9b800187a82cdf3",
+        "branch_id": "b-10-besoins-et-ventes-du-vendeur-22bfb437d0"
+      },
+      {
         "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-dcbda368eb89",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-dcbda368eb89/manifest.json",
         "content_version": 127,
