@@ -349,6 +349,16 @@
     ],
     "49-sons-vehicules": [
       {
+        "tag": "snapshot-b-49-sons-vehicules-26c032ca8d-ab20a940811e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-49-sons-vehicules-26c032ca8d-ab20a940811e/manifest.json",
+        "content_version": 161,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T15:59:23Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-49-sons-vehicules-26c032ca8d-ab20a940811e/TinyWorld-web.zip",
+        "web_sha256": "690150e9640ae052553303897af1cbcbbf5652dc6b009aa925c21b0b0bb23bba",
+        "branch_id": "b-49-sons-vehicules-26c032ca8d"
+      },
+      {
         "tag": "snapshot-b-49-sons-vehicules-26c032ca8d-d8e6e1fff1e2",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-49-sons-vehicules-26c032ca8d-d8e6e1fff1e2/manifest.json",
         "content_version": 137,
