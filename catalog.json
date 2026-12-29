@@ -136,6 +136,16 @@
     ],
     "refonte-interface-jeu": [
       {
+        "tag": "snapshot-b-refonte-interface-jeu-ce2bfa6b73-d4b184954a01",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-refonte-interface-jeu-ce2bfa6b73-d4b184954a01/manifest.json",
+        "content_version": 55,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T02:40:14Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-refonte-interface-jeu-ce2bfa6b73-d4b184954a01/TinyWorld-web.zip",
+        "web_sha256": "a582a5da3c5ae5936b25ff23e3a0a2134e50058dcb2fea4713435a658f82ef1d",
+        "branch_id": "b-refonte-interface-jeu-ce2bfa6b73"
+      },
+      {
         "tag": "snapshot-b-refonte-interface-jeu-ce2bfa6b73-424d0e294223",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-refonte-interface-jeu-ce2bfa6b73-424d0e294223/manifest.json",
         "content_version": 54,
