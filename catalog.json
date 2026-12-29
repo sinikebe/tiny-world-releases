@@ -144,6 +144,16 @@
     ],
     "selecteur-de-vitesse": [
       {
+        "tag": "snapshot-b-selecteur-de-vitesse-a9008f5261-4534ff2e1dd1",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-selecteur-de-vitesse-a9008f5261-4534ff2e1dd1/manifest.json",
+        "content_version": 66,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T03:10:45Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-selecteur-de-vitesse-a9008f5261-4534ff2e1dd1/TinyWorld-web.zip",
+        "web_sha256": "879db2c1dfec9d7dd8dc7427a255a312d9995f824d65914db6e3091553df330a",
+        "branch_id": "b-selecteur-de-vitesse-a9008f5261"
+      },
+      {
         "tag": "snapshot-b-selecteur-de-vitesse-a9008f5261-339a95d2be46",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-selecteur-de-vitesse-a9008f5261-339a95d2be46/manifest.json",
         "content_version": 57,
