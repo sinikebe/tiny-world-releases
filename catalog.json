@@ -210,18 +210,6 @@
         "branch_id": "b-10-autonomie-vendeur-56c8af443d"
       }
     ],
-    "36-cycle-jour-nuit": [
-      {
-        "tag": "snapshot-b-36-cycle-jour-nuit-ea24bfb0f9-77457121a11d",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-36-cycle-jour-nuit-ea24bfb0f9-77457121a11d/manifest.json",
-        "content_version": 83,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T03:57:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-36-cycle-jour-nuit-ea24bfb0f9-77457121a11d/TinyWorld-web.zip",
-        "web_sha256": "542a6335563e487d42821d457840051a61564fabeb5ee1ba87fc546df0df9264",
-        "branch_id": "b-36-cycle-jour-nuit-ea24bfb0f9"
-      }
-    ],
     "prendre-le-metro-et-le-train": [
       {
         "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e551f140c6fd",
