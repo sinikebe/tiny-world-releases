@@ -182,28 +182,6 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B4/TinyWorld-web.zip",
         "web_sha256": "9ab07d655dfcbecf98c598d4a99eee5d34fe597dce964a5133c84a28e174bdc2"
       }
-    ],
-    "39-cameras-sims": [
-      {
-        "tag": "snapshot-b-39-cameras-sims-c990b79166-1b592983bed9",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-39-cameras-sims-c990b79166-1b592983bed9/manifest.json",
-        "content_version": 102,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:49:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-39-cameras-sims-c990b79166-1b592983bed9/TinyWorld-web.zip",
-        "web_sha256": "a851898df55c7e778764ac5a159c8573ced48837f3dbe274f682fdc6e372c06b",
-        "branch_id": "b-39-cameras-sims-c990b79166"
-      },
-      {
-        "tag": "snapshot-b-39-cameras-sims-c990b79166-e1360f7301f4",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-39-cameras-sims-c990b79166-e1360f7301f4/manifest.json",
-        "content_version": 86,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:15:51Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-39-cameras-sims-c990b79166-e1360f7301f4/TinyWorld-web.zip",
-        "web_sha256": "10284c35204c330b0c05ec5c9bfa899dd14ae7ff30e7e5e432514207bdcd9d55",
-        "branch_id": "b-39-cameras-sims-c990b79166"
-      }
     ]
   }
 }
