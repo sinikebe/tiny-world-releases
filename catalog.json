@@ -249,6 +249,16 @@
     ],
     "relier-les-villes-en-voiture": [
       {
+        "tag": "snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-3508dde310dc",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-3508dde310dc/manifest.json",
+        "content_version": 220,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T22:41:11Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-3508dde310dc/TinyWorld-web.zip",
+        "web_sha256": "1b70d6e13fe98ede157768e7e97d6ec3024a4bc2de61e1c0b82d0a67c487b6ea",
+        "branch_id": "b-relier-les-villes-en-voiture-fb5aaa52c8"
+      },
+      {
         "tag": "snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-f5f7f854b5a2",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-relier-les-villes-en-voiture-fb5aaa52c8-f5f7f854b5a2/manifest.json",
         "content_version": 198,
