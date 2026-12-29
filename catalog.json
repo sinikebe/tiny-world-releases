@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B72/TinyWorld-web.zip",
         "web_sha256": "9fb02adbe46b6baae3875d623524329c485f814ccd68f98cab9721e3337eb162"
       }
+    ],
+    "6-personnages-besoins-communs": [
+      {
+        "tag": "snapshot-b-6-personnages-besoins-communs-ed09521ccf-807fedbcf5a9",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-personnages-besoins-communs-ed09521ccf-807fedbcf5a9/manifest.json",
+        "content_version": 198,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T19:45:08Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-personnages-besoins-communs-ed09521ccf-807fedbcf5a9/TinyWorld-web.zip",
+        "web_sha256": "079bb120ca7c155513528385641ca03685f1699e4d60f18238530a6d838f6e6d",
+        "branch_id": "b-6-personnages-besoins-communs-ed09521ccf"
+      }
     ]
   }
 }
