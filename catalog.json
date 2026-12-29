@@ -170,6 +170,18 @@
         "web_sha256": "518b1097fb17e95dfd52960760a05b6c023f6e77bb927ca631c933dd6f3e9edb",
         "branch_id": "b-9-sims-new-york-feabb0f914"
       }
+    ],
+    "10-autonomie-vendeur": [
+      {
+        "tag": "snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9/manifest.json",
+        "content_version": 83,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T03:37:11Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9/TinyWorld-web.zip",
+        "web_sha256": "c29110cb9b24ad98bd55c0941d96a764a32a85abe5adc6125a4a250b357c612c",
+        "branch_id": "b-10-autonomie-vendeur-56c8af443d"
+      }
     ]
   }
 }
