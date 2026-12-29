@@ -183,48 +183,6 @@
         "web_sha256": "ba365d32e9b1afb253d874a1b12eb3b98ed35f3840c60e7e01d71a59e8146bbc"
       }
     ],
-    "prendre-le-metro-et-le-train": [
-      {
-        "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-1b4eb211eef1",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-1b4eb211eef1/manifest.json",
-        "content_version": 102,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:56:29Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-1b4eb211eef1/TinyWorld-web.zip",
-        "web_sha256": "d8fe1fb0fd114676fbf35d73d8b7cd9831baeeb7f6caace78e29326a5cb68a53",
-        "branch_id": "b-prendre-le-metro-et-le-train-0e1e7a76f8"
-      },
-      {
-        "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-b2cf30fa95a0",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-b2cf30fa95a0/manifest.json",
-        "content_version": 90,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:27:22Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-b2cf30fa95a0/TinyWorld-web.zip",
-        "web_sha256": "1d682272f085b7cbc595798b62013f1c8f8c422a7e4ae9c7cc10053cf706da3d",
-        "branch_id": "b-prendre-le-metro-et-le-train-0e1e7a76f8"
-      },
-      {
-        "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e9c38b449387",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e9c38b449387/manifest.json",
-        "content_version": 84,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:19:29Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e9c38b449387/TinyWorld-web.zip",
-        "web_sha256": "40f682c94c2f4ac84d23124f38bde3be7d558f34b95aabb6f878410f1dc03a23",
-        "branch_id": "b-prendre-le-metro-et-le-train-0e1e7a76f8"
-      },
-      {
-        "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e551f140c6fd",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e551f140c6fd/manifest.json",
-        "content_version": 83,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:04:42Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-e551f140c6fd/TinyWorld-web.zip",
-        "web_sha256": "18fd9c68cbe90aedcd8f22e016d5d60c805e6ad910819d38c86f13a8fbffc1b7",
-        "branch_id": "b-prendre-le-metro-et-le-train-0e1e7a76f8"
-      }
-    ],
     "39-cameras-sims": [
       {
         "tag": "snapshot-b-39-cameras-sims-c990b79166-1b592983bed9",
