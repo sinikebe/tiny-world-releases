@@ -68,18 +68,6 @@
         "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
-    ],
-    "claude/project-thread-d4xmnp": [
-      {
-        "tag": "snapshot-b-claude-project-thread-d4xmnp-23c5055812-0723d03f2c9e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-d4xmnp-23c5055812-0723d03f2c9e/manifest.json",
-        "content_version": 43,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T01:04:42Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-claude-project-thread-d4xmnp-23c5055812-0723d03f2c9e/TinyWorld-web.zip",
-        "web_sha256": "11380245bc1a8fecd1f00d058fecda50da453b6217e5fc0f5e7047937b5187fa",
-        "branch_id": "b-claude-project-thread-d4xmnp-23c5055812"
-      }
     ]
   }
 }
