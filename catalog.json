@@ -204,18 +204,6 @@
         "web_sha256": "079bb120ca7c155513528385641ca03685f1699e4d60f18238530a6d838f6e6d",
         "branch_id": "b-6-personnages-besoins-communs-ed09521ccf"
       }
-    ],
-    "courir-fleche-maintenue": [
-      {
-        "tag": "snapshot-b-courir-fleche-maintenue-f91d5dba3b-ddf2788a9858",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-courir-fleche-maintenue-f91d5dba3b-ddf2788a9858/manifest.json",
-        "content_version": 195,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T20:17:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-courir-fleche-maintenue-f91d5dba3b-ddf2788a9858/TinyWorld-web.zip",
-        "web_sha256": "06f835fcf0386b426650ef1130ff9bb1b7a1b698304d31da8f480663fffd62b4",
-        "branch_id": "b-courir-fleche-maintenue-f91d5dba3b"
-      }
     ]
   }
 }
