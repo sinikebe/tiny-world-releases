@@ -347,48 +347,6 @@
         "branch_id": "b-paris-montmartre-fab0e6ada8"
       }
     ],
-    "10-besoins-et-ventes-du-vendeur": [
-      {
-        "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-4c2319933104",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-4c2319933104/manifest.json",
-        "content_version": 138,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T15:01:33Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-4c2319933104/TinyWorld-web.zip",
-        "web_sha256": "c231d6d9094fed7468bcd4ccdb55bd45022f1c42867a632ad9b800187a82cdf3",
-        "branch_id": "b-10-besoins-et-ventes-du-vendeur-22bfb437d0"
-      },
-      {
-        "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-dcbda368eb89",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-dcbda368eb89/manifest.json",
-        "content_version": 127,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T13:37:47Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-dcbda368eb89/TinyWorld-web.zip",
-        "web_sha256": "28c1ab601615dd6bdf03d26d50b803f94ef621f00496ab95dea155e291518b0d",
-        "branch_id": "b-10-besoins-et-ventes-du-vendeur-22bfb437d0"
-      },
-      {
-        "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-feb25e118d10",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-feb25e118d10/manifest.json",
-        "content_version": 123,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T12:06:48Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-feb25e118d10/TinyWorld-web.zip",
-        "web_sha256": "c30c56974b2eb1e3a484e0a0d3c599feb5114f372ef683d1c6fa307d144451c7",
-        "branch_id": "b-10-besoins-et-ventes-du-vendeur-22bfb437d0"
-      },
-      {
-        "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e/manifest.json",
-        "content_version": 116,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T06:46:38Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e/TinyWorld-web.zip",
-        "web_sha256": "31ecc7784c21db3e2678d9cc06be53902b31b32f38e4a520118deac7cf5e9e64",
-        "branch_id": "b-10-besoins-et-ventes-du-vendeur-22bfb437d0"
-      }
-    ],
     "49-sons-vehicules": [
       {
         "tag": "snapshot-b-49-sons-vehicules-26c032ca8d-f108f3191eff",
