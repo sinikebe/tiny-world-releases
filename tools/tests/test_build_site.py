@@ -74,6 +74,44 @@ class BuildSiteTest(unittest.TestCase):
             self.assertIn("../../builds.html?branch=main&amp;tag=main-old", (site / old_main_href / "index.html").read_text())
             self.assertIn("../../../../builds.html?branch=feature%2Ftest&amp;tag=branch-old", (site / old_branch_href / "index.html").read_text())
 
+    def test_versions_share_the_engine_and_keep_their_own_packs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            catalog = root / "catalog.json"
+            entries = []
+            for tag in ("new", "old"):
+                entries.append({"web_url": f"https://github.com/sinikebe/tiny-world-releases/releases/download/{tag}/TinyWorld-web.zip",
+                                "web_sha256": "a" * 64, "tag": tag})
+            catalog.write_text(json.dumps({"schema": 1, "branches": {"main": entries}}))
+
+            def fake_download(entry, _repo, target):
+                config = {"executable": "index", "fileSizes": {"index.wasm": 400, "index.pck": 3}}
+                with ZipFile(target, "w") as archive:
+                    archive.writestr("index.html", "<body><script>\nconst GODOT_CONFIG = " + json.dumps(config) + ";\n</script></body>")
+                    archive.writestr("index.js", "engine")
+                    archive.writestr("index.wasm", b"W" * 400)
+                    archive.writestr("index.audio.worklet.js", "audio")
+                    archive.writestr("index.pck", entry["tag"])
+
+            with patch.object(build_site, "download_web", fake_download):
+                build_site.build(catalog, root / "site", "sinikebe/tiny-world-releases")
+            site = root / "site"
+            old = site / "versions" / build_site.version_dir("old")
+            engines = list((site / "engines").glob("*/index.wasm"))
+            self.assertEqual(len(engines), 1)
+            self.assertEqual(engines[0].read_bytes(), b"W" * 400)
+            self.assertEqual((engines[0].parent / "index.js").read_text(), "engine")
+            self.assertEqual((engines[0].parent / "index.audio.worklet.js").read_text(), "audio")
+            self.assertFalse((site / "index.wasm").exists())
+            self.assertFalse((old / "index.wasm").exists())
+            self.assertEqual((site / "index.pck").read_text(), "new")
+            self.assertEqual((old / "index.pck").read_text(), "old")
+            for game in (site, old):
+                contents = (game / "index.html").read_text()
+                self.assertIn('"mainPack":"index.pck"', contents)
+                self.assertIn('"executable":"' + build_site.os.path.relpath(
+                    engines[0].with_suffix(""), game).replace(build_site.os.sep, "/") + '"', contents)
+
     def test_rejects_zip_traversal(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
