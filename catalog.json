@@ -3,6 +3,15 @@
   "branches": {
     "main": [
       {
+        "tag": "v0.2.0+47",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B47/manifest.json",
+        "content_version": 47,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T01:42:17Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B47/TinyWorld-web.zip",
+        "web_sha256": "854aa047a754cd5ddc1b6f3896f58d3e37d5d9c86e9bf40578ea3c6fbcf619b7"
+      },
+      {
         "tag": "v0.2.0+46",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B46/manifest.json",
         "content_version": 46,
