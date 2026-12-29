@@ -174,28 +174,6 @@
         "web_sha256": "ba365d32e9b1afb253d874a1b12eb3b98ed35f3840c60e7e01d71a59e8146bbc"
       }
     ],
-    "10-autonomie-vendeur": [
-      {
-        "tag": "snapshot-b-10-autonomie-vendeur-56c8af443d-a38cc9715d0c",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-a38cc9715d0c/manifest.json",
-        "content_version": 96,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T04:40:23Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-a38cc9715d0c/TinyWorld-web.zip",
-        "web_sha256": "1b2b187eb79dcc320d00c9bba2a1c9a4d02feae9c0fe1bcdc6acc67ff477930f",
-        "branch_id": "b-10-autonomie-vendeur-56c8af443d"
-      },
-      {
-        "tag": "snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9/manifest.json",
-        "content_version": 83,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T03:37:11Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-10-autonomie-vendeur-56c8af443d-d9b3fbef0bf9/TinyWorld-web.zip",
-        "web_sha256": "c29110cb9b24ad98bd55c0941d96a764a32a85abe5adc6125a4a250b357c612c",
-        "branch_id": "b-10-autonomie-vendeur-56c8af443d"
-      }
-    ],
     "prendre-le-metro-et-le-train": [
       {
         "tag": "snapshot-b-prendre-le-metro-et-le-train-0e1e7a76f8-b2cf30fa95a0",
