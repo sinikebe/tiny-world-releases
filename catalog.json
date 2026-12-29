@@ -204,6 +204,18 @@
         "web_sha256": "079bb120ca7c155513528385641ca03685f1699e4d60f18238530a6d838f6e6d",
         "branch_id": "b-6-personnages-besoins-communs-ed09521ccf"
       }
+    ],
+    "9-besoins-hud-sims": [
+      {
+        "tag": "snapshot-b-9-besoins-hud-sims-dd6a0b4a47-cc90da05f597",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-besoins-hud-sims-dd6a0b4a47-cc90da05f597/manifest.json",
+        "content_version": 200,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T20:32:06Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-besoins-hud-sims-dd6a0b4a47-cc90da05f597/TinyWorld-web.zip",
+        "web_sha256": "8271f27b68e552275f9a482c4cf24950996072a9fc609232d171a57d6b4fbd1e",
+        "branch_id": "b-9-besoins-hud-sims-dd6a0b4a47"
+      }
     ]
   }
 }
