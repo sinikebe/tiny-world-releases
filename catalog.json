@@ -3,6 +3,15 @@
   "branches": {
     "main": [
       {
+        "tag": "v0.2.0+200",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B200/manifest.json",
+        "content_version": 200,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T22:23:16Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B200/TinyWorld-web.zip",
+        "web_sha256": "8899a0b835d4905fb72051986756013077e75bf00321bcde5864abf073cb8ece"
+      },
+      {
         "tag": "v0.2.0+195",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B195/manifest.json",
         "content_version": 195,
@@ -172,15 +181,6 @@
         "released_at": "2026-12-29T03:21:09Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B82/TinyWorld-web.zip",
         "web_sha256": "d1c399852b0deb0c1aa5288d5b8242a20693de465d22bc9b97ca831e050251cd"
-      },
-      {
-        "tag": "v0.2.0+75",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B75/manifest.json",
-        "content_version": 75,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T03:14:50Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B75/TinyWorld-web.zip",
-        "web_sha256": "bf97479b4bcd2dd0354718d74d4b17138f0511bea01df79378373456aae35be2"
       }
     ],
     "6-personnages-besoins-communs": [
