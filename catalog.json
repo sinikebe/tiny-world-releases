@@ -133,6 +133,18 @@
         "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
+    ],
+    "refonte-interface-jeu": [
+      {
+        "tag": "snapshot-b-refonte-interface-jeu-ce2bfa6b73-424d0e294223",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-refonte-interface-jeu-ce2bfa6b73-424d0e294223/manifest.json",
+        "content_version": 54,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T02:28:13Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-refonte-interface-jeu-ce2bfa6b73-424d0e294223/TinyWorld-web.zip",
+        "web_sha256": "a375a131fe78a8d6a1f82c3db5cdeecdd6b9aa7453661cbe5cd35953207de99a",
+        "branch_id": "b-refonte-interface-jeu-ce2bfa6b73"
+      }
     ]
   }
 }
