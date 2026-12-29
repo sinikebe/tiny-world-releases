@@ -155,6 +155,18 @@
         "web_sha256": "a375a131fe78a8d6a1f82c3db5cdeecdd6b9aa7453661cbe5cd35953207de99a",
         "branch_id": "b-refonte-interface-jeu-ce2bfa6b73"
       }
+    ],
+    "creer-et-personnaliser-les-personnages": [
+      {
+        "tag": "snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-142edbc33a43",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-142edbc33a43/manifest.json",
+        "content_version": 54,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T02:43:33Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-142edbc33a43/TinyWorld-web.zip",
+        "web_sha256": "9afd7096f81fe8d63cc6271ec3aa890e86b524eafe318825aa6b9835ab03cb7e",
+        "branch_id": "b-creer-et-personnaliser-les-perso-ae8ffa29e4"
+      }
     ]
   }
 }
