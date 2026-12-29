@@ -238,6 +238,18 @@
         "web_sha256": "aa9a76df1fc5afdc812eca9de47695ef009a8cf340ea524d5f4bfa1d89bbad20",
         "branch_id": "b-relier-les-villes-en-voiture-fb5aaa52c8"
       }
+    ],
+    "telephone-maison-courses": [
+      {
+        "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-09cae8d76b52",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-09cae8d76b52/manifest.json",
+        "content_version": 202,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T21:00:08Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-09cae8d76b52/TinyWorld-web.zip",
+        "web_sha256": "73b420afafc9afb90a1681a5970119edf7d865ada72fde202773517fa37d9760",
+        "branch_id": "b-telephone-maison-courses-b540edf5cd"
+      }
     ]
   }
 }
