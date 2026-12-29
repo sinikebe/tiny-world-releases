@@ -314,48 +314,6 @@
         "web_sha256": "254d3ad50b7b1fabe5b2b43d9ffd3a503fd654e46c1da2d285ef69447f772974",
         "branch_id": "b-paris-montmartre-fab0e6ada8"
       }
-    ],
-    "controle-pr-worker": [
-      {
-        "tag": "snapshot-b-controle-pr-worker-570a655023-2dcab9ace275",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-2dcab9ace275/manifest.json",
-        "content_version": 124,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T13:37:31Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-2dcab9ace275/TinyWorld-web.zip",
-        "web_sha256": "2de4e7872daba054e3ae47d07d7db73ca859aa193f2e67ecc53a9e8a028c0856",
-        "branch_id": "b-controle-pr-worker-570a655023"
-      },
-      {
-        "tag": "snapshot-b-controle-pr-worker-570a655023-74de821cf278",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-74de821cf278/manifest.json",
-        "content_version": 123,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T13:19:58Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-74de821cf278/TinyWorld-web.zip",
-        "web_sha256": "62c9588097e6933c60a363a6c62fdc4c3754484cbba54286c78e64d67ab0c94c",
-        "branch_id": "b-controle-pr-worker-570a655023"
-      },
-      {
-        "tag": "snapshot-b-controle-pr-worker-570a655023-a2e097d40313",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-a2e097d40313/manifest.json",
-        "content_version": 122,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T13:16:23Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-a2e097d40313/TinyWorld-web.zip",
-        "web_sha256": "8ad2843b925430814f0c0bb5acbda58dcea943ef2ff53fc8e612b7fefe42a426",
-        "branch_id": "b-controle-pr-worker-570a655023"
-      },
-      {
-        "tag": "snapshot-b-controle-pr-worker-570a655023-ffc592168afe",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-ffc592168afe/manifest.json",
-        "content_version": 121,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T13:09:29Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-controle-pr-worker-570a655023-ffc592168afe/TinyWorld-web.zip",
-        "web_sha256": "f88568968b4a986f9596f3b31f0620a4f97f2ac4eb29c36b11933613f46abf28",
-        "branch_id": "b-controle-pr-worker-570a655023"
-      }
     ]
   }
 }
