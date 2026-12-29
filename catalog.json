@@ -111,6 +111,18 @@
         "web_sha256": "ee2b77c9d05d655abc2144958f2cfea795ee253b781d58068a821f4ab71b2108",
         "branch_id": "b-20-style-simulation-a688054304"
       }
+    ],
+    "22-runner-release": [
+      {
+        "tag": "snapshot-b-22-runner-release-94c284fe3d-bdf09f8dc860",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-bdf09f8dc860/manifest.json",
+        "content_version": 47,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T01:40:01Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-bdf09f8dc860/TinyWorld-web.zip",
+        "web_sha256": "02602b76f79bfdb5633172f19ab5b8da1cb6312684d00a18ac63f32ca7a669dc",
+        "branch_id": "b-22-runner-release-94c284fe3d"
+      }
     ]
   }
 }
