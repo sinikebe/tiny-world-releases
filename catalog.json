@@ -227,6 +227,16 @@
     ],
     "paris-reactions-police": [
       {
+        "tag": "snapshot-b-paris-reactions-police-a5b4c22864-ca7fe1eafd1a",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-ca7fe1eafd1a/manifest.json",
+        "content_version": 224,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T23:54:38Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-ca7fe1eafd1a/TinyWorld-web.zip",
+        "web_sha256": "f0e65a0a58ffeabf7aba3f057121dcd6fb00c6c6f9b15a0617713a5348413e5c",
+        "branch_id": "b-paris-reactions-police-a5b4c22864"
+      },
+      {
         "tag": "snapshot-b-paris-reactions-police-a5b4c22864-5cbeaddb9b0f",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-5cbeaddb9b0f/manifest.json",
         "content_version": 223,
