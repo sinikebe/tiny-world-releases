@@ -167,6 +167,16 @@
     ],
     "6-generation-personnages": [
       {
+        "tag": "snapshot-b-6-generation-personnages-07c4b801fe-bd49e57659f8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-bd49e57659f8/manifest.json",
+        "content_version": 63,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T03:05:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-bd49e57659f8/TinyWorld-web.zip",
+        "web_sha256": "947758275c51decc9cd1eae520e83527f2b5ee7dd68316ebce52b640ecebe837",
+        "branch_id": "b-6-generation-personnages-07c4b801fe"
+      },
+      {
         "tag": "snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-6-generation-personnages-07c4b801fe-b88ac949e713/manifest.json",
         "content_version": 62,
