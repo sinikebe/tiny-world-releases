@@ -183,38 +183,6 @@
         "web_sha256": "4c39fa0ea9774846c562e4b412958142be82e04e5860a22c1cae2077610f02aa"
       }
     ],
-    "25-tests-en-parallele": [
-      {
-        "tag": "snapshot-b-25-tests-en-parallele-12afa176a1-a398c6f884d5",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-a398c6f884d5/manifest.json",
-        "content_version": 112,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T05:16:45Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-a398c6f884d5/TinyWorld-web.zip",
-        "web_sha256": "41ea0c1d808d8d31cc0d08c1112218790157182eb025af6799ba9274b6d33ae9",
-        "branch_id": "b-25-tests-en-parallele-12afa176a1"
-      },
-      {
-        "tag": "snapshot-b-25-tests-en-parallele-12afa176a1-37df7f67af48",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-37df7f67af48/manifest.json",
-        "content_version": 111,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T05:12:48Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-37df7f67af48/TinyWorld-web.zip",
-        "web_sha256": "bf135a50fa00d44f1bb3a79dbe3b0ad219e951e6236278b7e83ca5681f36793b",
-        "branch_id": "b-25-tests-en-parallele-12afa176a1"
-      },
-      {
-        "tag": "snapshot-b-25-tests-en-parallele-12afa176a1-c056bfed9f95",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-c056bfed9f95/manifest.json",
-        "content_version": 110,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T05:07:44Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-c056bfed9f95/TinyWorld-web.zip",
-        "web_sha256": "a7e85075b461abd56b8056f19ff2d391f60621c71d9ca7e7b0c21bb194ad6355",
-        "branch_id": "b-25-tests-en-parallele-12afa176a1"
-      }
-    ],
     "28-exports-en-parallele": [
       {
         "tag": "snapshot-b-28-exports-en-parallele-c9ab00ce7c-1459b7ddf0c3",
