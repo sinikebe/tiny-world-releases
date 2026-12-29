@@ -249,6 +249,16 @@
     ],
     "telephone-maison-courses": [
       {
+        "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-441a573fe78b",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-441a573fe78b/manifest.json",
+        "content_version": 232,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T22:57:17Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-441a573fe78b/TinyWorld-web.zip",
+        "web_sha256": "6e1a11b3b48f1f2e7429975ef8b1b4df7701642eda0f26557e7a62d7421b3d2c",
+        "branch_id": "b-telephone-maison-courses-b540edf5cd"
+      },
+      {
         "tag": "snapshot-b-telephone-maison-courses-b540edf5cd-bc20ee568616",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-telephone-maison-courses-b540edf5cd-bc20ee568616/manifest.json",
         "content_version": 230,
