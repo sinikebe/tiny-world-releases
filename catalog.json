@@ -250,18 +250,6 @@
         "web_sha256": "73b420afafc9afb90a1681a5970119edf7d865ada72fde202773517fa37d9760",
         "branch_id": "b-telephone-maison-courses-b540edf5cd"
       }
-    ],
-    "pigeons-chats-chiens-errants": [
-      {
-        "tag": "snapshot-b-pigeons-chats-chiens-errants-298f9b9cff-804ce6fe2b78",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-pigeons-chats-chiens-errants-298f9b9cff-804ce6fe2b78/manifest.json",
-        "content_version": 198,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T21:08:01Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-pigeons-chats-chiens-errants-298f9b9cff-804ce6fe2b78/TinyWorld-web.zip",
-        "web_sha256": "24f74cb9e0c9eba5063ff9b414aa015a07884e41249e28170322faccc642b78c",
-        "branch_id": "b-pigeons-chats-chiens-errants-298f9b9cff"
-      }
     ]
   }
 }
