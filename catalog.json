@@ -118,6 +118,16 @@
     ],
     "22-runner-release": [
       {
+        "tag": "snapshot-b-22-runner-release-94c284fe3d-1cbcc4438abf",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-1cbcc4438abf/manifest.json",
+        "content_version": 57,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T01:56:43Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-1cbcc4438abf/TinyWorld-web.zip",
+        "web_sha256": "9c3a25e1e9cb52a0d93b68544980359ee35114f1b853e483e3587c015f3de824",
+        "branch_id": "b-22-runner-release-94c284fe3d"
+      },
+      {
         "tag": "snapshot-b-22-runner-release-94c284fe3d-acb6dd5e6fef",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-22-runner-release-94c284fe3d-acb6dd5e6fef/manifest.json",
         "content_version": 50,
