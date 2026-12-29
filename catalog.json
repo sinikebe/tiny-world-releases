@@ -194,6 +194,18 @@
         "web_sha256": "a7e85075b461abd56b8056f19ff2d391f60621c71d9ca7e7b0c21bb194ad6355",
         "branch_id": "b-25-tests-en-parallele-12afa176a1"
       }
+    ],
+    "28-exports-en-parallele": [
+      {
+        "tag": "snapshot-b-28-exports-en-parallele-c9ab00ce7c-1459b7ddf0c3",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-28-exports-en-parallele-c9ab00ce7c-1459b7ddf0c3/manifest.json",
+        "content_version": 110,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T05:08:30Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-28-exports-en-parallele-c9ab00ce7c-1459b7ddf0c3/TinyWorld-web.zip",
+        "web_sha256": "be8fb69d462dc706fce69ab3fb4edeef655b37719bc037de907a95f5d5ada1ab",
+        "branch_id": "b-28-exports-en-parallele-c9ab00ce7c"
+      }
     ]
   }
 }
