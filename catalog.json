@@ -452,6 +452,18 @@
         "web_sha256": "f88568968b4a986f9596f3b31f0620a4f97f2ac4eb29c36b11933613f46abf28",
         "branch_id": "b-controle-pr-worker-570a655023"
       }
+    ],
+    "53-cabriolets": [
+      {
+        "tag": "snapshot-b-53-cabriolets-e90d5c0902-5919e13ab902",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-53-cabriolets-e90d5c0902-5919e13ab902/manifest.json",
+        "content_version": 127,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T13:42:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-53-cabriolets-e90d5c0902-5919e13ab902/TinyWorld-web.zip",
+        "web_sha256": "4eb524982da14b2c42e68d312d680072e209072536f80a5668a4d5049c645cde",
+        "branch_id": "b-53-cabriolets-e90d5c0902"
+      }
     ]
   }
 }
