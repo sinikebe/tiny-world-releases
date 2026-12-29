@@ -224,28 +224,6 @@
         "web_sha256": "079bb120ca7c155513528385641ca03685f1699e4d60f18238530a6d838f6e6d",
         "branch_id": "b-6-personnages-besoins-communs-ed09521ccf"
       }
-    ],
-    "paris-reactions-police": [
-      {
-        "tag": "snapshot-b-paris-reactions-police-a5b4c22864-ca7fe1eafd1a",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-ca7fe1eafd1a/manifest.json",
-        "content_version": 224,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T23:54:38Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-ca7fe1eafd1a/TinyWorld-web.zip",
-        "web_sha256": "f0e65a0a58ffeabf7aba3f057121dcd6fb00c6c6f9b15a0617713a5348413e5c",
-        "branch_id": "b-paris-reactions-police-a5b4c22864"
-      },
-      {
-        "tag": "snapshot-b-paris-reactions-police-a5b4c22864-5cbeaddb9b0f",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-5cbeaddb9b0f/manifest.json",
-        "content_version": 223,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T23:35:37Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-paris-reactions-police-a5b4c22864-5cbeaddb9b0f/TinyWorld-web.zip",
-        "web_sha256": "718b489dfdd7dd1e1054d390cd70111a3cfcda66c5e1d8716bf15856a6fd33a0",
-        "branch_id": "b-paris-reactions-police-a5b4c22864"
-      }
     ]
   }
 }
