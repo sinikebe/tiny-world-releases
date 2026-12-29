@@ -146,6 +146,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B3/TinyWorld-web.zip",
         "web_sha256": "ba365d32e9b1afb253d874a1b12eb3b98ed35f3840c60e7e01d71a59e8146bbc"
       }
+    ],
+    "physique-de-conduite": [
+      {
+        "tag": "snapshot-b-physique-de-conduite-3462b0cd52-42f655a8dd63",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-physique-de-conduite-3462b0cd52-42f655a8dd63/manifest.json",
+        "content_version": 83,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T03:30:58Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-physique-de-conduite-3462b0cd52-42f655a8dd63/TinyWorld-web.zip",
+        "web_sha256": "40b10c7b8b3d2f24cdca34773307d385708434ab9bc4f603837529086606cb79",
+        "branch_id": "b-physique-de-conduite-3462b0cd52"
+      }
     ]
   }
 }
