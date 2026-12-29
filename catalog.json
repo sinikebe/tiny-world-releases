@@ -145,6 +145,16 @@
     ],
     "creer-et-personnaliser-les-personnages": [
       {
+        "tag": "snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-f260fb1cded2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-f260fb1cded2/manifest.json",
+        "content_version": 55,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T02:50:36Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-f260fb1cded2/TinyWorld-web.zip",
+        "web_sha256": "b1b0487ad975fbaa9d3315722f22cebde12517a973486a8f9b8bbe89ea48f524",
+        "branch_id": "b-creer-et-personnaliser-les-perso-ae8ffa29e4"
+      },
+      {
         "tag": "snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-142edbc33a43",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-creer-et-personnaliser-les-perso-ae8ffa29e4-142edbc33a43/manifest.json",
         "content_version": 54,
