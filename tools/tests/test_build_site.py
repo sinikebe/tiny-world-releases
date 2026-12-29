@@ -36,9 +36,43 @@ class BuildSiteTest(unittest.TestCase):
 
             with patch.object(build_site, "download_web", fake_download):
                 build_site.build(catalog, root / "site", "sinikebe/tiny-world-releases")
-            self.assertEqual((root / "site" / "index.html").read_text(), "game")
-            self.assertEqual((root / "site" / "branches" / "b-test-0123456789" / "index.html").read_text(), "game")
+            main = (root / "site" / "index.html").read_text()
+            branch = (root / "site" / "branches" / "b-test-0123456789" / "index.html").read_text()
+            self.assertIn("href='builds.html?branch=main&amp;tag=tag'", main)
+            self.assertIn("href='../../builds.html?branch=feature%2Ftest&amp;tag=tag'", branch)
             self.assertIn("feature/test", (root / "site" / "builds.html").read_text())
+
+    def test_every_version_has_its_own_page_and_selector(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            catalog = root / "catalog.json"
+            branch_id = "b-feature-0123456789"
+            def entry(tag):
+                return {"web_url": f"https://github.com/sinikebe/tiny-world-releases/releases/download/{tag}/TinyWorld-web.zip",
+                        "web_sha256": "a" * 64, "tag": tag, "branch_id": branch_id}
+            catalog.write_text(json.dumps({"schema": 1, "branches": {
+                "main": [entry("main-new"), entry("main-old")],
+                "feature/test": [entry("branch-new"), entry("branch-old")],
+            }}))
+            def fake_download(current, _repo, target):
+                with ZipFile(target, "w") as archive:
+                    archive.writestr("index.html", f"<html><body>{current['tag']}</body></html>")
+
+            with patch.object(build_site, "download_web", fake_download):
+                build_site.build(catalog, root / "site", "sinikebe/tiny-world-releases")
+            site = root / "site"
+            old_main_href = "versions/" + build_site.version_dir("main-old") + "/"
+            old_branch_href = "branches/" + branch_id + "/versions/" + build_site.version_dir("branch-old") + "/"
+            selector = (site / "builds.html").read_text()
+            self.assertIn(f"href='./{old_main_href}'", selector)
+            self.assertIn(f"href='{old_branch_href}'", selector)
+            self.assertIn("data-branch='feature/test' data-tag='branch-old'", selector)
+            self.assertIn("main-new", (site / "index.html").read_text())
+            self.assertIn("main-old", (site / old_main_href / "index.html").read_text())
+            self.assertIn("branch-new", (site / "branches" / branch_id / "index.html").read_text())
+            self.assertIn("branch-old", (site / old_branch_href / "index.html").read_text())
+            self.assertIn("../../builds.html?branch=main&amp;tag=main-old", (site / old_main_href / "index.html").read_text())
+            self.assertIn("../../../../builds.html?branch=feature%2Ftest&amp;tag=branch-old", (site / old_branch_href / "index.html").read_text())
 
     def test_rejects_zip_traversal(self):
         with tempfile.TemporaryDirectory() as directory:
