@@ -185,6 +185,16 @@
     ],
     "25-tests-en-parallele": [
       {
+        "tag": "snapshot-b-25-tests-en-parallele-12afa176a1-37df7f67af48",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-37df7f67af48/manifest.json",
+        "content_version": 111,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T05:12:48Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-37df7f67af48/TinyWorld-web.zip",
+        "web_sha256": "bf135a50fa00d44f1bb3a79dbe3b0ad219e951e6236278b7e83ca5681f36793b",
+        "branch_id": "b-25-tests-en-parallele-12afa176a1"
+      },
+      {
         "tag": "snapshot-b-25-tests-en-parallele-12afa176a1-c056bfed9f95",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-25-tests-en-parallele-12afa176a1-c056bfed9f95/manifest.json",
         "content_version": 110,
