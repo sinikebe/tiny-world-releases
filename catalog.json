@@ -3,6 +3,15 @@
   "branches": {
     "main": [
       {
+        "tag": "v0.2.0+103",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B103/manifest.json",
+        "content_version": 103,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T05:00:46Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B103/TinyWorld-web.zip",
+        "web_sha256": "15953006af34b1ae4c87b51bea568aad34e8e10de1e590c37730a01deac91d0f"
+      },
+      {
         "tag": "v0.2.0+97",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B97/manifest.json",
         "content_version": 97,
@@ -172,15 +181,6 @@
         "released_at": "2026-12-28T19:42:45Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B4/TinyWorld-web.zip",
         "web_sha256": "9ab07d655dfcbecf98c598d4a99eee5d34fe597dce964a5133c84a28e174bdc2"
-      },
-      {
-        "tag": "v0.2.0+3",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B3/manifest.json",
-        "content_version": 3,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-28T19:36:55Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B3/TinyWorld-web.zip",
-        "web_sha256": "ba365d32e9b1afb253d874a1b12eb3b98ed35f3840c60e7e01d71a59e8146bbc"
       }
     ],
     "39-cameras-sims": [
