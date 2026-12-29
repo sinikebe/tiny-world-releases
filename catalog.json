@@ -327,38 +327,6 @@
         "branch_id": "b-paris-montmartre-fab0e6ada8"
       }
     ],
-    "43-metro-new-york": [
-      {
-        "tag": "snapshot-b-43-metro-new-york-36716cff41-0446040bee48",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-0446040bee48/manifest.json",
-        "content_version": 119,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T11:28:42Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-0446040bee48/TinyWorld-web.zip",
-        "web_sha256": "8f480c3582d56d8624a61781789a16c0540906f6ac8cdb4f08ee3d89288c1a06",
-        "branch_id": "b-43-metro-new-york-36716cff41"
-      },
-      {
-        "tag": "snapshot-b-43-metro-new-york-36716cff41-3d50a9465cc2",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-3d50a9465cc2/manifest.json",
-        "content_version": 118,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T06:31:53Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-3d50a9465cc2/TinyWorld-web.zip",
-        "web_sha256": "60c071da957c3186bfed787b8d4e4fa16b9e2da092c8753c4b99cade1af497dd",
-        "branch_id": "b-43-metro-new-york-36716cff41"
-      },
-      {
-        "tag": "snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312/manifest.json",
-        "content_version": 117,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T06:28:50Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-43-metro-new-york-36716cff41-c6aca9bd2312/TinyWorld-web.zip",
-        "web_sha256": "318a81f3c7f938f951d6744903ff7eb8619ef1e59625e0384ea03cac3120df86",
-        "branch_id": "b-43-metro-new-york-36716cff41"
-      }
-    ],
     "10-besoins-et-ventes-du-vendeur": [
       {
         "tag": "snapshot-b-10-besoins-et-ventes-du-vendeur-22bfb437d0-6a4f3721716e",
