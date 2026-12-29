@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B25/TinyWorld-web.zip",
         "web_sha256": "a0406310a70d2a2e6c94dce30a4809722c0a8061993fc1c604b812f8e4e4802e"
       }
+    ],
+    "44-galerie-tous-modes": [
+      {
+        "tag": "snapshot-b-44-galerie-tous-modes-b4f5670f84-159d8d9ec86e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-159d8d9ec86e/manifest.json",
+        "content_version": 111,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T05:38:46Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-44-galerie-tous-modes-b4f5670f84-159d8d9ec86e/TinyWorld-web.zip",
+        "web_sha256": "b4428487eb7f7c852a12359522d923ea6e1d301445e6d760395fb84fc578d89d",
+        "branch_id": "b-44-galerie-tous-modes-b4f5670f84"
+      }
     ]
   }
 }
