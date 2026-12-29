@@ -87,6 +87,18 @@
         "web_sha256": "9b80320938a8ab63e0ce4f6cf480fb3398fd86ecc4d1677a172a981c32034d8f",
         "branch_id": "b-9-conduire-et-personnaliser-sa-v-1bb5917dba"
       }
+    ],
+    "parametres-graphiques": [
+      {
+        "tag": "snapshot-b-parametres-graphiques-e8e597a789-ba8ac1360424",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parametres-graphiques-e8e597a789-ba8ac1360424/manifest.json",
+        "content_version": 47,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-29T01:33:14Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parametres-graphiques-e8e597a789-ba8ac1360424/TinyWorld-web.zip",
+        "web_sha256": "1fd7fcc1e24ac709bb779e57c4b4b2d918155059ace77b80c6c7d64e2c290910",
+        "branch_id": "b-parametres-graphiques-e8e597a789"
+      }
     ]
   }
 }
