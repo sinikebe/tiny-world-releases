@@ -72,28 +72,6 @@
         "branch_id": "b-identifiant-prison-test-7f1727a309"
       }
     ],
-    "bateau-canal-saint-martin": [
-      {
-        "tag": "snapshot-b-bateau-canal-saint-martin-c18eeca5e8-3d9e0b9e7fd4",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-bateau-canal-saint-martin-c18eeca5e8-3d9e0b9e7fd4/manifest.json",
-        "content_version": 437,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T21:08:09Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-bateau-canal-saint-martin-c18eeca5e8-3d9e0b9e7fd4/TinyWorld-web.zip",
-        "web_sha256": "514a52f2215953f0a9bb451f1e49f5446f51de3de9dba2730efe1e66139acb37",
-        "branch_id": "b-bateau-canal-saint-martin-c18eeca5e8"
-      },
-      {
-        "tag": "snapshot-b-bateau-canal-saint-martin-c18eeca5e8-b02d07eb5ef6",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-bateau-canal-saint-martin-c18eeca5e8-b02d07eb5ef6/manifest.json",
-        "content_version": 429,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T20:07:32Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-bateau-canal-saint-martin-c18eeca5e8-b02d07eb5ef6/TinyWorld-web.zip",
-        "web_sha256": "380d3c753852f84b031b104af69b8ce7efb5ba2f4ec12d0bef5327bf83005780",
-        "branch_id": "b-bateau-canal-saint-martin-c18eeca5e8"
-      }
-    ],
     "66-conducteurs-de-car": [
       {
         "tag": "snapshot-b-66-conducteurs-de-car-6df6a82a75-8950ef6d6372",
