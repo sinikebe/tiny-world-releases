@@ -183,28 +183,6 @@
         "web_sha256": "986efb8d1ae57172216385276b2e42223bc970d25b8408daea2dcb744da5bd2c"
       }
     ],
-    "75-actions-contextuelles": [
-      {
-        "tag": "snapshot-b-75-actions-contextuelles-5e51d29fc7-c6967d046cc6",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-actions-contextuelles-5e51d29fc7-c6967d046cc6/manifest.json",
-        "content_version": 357,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T15:24:30Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-actions-contextuelles-5e51d29fc7-c6967d046cc6/TinyWorld-web.zip",
-        "web_sha256": "58a81959609a59562969cedf81e9a24585476a262badefb92a39ed7ebd21020c",
-        "branch_id": "b-75-actions-contextuelles-5e51d29fc7"
-      },
-      {
-        "tag": "snapshot-b-75-actions-contextuelles-5e51d29fc7-f2a2cc538b00",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-actions-contextuelles-5e51d29fc7-f2a2cc538b00/manifest.json",
-        "content_version": 355,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T14:47:07Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-actions-contextuelles-5e51d29fc7-f2a2cc538b00/TinyWorld-web.zip",
-        "web_sha256": "c7ca5aa112297b4a65386b0036630c18d54eea0edaad871e1115518084c575cb",
-        "branch_id": "b-75-actions-contextuelles-5e51d29fc7"
-      }
-    ],
     "112-habitants-loges": [
       {
         "tag": "snapshot-b-112-habitants-loges-9bf00fd485-a700c310d4a6",
