@@ -50,6 +50,16 @@
     ],
     "parking-colimacon": [
       {
+        "tag": "snapshot-b-parking-colimacon-86264386ff-4080e6f580ca",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parking-colimacon-86264386ff-4080e6f580ca/manifest.json",
+        "content_version": 413,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T19:34:39Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parking-colimacon-86264386ff-4080e6f580ca/TinyWorld-web.zip",
+        "web_sha256": "a7a9d3f8e1d22f747ff607ba0f8e0807253b30aa190cebc1918d946fc327f592",
+        "branch_id": "b-parking-colimacon-86264386ff"
+      },
+      {
         "tag": "snapshot-b-parking-colimacon-86264386ff-e1dcdc2b7c46",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parking-colimacon-86264386ff-e1dcdc2b7c46/manifest.json",
         "content_version": 403,
