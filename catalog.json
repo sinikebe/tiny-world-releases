@@ -95,6 +95,18 @@
         "web_sha256": "1b0295448d0d2f9851ca0b9a14ec5a700252a9f8dadc9c3a030c96d584977343",
         "branch_id": "b-66-conducteurs-de-car-6df6a82a75"
       }
+    ],
+    "police-qui-poursuit": [
+      {
+        "tag": "snapshot-b-police-qui-poursuit-d98e337e8e-edcf79115a2c",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-police-qui-poursuit-d98e337e8e-edcf79115a2c/manifest.json",
+        "content_version": 433,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T20:23:10Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-police-qui-poursuit-d98e337e8e-edcf79115a2c/TinyWorld-web.zip",
+        "web_sha256": "cf7826d62d2670ba4e43f45cfdce89cf72910a0a547b195a86c8dc2dabfda9a3",
+        "branch_id": "b-police-qui-poursuit-d98e337e8e"
+      }
     ]
   }
 }
