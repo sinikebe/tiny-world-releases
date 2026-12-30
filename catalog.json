@@ -108,18 +108,6 @@
         "branch_id": "b-conduite-pnj-31e4887644"
       }
     ],
-    "zoomer-dans-le-jeu": [
-      {
-        "tag": "snapshot-b-zoomer-dans-le-jeu-68be8e5461-35634bbe6dd5",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-zoomer-dans-le-jeu-68be8e5461-35634bbe6dd5/manifest.json",
-        "content_version": 442,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T22:37:28Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-zoomer-dans-le-jeu-68be8e5461-35634bbe6dd5/TinyWorld-web.zip",
-        "web_sha256": "0bf979ff0e1c9c093c6afaf46c0af07a32d748c2037876c71c36ff0553ba377b",
-        "branch_id": "b-zoomer-dans-le-jeu-68be8e5461"
-      }
-    ],
     "nouveaux-plats": [
       {
         "tag": "snapshot-b-nouveaux-plats-773bc8c9d2-34ea46658278",
