@@ -206,6 +206,18 @@
         "web_sha256": "3dee481eb99a8cb3c70adac182c451a41be25cd952326af33e6faaacb33fcda8",
         "branch_id": "b-92-preparer-effets-1006f24b29"
       }
+    ],
+    "75-commerce": [
+      {
+        "tag": "snapshot-b-75-commerce-61fb039f51-66ab3ad0100d",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-commerce-61fb039f51-66ab3ad0100d/manifest.json",
+        "content_version": 354,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T15:08:08Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-commerce-61fb039f51-66ab3ad0100d/TinyWorld-web.zip",
+        "web_sha256": "cdcefd12d3d7ecfc67db2589559225a623ab25fc4f1d7621d76d7a67ead1c34a",
+        "branch_id": "b-75-commerce-61fb039f51"
+      }
     ]
   }
 }
