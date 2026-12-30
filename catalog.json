@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B294/TinyWorld-web.zip",
         "web_sha256": "e8b72aad3c9caaef97071a52e7d157df59df1a29250c2aa099e17cc8593c5b35"
       }
+    ],
+    "75-actions-contextuelles": [
+      {
+        "tag": "snapshot-b-75-actions-contextuelles-5e51d29fc7-f2a2cc538b00",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-actions-contextuelles-5e51d29fc7-f2a2cc538b00/manifest.json",
+        "content_version": 355,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T14:47:07Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-actions-contextuelles-5e51d29fc7-f2a2cc538b00/TinyWorld-web.zip",
+        "web_sha256": "c7ca5aa112297b4a65386b0036630c18d54eea0edaad871e1115518084c575cb",
+        "branch_id": "b-75-actions-contextuelles-5e51d29fc7"
+      }
     ]
   }
 }
