@@ -83,6 +83,18 @@
         "web_sha256": "380d3c753852f84b031b104af69b8ce7efb5ba2f4ec12d0bef5327bf83005780",
         "branch_id": "b-bateau-canal-saint-martin-c18eeca5e8"
       }
+    ],
+    "66-conducteurs-de-car": [
+      {
+        "tag": "snapshot-b-66-conducteurs-de-car-6df6a82a75-8950ef6d6372",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-conducteurs-de-car-6df6a82a75-8950ef6d6372/manifest.json",
+        "content_version": 428,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T20:19:13Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-conducteurs-de-car-6df6a82a75-8950ef6d6372/TinyWorld-web.zip",
+        "web_sha256": "1b0295448d0d2f9851ca0b9a14ec5a700252a9f8dadc9c3a030c96d584977343",
+        "branch_id": "b-66-conducteurs-de-car-6df6a82a75"
+      }
     ]
   }
 }
