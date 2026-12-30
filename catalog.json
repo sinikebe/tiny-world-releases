@@ -141,6 +141,18 @@
         "web_sha256": "d24385245a94c792fb6ad9f969808360cdde9481f0d00dd456910144442c82dc",
         "branch_id": "b-plantage-mode-sims-6cb2a7c155"
       }
+    ],
+    "train-paris-les-pins": [
+      {
+        "tag": "snapshot-b-train-paris-les-pins-9dea858d3e-1df4281910bd",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-train-paris-les-pins-9dea858d3e-1df4281910bd/manifest.json",
+        "content_version": 453,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:14:32Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-train-paris-les-pins-9dea858d3e-1df4281910bd/TinyWorld-web.zip",
+        "web_sha256": "afa8a5e2c4967ae602584419d9f54ecc35da88538b57b587fea920d56c12c11d",
+        "branch_id": "b-train-paris-les-pins-9dea858d3e"
+      }
     ]
   }
 }
