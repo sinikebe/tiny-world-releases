@@ -128,6 +128,16 @@
     ],
     "18-cle-android-release": [
       {
+        "tag": "snapshot-b-18-cle-android-release-6ca3154752-d75d309690e3",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-18-cle-android-release-6ca3154752-d75d309690e3/manifest.json",
+        "content_version": 400,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T18:13:17Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-18-cle-android-release-6ca3154752-d75d309690e3/TinyWorld-web.zip",
+        "web_sha256": "f7c74d461165b3dd85201e3322b8ed08be673ccafa8543b387d418f6aac804c6",
+        "branch_id": "b-18-cle-android-release-6ca3154752"
+      },
+      {
         "tag": "snapshot-b-18-cle-android-release-6ca3154752-4eb0a89cea3b",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-18-cle-android-release-6ca3154752-4eb0a89cea3b/manifest.json",
         "content_version": 399,
