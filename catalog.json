@@ -151,6 +151,18 @@
         "web_sha256": "68d034d04e52414987429808411ee5eee0da2255cf3d9c285ccc8e55bc82bbae",
         "branch_id": "b-campagne-des-pins-a4a0b43eff"
       }
+    ],
+    "plantage-mode-sims": [
+      {
+        "tag": "snapshot-b-plantage-mode-sims-6cb2a7c155-57791119eaf6",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-plantage-mode-sims-6cb2a7c155-57791119eaf6/manifest.json",
+        "content_version": 443,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:09:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-plantage-mode-sims-6cb2a7c155-57791119eaf6/TinyWorld-web.zip",
+        "web_sha256": "d24385245a94c792fb6ad9f969808360cdde9481f0d00dd456910144442c82dc",
+        "branch_id": "b-plantage-mode-sims-6cb2a7c155"
+      }
     ]
   }
 }
