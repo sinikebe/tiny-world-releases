@@ -262,6 +262,18 @@
         "web_sha256": "84ce8fcb82de7abdcebd771abf14c736aec5187cde047091d554732e53a8ae38",
         "branch_id": "b-nouveaux-lieux-de-paris-69830b63af"
       }
+    ],
+    "harmoniser-marche-course": [
+      {
+        "tag": "snapshot-b-harmoniser-marche-course-29fc7b6cf3-5ef6dd24d42f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-harmoniser-marche-course-29fc7b6cf3-5ef6dd24d42f/manifest.json",
+        "content_version": 234,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:40:22Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-harmoniser-marche-course-29fc7b6cf3-5ef6dd24d42f/TinyWorld-web.zip",
+        "web_sha256": "7996bc8c326cee9d809c5a90bc6ba877f7e4c6d37e65c97c3e8812b813c46ef4",
+        "branch_id": "b-harmoniser-marche-course-29fc7b6cf3"
+      }
     ]
   }
 }
