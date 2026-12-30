@@ -86,6 +86,16 @@
     ],
     "75-vehicules-communs": [
       {
+        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-d161bbe5c5e2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-d161bbe5c5e2/manifest.json",
+        "content_version": 384,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T17:22:37Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-d161bbe5c5e2/TinyWorld-web.zip",
+        "web_sha256": "0adc5835f12367bfd4266a66861edda56fa9ebb9b39d8c2797ba344ccbe29208",
+        "branch_id": "b-75-vehicules-communs-9b614403ec"
+      },
+      {
         "tag": "snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665/manifest.json",
         "content_version": 365,
