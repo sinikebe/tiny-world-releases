@@ -274,6 +274,18 @@
         "web_sha256": "7996bc8c326cee9d809c5a90bc6ba877f7e4c6d37e65c97c3e8812b813c46ef4",
         "branch_id": "b-harmoniser-marche-course-29fc7b6cf3"
       }
+    ],
+    "benchmark-profilage": [
+      {
+        "tag": "snapshot-b-benchmark-profilage-5a4e950581-8178f5062f18",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-benchmark-profilage-5a4e950581-8178f5062f18/manifest.json",
+        "content_version": 234,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:45:31Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-benchmark-profilage-5a4e950581-8178f5062f18/TinyWorld-web.zip",
+        "web_sha256": "896e56a0d1a019154676625e36d180179049267632c24ac12a9175a5671bb4b2",
+        "branch_id": "b-benchmark-profilage-5a4e950581"
+      }
     ]
   }
 }
