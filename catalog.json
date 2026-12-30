@@ -86,6 +86,16 @@
     ],
     "police-qui-poursuit": [
       {
+        "tag": "snapshot-b-police-qui-poursuit-d98e337e8e-fb4fdccdfe7e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-police-qui-poursuit-d98e337e8e-fb4fdccdfe7e/manifest.json",
+        "content_version": 461,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:06:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-police-qui-poursuit-d98e337e8e-fb4fdccdfe7e/TinyWorld-web.zip",
+        "web_sha256": "8b503d5b4ff811df511c9c6adc342a2cc9eb0ba71f2121551e4e27b4b74c21ff",
+        "branch_id": "b-police-qui-poursuit-d98e337e8e"
+      },
+      {
         "tag": "snapshot-b-police-qui-poursuit-d98e337e8e-edcf79115a2c",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-police-qui-poursuit-d98e337e8e-edcf79115a2c/manifest.json",
         "content_version": 433,
