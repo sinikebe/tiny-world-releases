@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B231/TinyWorld-web.zip",
         "web_sha256": "f9d0880e72edc1c2622afaf08304135e3d227084c20c6b964274fae19a928fe4"
       }
+    ],
+    "75-construction-villes": [
+      {
+        "tag": "snapshot-b-75-construction-villes-ff3914815e-31a66533321b",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-construction-villes-ff3914815e-31a66533321b/manifest.json",
+        "content_version": 342,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T13:39:08Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-construction-villes-ff3914815e-31a66533321b/TinyWorld-web.zip",
+        "web_sha256": "d8ea6f46ddef956848027d906f616287c0990ec667d338295cb3346f6b8b1517",
+        "branch_id": "b-75-construction-villes-ff3914815e"
+      }
     ]
   }
 }
