@@ -119,6 +119,18 @@
         "web_sha256": "e7af07330b82e242379d0ffda401b1c495d906a59f8477517894ad1c563ae728",
         "branch_id": "b-quartiers-a-velo-et-a-pied-029bd9417c"
       }
+    ],
+    "ouverture-sans-ecran-fige": [
+      {
+        "tag": "snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-340d8d66cab8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-340d8d66cab8/manifest.json",
+        "content_version": 431,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T20:49:11Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-340d8d66cab8/TinyWorld-web.zip",
+        "web_sha256": "30c9cc2c51d4b56dc819e4a474e5f7dabccacdc9d163c72aedb78bea08f1ae7f",
+        "branch_id": "b-ouverture-sans-ecran-fige-ed2efbed41"
+      }
     ]
   }
 }
