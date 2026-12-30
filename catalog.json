@@ -119,6 +119,18 @@
         "web_sha256": "0c9da5ef7d5a86014cb129e8b55895a7d0015f5a0557ba0bf156c764b7ae020c",
         "branch_id": "b-nouveaux-plats-773bc8c9d2"
       }
+    ],
+    "campagne-des-pins": [
+      {
+        "tag": "snapshot-b-campagne-des-pins-a4a0b43eff-b36b4b84e2b4",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-campagne-des-pins-a4a0b43eff-b36b4b84e2b4/manifest.json",
+        "content_version": 446,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:06:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-campagne-des-pins-a4a0b43eff-b36b4b84e2b4/TinyWorld-web.zip",
+        "web_sha256": "68d034d04e52414987429808411ee5eee0da2255cf3d9c285ccc8e55bc82bbae",
+        "branch_id": "b-campagne-des-pins-a4a0b43eff"
+      }
     ]
   }
 }
