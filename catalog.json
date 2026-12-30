@@ -218,6 +218,18 @@
         "web_sha256": "1163c906ba9748ade27b71f2d7e26f915f9c85c4ac16692c6f6e6bd7f68a8f52",
         "branch_id": "b-75-cycle-jour-nuit-commun-8f0888411b"
       }
+    ],
+    "desactiver-test-general-paris": [
+      {
+        "tag": "snapshot-b-desactiver-test-general-paris-ef6c56a603-9f91b9b9b902",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-desactiver-test-general-paris-ef6c56a603-9f91b9b9b902/manifest.json",
+        "content_version": 233,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:04:44Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-desactiver-test-general-paris-ef6c56a603-9f91b9b9b902/TinyWorld-web.zip",
+        "web_sha256": "d973e7a08b3faa05cc37e7caaff82b4538fec125a83a3a6b30b20258198f9bff",
+        "branch_id": "b-desactiver-test-general-paris-ef6c56a603"
+      }
     ]
   }
 }
