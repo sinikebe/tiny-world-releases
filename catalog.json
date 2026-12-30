@@ -125,6 +125,18 @@
         "web_sha256": "ef65bbd0a2ca24e3cec75a9a872018f7aabe907f3b9f3f881cddbdba89e0e222",
         "branch_id": "b-identifiant-prison-test-7f1727a309"
       }
+    ],
+    "56-tests-simultanes": [
+      {
+        "tag": "snapshot-b-56-tests-simultanes-4029b4bd57-c539a972122b",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-simultanes-4029b4bd57-c539a972122b/manifest.json",
+        "content_version": 404,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T19:14:39Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-simultanes-4029b4bd57-c539a972122b/TinyWorld-web.zip",
+        "web_sha256": "68fce21b622adb051a4f233c6fa57e362220cde92bef81e2f9a6b15a6dbdc66c",
+        "branch_id": "b-56-tests-simultanes-4029b4bd57"
+      }
     ]
   }
 }
