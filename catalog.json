@@ -205,18 +205,6 @@
         "branch_id": "b-75-actions-contextuelles-5e51d29fc7"
       }
     ],
-    "92-preparer-effets": [
-      {
-        "tag": "snapshot-b-92-preparer-effets-1006f24b29-28d554252b45",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-92-preparer-effets-1006f24b29-28d554252b45/manifest.json",
-        "content_version": 355,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T15:05:23Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-92-preparer-effets-1006f24b29-28d554252b45/TinyWorld-web.zip",
-        "web_sha256": "3dee481eb99a8cb3c70adac182c451a41be25cd952326af33e6faaacb33fcda8",
-        "branch_id": "b-92-preparer-effets-1006f24b29"
-      }
-    ],
     "112-habitants-loges": [
       {
         "tag": "snapshot-b-112-habitants-loges-9bf00fd485-a700c310d4a6",
