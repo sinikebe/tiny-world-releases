@@ -243,18 +243,6 @@
         "branch_id": "b-courses-au-caddie-400463b04f"
       }
     ],
-    "garder-5-builds": [
-      {
-        "tag": "snapshot-b-garder-5-builds-450e24626a-c5820ff7b46e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-garder-5-builds-450e24626a-c5820ff7b46e/manifest.json",
-        "content_version": 365,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T16:49:19Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-garder-5-builds-450e24626a-c5820ff7b46e/TinyWorld-web.zip",
-        "web_sha256": "da46ed82b4ce85824b61207adb64579b8b3fde4b836ec606eb071abcb101d6e7",
-        "branch_id": "b-garder-5-builds-450e24626a"
-      }
-    ],
     "parler": [
       {
         "tag": "snapshot-b-parler-ce73b45bf0-14a0d728add9",
