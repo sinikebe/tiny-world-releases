@@ -182,18 +182,6 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B238/TinyWorld-web.zip",
         "web_sha256": "a73af34b1d94e8fb8fe54d6d65e33bf05cc8fff02b8a95989d4cc45492eec72a"
       }
-    ],
-    "75-pause-et-besoins": [
-      {
-        "tag": "snapshot-b-75-pause-et-besoins-51b0a9719e-dc3d4fda5756",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-pause-et-besoins-51b0a9719e-dc3d4fda5756/manifest.json",
-        "content_version": 348,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T13:57:04Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-pause-et-besoins-51b0a9719e-dc3d4fda5756/TinyWorld-web.zip",
-        "web_sha256": "4c6cccc8c9922ed3e4e2b064ab346880795d643b437870709bef2bdc55c4eed6",
-        "branch_id": "b-75-pause-et-besoins-51b0a9719e"
-      }
     ]
   }
 }
