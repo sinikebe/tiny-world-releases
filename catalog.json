@@ -95,18 +95,6 @@
         "web_sha256": "afa8a5e2c4967ae602584419d9f54ecc35da88538b57b587fea920d56c12c11d",
         "branch_id": "b-train-paris-les-pins-9dea858d3e"
       }
-    ],
-    "dernieres-transitions-sans-fondu-fige": [
-      {
-        "tag": "snapshot-b-dernieres-transitions-sans-fondu-76cdad924b-6b360c8fd373",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-dernieres-transitions-sans-fondu-76cdad924b-6b360c8fd373/manifest.json",
-        "content_version": 462,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T23:19:26Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-dernieres-transitions-sans-fondu-76cdad924b-6b360c8fd373/TinyWorld-web.zip",
-        "web_sha256": "43a73155efa5d1219f00ed5282b63bd38ca5f98afe223378e5fe3b7556e4147b",
-        "branch_id": "b-dernieres-transitions-sans-fondu-76cdad924b"
-      }
     ]
   }
 }
