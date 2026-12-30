@@ -274,6 +274,18 @@
         "web_sha256": "896e56a0d1a019154676625e36d180179049267632c24ac12a9175a5671bb4b2",
         "branch_id": "b-benchmark-profilage-5a4e950581"
       }
+    ],
+    "lieux-emblematiques-de-paris": [
+      {
+        "tag": "snapshot-b-lieux-emblematiques-de-paris-4910e2810c-d938afc579aa",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-lieux-emblematiques-de-paris-4910e2810c-d938afc579aa/manifest.json",
+        "content_version": 246,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:57:20Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-lieux-emblematiques-de-paris-4910e2810c-d938afc579aa/TinyWorld-web.zip",
+        "web_sha256": "ed4890193c14abceb91c2fd4c23c9e20736230e7ab198aed6c50da60a1836d95",
+        "branch_id": "b-lieux-emblematiques-de-paris-4910e2810c"
+      }
     ]
   }
 }
