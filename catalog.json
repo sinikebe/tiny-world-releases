@@ -194,18 +194,6 @@
         "web_sha256": "76be7d34020db9d8bd3ac02a50ef458455a8aab513f2117f83f0687b004f2ebc",
         "branch_id": "b-91-new-york-dans-paris-549b24777a"
       }
-    ],
-    "92-camera-animaux-paris": [
-      {
-        "tag": "snapshot-b-92-camera-animaux-paris-379990fb72-348f82606dd0",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-92-camera-animaux-paris-379990fb72-348f82606dd0/manifest.json",
-        "content_version": 323,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T11:16:34Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-92-camera-animaux-paris-379990fb72-348f82606dd0/TinyWorld-web.zip",
-        "web_sha256": "2dfdc4b3ce523d73643ffbe727e5f0da81f2c5dd9b2bb445b7f3039c5d0c6498",
-        "branch_id": "b-92-camera-animaux-paris-379990fb72"
-      }
     ]
   }
 }
