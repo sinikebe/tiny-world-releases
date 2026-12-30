@@ -239,6 +239,16 @@
     ],
     "harmoniser-marche-course": [
       {
+        "tag": "snapshot-b-harmoniser-marche-course-29fc7b6cf3-353aee9f2e8f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-harmoniser-marche-course-29fc7b6cf3-353aee9f2e8f/manifest.json",
+        "content_version": 257,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T02:23:11Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-harmoniser-marche-course-29fc7b6cf3-353aee9f2e8f/TinyWorld-web.zip",
+        "web_sha256": "3358d47649e32e477fcd3403e9a122ee6d5f04591de84c5fab166032cd2a182e",
+        "branch_id": "b-harmoniser-marche-course-29fc7b6cf3"
+      },
+      {
         "tag": "snapshot-b-harmoniser-marche-course-29fc7b6cf3-5ef6dd24d42f",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-harmoniser-marche-course-29fc7b6cf3-5ef6dd24d42f/manifest.json",
         "content_version": 234,
