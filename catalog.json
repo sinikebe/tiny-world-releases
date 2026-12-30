@@ -86,6 +86,16 @@
     ],
     "cuisiner-a-la-main": [
       {
+        "tag": "snapshot-b-cuisiner-a-la-main-b9e5f7e73d-da62172ca8dc",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-da62172ca8dc/manifest.json",
+        "content_version": 500,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:46:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-da62172ca8dc/TinyWorld-web.zip",
+        "web_sha256": "47488bd3514c084f29e1be1d9f006cf98d8f90b2f98eaa624cfaed5b82f90bef",
+        "branch_id": "b-cuisiner-a-la-main-b9e5f7e73d"
+      },
+      {
         "tag": "snapshot-b-cuisiner-a-la-main-b9e5f7e73d-f308d0cbb8b8",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-f308d0cbb8b8/manifest.json",
         "content_version": 468,
