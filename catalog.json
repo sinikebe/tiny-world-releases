@@ -254,18 +254,6 @@
         "web_sha256": "d2249c460a3b3ad0548b0a65297ea6cba331826316d3e5d93684bcac20d927a7",
         "branch_id": "b-se-souvenir-39b61b2c3e"
       }
-    ],
-    "112-etages-divises": [
-      {
-        "tag": "snapshot-b-112-etages-divises-0adb58910b-cefe2d6c5ecc",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-112-etages-divises-0adb58910b-cefe2d6c5ecc/manifest.json",
-        "content_version": 369,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T17:07:09Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-112-etages-divises-0adb58910b-cefe2d6c5ecc/TinyWorld-web.zip",
-        "web_sha256": "e8e0452c9dae3a338d710089ff01e53f8adfa594bf540e142a25cd0536d9666f",
-        "branch_id": "b-112-etages-divises-0adb58910b"
-      }
     ]
   }
 }
