@@ -95,18 +95,6 @@
         "web_sha256": "1b0295448d0d2f9851ca0b9a14ec5a700252a9f8dadc9c3a030c96d584977343",
         "branch_id": "b-66-conducteurs-de-car-6df6a82a75"
       }
-    ],
-    "petit-train-sans-chargement": [
-      {
-        "tag": "snapshot-b-petit-train-sans-chargement-7554bd2a30-faee413854b1",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-petit-train-sans-chargement-7554bd2a30-faee413854b1/manifest.json",
-        "content_version": 429,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T20:21:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-petit-train-sans-chargement-7554bd2a30-faee413854b1/TinyWorld-web.zip",
-        "web_sha256": "277501177589e11671398c9578ef38944c31a31eac3bf1d5f4ba0bda0cbefff6",
-        "branch_id": "b-petit-train-sans-chargement-7554bd2a30"
-      }
     ]
   }
 }
