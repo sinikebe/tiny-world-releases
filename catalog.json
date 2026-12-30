@@ -129,6 +129,18 @@
         "web_sha256": "50cd14dc032731a114eac0887749ef322af17cc2ec8eb7067f7409a327f17c91",
         "branch_id": "b-passage-sans-foule-de25666ba6"
       }
+    ],
+    "livraisons-des-pins": [
+      {
+        "tag": "snapshot-b-livraisons-des-pins-045f9a867d-9fe0b009a733",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-9fe0b009a733/manifest.json",
+        "content_version": 495,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:48:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-9fe0b009a733/TinyWorld-web.zip",
+        "web_sha256": "53ba53b9503d891cd5eaa480e3777580dcbc68506ac16670dab19930368e4f2b",
+        "branch_id": "b-livraisons-des-pins-045f9a867d"
+      }
     ]
   }
 }
