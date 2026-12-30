@@ -182,18 +182,6 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B258/TinyWorld-web.zip",
         "web_sha256": "1fef637a49813c188650fd5283a8ef0822a0fd9758a5c1a16c3b532001a04f3f"
       }
-    ],
-    "112-registre-habitants": [
-      {
-        "tag": "snapshot-b-112-registre-habitants-191ec1ef7a-371fd6efa201",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-112-registre-habitants-191ec1ef7a-371fd6efa201/manifest.json",
-        "content_version": 350,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T14:09:37Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-112-registre-habitants-191ec1ef7a-371fd6efa201/TinyWorld-web.zip",
-        "web_sha256": "a30c88f0d61c86c9edd2cfa3afec037f9a99ddb25baf1d5f08a58a050dc145fb",
-        "branch_id": "b-112-registre-habitants-191ec1ef7a"
-      }
     ]
   }
 }
