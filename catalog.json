@@ -131,6 +131,18 @@
         "web_sha256": "30c9cc2c51d4b56dc819e4a474e5f7dabccacdc9d163c72aedb78bea08f1ae7f",
         "branch_id": "b-ouverture-sans-ecran-fige-ed2efbed41"
       }
+    ],
+    "conduite-pnj": [
+      {
+        "tag": "snapshot-b-conduite-pnj-31e4887644-05b8a73046b1",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-05b8a73046b1/manifest.json",
+        "content_version": 432,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T20:54:37Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-05b8a73046b1/TinyWorld-web.zip",
+        "web_sha256": "a0fc0c65d130f31cce11b32ecf808c8cbd804735e5ad478eb4b3187a93e6f1e7",
+        "branch_id": "b-conduite-pnj-31e4887644"
+      }
     ]
   }
 }
