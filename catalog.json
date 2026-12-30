@@ -206,6 +206,18 @@
         "web_sha256": "8bed89bd022289a0328797e143efb37d6cbe500da57fab2d9ca1d8e656020efe",
         "branch_id": "b-75-personnalisation-vehicules-9cfb325733"
       }
+    ],
+    "75-cycle-jour-nuit-commun": [
+      {
+        "tag": "snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-8b21c110d2c4",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-8b21c110d2c4/manifest.json",
+        "content_version": 226,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T00:55:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-8b21c110d2c4/TinyWorld-web.zip",
+        "web_sha256": "1163c906ba9748ade27b71f2d7e26f915f9c85c4ac16692c6f6e6bd7f68a8f52",
+        "branch_id": "b-75-cycle-jour-nuit-commun-8f0888411b"
+      }
     ]
   }
 }
