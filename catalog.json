@@ -105,6 +105,18 @@
         "web_sha256": "cd5be15dd217fd3ef089f1651cc1d3847da0899acb776934bbf3aaab3acf8fc1",
         "branch_id": "b-amendes-et-prison-21e0f3b5aa"
       }
+    ],
+    "identifiant-prison-test": [
+      {
+        "tag": "snapshot-b-identifiant-prison-test-7f1727a309-9a7a393969bf",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-identifiant-prison-test-7f1727a309-9a7a393969bf/manifest.json",
+        "content_version": 399,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T17:31:01Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-identifiant-prison-test-7f1727a309-9a7a393969bf/TinyWorld-web.zip",
+        "web_sha256": "ef65bbd0a2ca24e3cec75a9a872018f7aabe907f3b9f3f881cddbdba89e0e222",
+        "branch_id": "b-identifiant-prison-test-7f1727a309"
+      }
     ]
   }
 }
