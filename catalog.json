@@ -194,18 +194,6 @@
         "web_sha256": "0de10249973f1a59778152fbd14f795a89cfb3d815c9c5e5e96ad9ba5248d6bc",
         "branch_id": "b-personnages-alleges-0d859f9e03"
       }
-    ],
-    "103-ressources-chantier": [
-      {
-        "tag": "snapshot-b-103-ressources-chantier-0730c23a56-33dd8dfc61ea",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-103-ressources-chantier-0730c23a56-33dd8dfc61ea/manifest.json",
-        "content_version": 335,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T12:59:09Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-103-ressources-chantier-0730c23a56-33dd8dfc61ea/TinyWorld-web.zip",
-        "web_sha256": "8df714fbee49d90993bbf876fd4b0c53acd9d7f65f40445534a0f79618b0c0bf",
-        "branch_id": "b-103-ressources-chantier-0730c23a56"
-      }
     ]
   }
 }
