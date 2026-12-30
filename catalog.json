@@ -119,6 +119,18 @@
         "web_sha256": "0c9da5ef7d5a86014cb129e8b55895a7d0015f5a0557ba0bf156c764b7ae020c",
         "branch_id": "b-nouveaux-plats-773bc8c9d2"
       }
+    ],
+    "train-des-pins-qui-ne-part-pas": [
+      {
+        "tag": "snapshot-b-train-des-pins-qui-ne-part-pas-846e19479e-b6753c9d02f7",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-train-des-pins-qui-ne-part-pas-846e19479e-b6753c9d02f7/manifest.json",
+        "content_version": 443,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T22:57:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-train-des-pins-qui-ne-part-pas-846e19479e-b6753c9d02f7/TinyWorld-web.zip",
+        "web_sha256": "c72b458006c1fc8e7057c49563c2f649dd17f08af9f2d363705df73666c7aa91",
+        "branch_id": "b-train-des-pins-qui-ne-part-pas-846e19479e"
+      }
     ]
   }
 }
