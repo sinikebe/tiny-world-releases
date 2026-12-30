@@ -218,6 +218,18 @@
         "web_sha256": "10b9de6fe1da97ca456acb303609179897c7ae679482eb06340d9c4d03ab6363",
         "branch_id": "b-parking-colimacon-86264386ff"
       }
+    ],
+    "cuisiner-au-stand": [
+      {
+        "tag": "snapshot-b-cuisiner-au-stand-4662decc04-8e046f4b1b7d",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-au-stand-4662decc04-8e046f4b1b7d/manifest.json",
+        "content_version": 371,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T16:33:13Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-au-stand-4662decc04-8e046f4b1b7d/TinyWorld-web.zip",
+        "web_sha256": "e27d35a3e597d4c1659f6d07ec4fc913ae696bdc928e5605824bd73035d67683",
+        "branch_id": "b-cuisiner-au-stand-4662decc04"
+      }
     ]
   }
 }
