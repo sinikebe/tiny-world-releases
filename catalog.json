@@ -129,6 +129,18 @@
         "web_sha256": "53ba53b9503d891cd5eaa480e3777580dcbc68506ac16670dab19930368e4f2b",
         "branch_id": "b-livraisons-des-pins-045f9a867d"
       }
+    ],
+    "caddie-epicerie-des-pins": [
+      {
+        "tag": "snapshot-b-caddie-epicerie-des-pins-e429a94c71-b20df13c95d5",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-caddie-epicerie-des-pins-e429a94c71-b20df13c95d5/manifest.json",
+        "content_version": 492,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:50:29Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-caddie-epicerie-des-pins-e429a94c71-b20df13c95d5/TinyWorld-web.zip",
+        "web_sha256": "f9feb74287bd59fa2d46b8ecc7b3fa3aaca9d98bf17dcb8e81f091e92bcb8cfe",
+        "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
+      }
     ]
   }
 }
