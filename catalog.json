@@ -147,6 +147,18 @@
         "web_sha256": "7087d6d92f0888a65237401b331abdff8e9f58b73048e9b97f5e4a85eec970c6",
         "branch_id": "b-18-cle-android-release-6ca3154752"
       }
+    ],
+    "56-ci-sur-zoomies": [
+      {
+        "tag": "snapshot-b-56-ci-sur-zoomies-ee350c22e3-05261b770139",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-ci-sur-zoomies-ee350c22e3-05261b770139/manifest.json",
+        "content_version": 401,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T18:30:20Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-ci-sur-zoomies-ee350c22e3-05261b770139/TinyWorld-web.zip",
+        "web_sha256": "8619b679a9f1d483ab5ca64791f9ecbbba0fb2751818c0312272ee8926274fd2",
+        "branch_id": "b-56-ci-sur-zoomies-ee350c22e3"
+      }
     ]
   }
 }
