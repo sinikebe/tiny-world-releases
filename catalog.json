@@ -150,6 +150,16 @@
     ],
     "56-ci-sur-zoomies": [
       {
+        "tag": "snapshot-b-56-ci-sur-zoomies-ee350c22e3-99d82be098db",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-ci-sur-zoomies-ee350c22e3-99d82be098db/manifest.json",
+        "content_version": 402,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T18:44:19Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-ci-sur-zoomies-ee350c22e3-99d82be098db/TinyWorld-web.zip",
+        "web_sha256": "f352339b8a90cf27cff832d1de29a33fed858d1a6eb785feb2c70975a3938fca",
+        "branch_id": "b-56-ci-sur-zoomies-ee350c22e3"
+      },
+      {
         "tag": "snapshot-b-56-ci-sur-zoomies-ee350c22e3-05261b770139",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-ci-sur-zoomies-ee350c22e3-05261b770139/manifest.json",
         "content_version": 401,
