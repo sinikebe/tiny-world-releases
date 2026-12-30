@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B212/TinyWorld-web.zip",
         "web_sha256": "6c96c60f71758010a8c7e478255d4e79ab7d11ea92e876cb9ac9fe718c212e37"
       }
+    ],
+    "101-couleur-autonomie": [
+      {
+        "tag": "snapshot-b-101-couleur-autonomie-b7bea26503-1776fb4bed14",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-101-couleur-autonomie-b7bea26503-1776fb4bed14/manifest.json",
+        "content_version": 333,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T12:46:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-101-couleur-autonomie-b7bea26503-1776fb4bed14/TinyWorld-web.zip",
+        "web_sha256": "cb815ec00a4e005c75f6a8b869cdd6af670bb6d114450fdfeafaec21edb1fcb3",
+        "branch_id": "b-101-couleur-autonomie-b7bea26503"
+      }
     ]
   }
 }
