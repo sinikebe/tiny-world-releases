@@ -94,18 +94,6 @@
         "branch_id": "b-75-vehicules-communs-9b614403ec"
       }
     ],
-    "courses-au-caddie": [
-      {
-        "tag": "snapshot-b-courses-au-caddie-400463b04f-14bf9ccb4534",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-courses-au-caddie-400463b04f-14bf9ccb4534/manifest.json",
-        "content_version": 368,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T16:43:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-courses-au-caddie-400463b04f-14bf9ccb4534/TinyWorld-web.zip",
-        "web_sha256": "6467114a532f69e0f6be7049e6e57d419b8dc4187785fa5c0d32a0441b735ee7",
-        "branch_id": "b-courses-au-caddie-400463b04f"
-      }
-    ],
     "se-souvenir": [
       {
         "tag": "snapshot-b-se-souvenir-39b61b2c3e-37c67fefe377",
