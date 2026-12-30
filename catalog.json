@@ -194,6 +194,18 @@
         "web_sha256": "feda25c6a96c5860177da761233143d331d80feb97262946aa5f76cacdc2d8de",
         "branch_id": "b-112-habitants-loges-9bf00fd485"
       }
+    ],
+    "tout-se-paie": [
+      {
+        "tag": "snapshot-b-tout-se-paie-6eab9dc102-de71cf95337e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tout-se-paie-6eab9dc102-de71cf95337e/manifest.json",
+        "content_version": 373,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T16:25:48Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tout-se-paie-6eab9dc102-de71cf95337e/TinyWorld-web.zip",
+        "web_sha256": "f9cc25f7bec322498ac8169f4a30266116ba98a768dde57f47ff0253e5eb8554",
+        "branch_id": "b-tout-se-paie-6eab9dc102"
+      }
     ]
   }
 }
