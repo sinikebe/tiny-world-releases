@@ -128,6 +128,16 @@
     ],
     "56-tests-simultanes": [
       {
+        "tag": "snapshot-b-56-tests-simultanes-4029b4bd57-4c089797eae9",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-simultanes-4029b4bd57-4c089797eae9/manifest.json",
+        "content_version": 406,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T19:24:10Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-simultanes-4029b4bd57-4c089797eae9/TinyWorld-web.zip",
+        "web_sha256": "dee78ad5288f3a9185094230c1e6606b6d7925b6913b3ed48dc1745018d09eb8",
+        "branch_id": "b-56-tests-simultanes-4029b4bd57"
+      },
+      {
         "tag": "snapshot-b-56-tests-simultanes-4029b4bd57-c539a972122b",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-simultanes-4029b4bd57-c539a972122b/manifest.json",
         "content_version": 404,
