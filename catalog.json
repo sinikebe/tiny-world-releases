@@ -197,6 +197,16 @@
     ],
     "75-personnalisation-vehicules": [
       {
+        "tag": "snapshot-b-75-personnalisation-vehicules-9cfb325733-4cbe897605af",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-4cbe897605af/manifest.json",
+        "content_version": 244,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:50:13Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-4cbe897605af/TinyWorld-web.zip",
+        "web_sha256": "b3b42b0621a818b98b4c8cc1ef97094d61d1d5f798ec189ba0624d635b09bedc",
+        "branch_id": "b-75-personnalisation-vehicules-9cfb325733"
+      },
+      {
         "tag": "snapshot-b-75-personnalisation-vehicules-9cfb325733-7dfeabcf1f5e",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-7dfeabcf1f5e/manifest.json",
         "content_version": 235,
