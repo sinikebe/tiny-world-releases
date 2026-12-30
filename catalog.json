@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B164/TinyWorld-web.zip",
         "web_sha256": "b8d3f728b72bb919826eef98be93ca48e9ef926dc3d20b2c9d4c03c4746b5073"
       }
+    ],
+    "75-coffres-voitures": [
+      {
+        "tag": "snapshot-b-75-coffres-voitures-11414370cb-75e992566225",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-coffres-voitures-11414370cb-75e992566225/manifest.json",
+        "content_version": 320,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T10:51:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-coffres-voitures-11414370cb-75e992566225/TinyWorld-web.zip",
+        "web_sha256": "3a0fed41109133dcbe3f8a408c4be582dcf1c0ad9dd2bd3a61e32dcda6217e21",
+        "branch_id": "b-75-coffres-voitures-11414370cb"
+      }
     ]
   }
 }
