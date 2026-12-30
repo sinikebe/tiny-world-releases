@@ -185,6 +185,16 @@
     ],
     "91-new-york-dans-paris": [
       {
+        "tag": "snapshot-b-91-new-york-dans-paris-549b24777a-c636725c348d",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-91-new-york-dans-paris-549b24777a-c636725c348d/manifest.json",
+        "content_version": 327,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T12:09:32Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-91-new-york-dans-paris-549b24777a-c636725c348d/TinyWorld-web.zip",
+        "web_sha256": "8011ad6428f246b67c944b69ab734825857cdc0ac667affc15b0c963bdf9e35d",
+        "branch_id": "b-91-new-york-dans-paris-549b24777a"
+      },
+      {
         "tag": "snapshot-b-91-new-york-dans-paris-549b24777a-66f831916c5c",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-91-new-york-dans-paris-549b24777a-66f831916c5c/manifest.json",
         "content_version": 322,
