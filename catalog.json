@@ -216,6 +216,18 @@
         "web_sha256": "1eff6f77d6c3cf05044e576ad0f4d96092d94da2b283af8393b6b381d5460078",
         "branch_id": "b-100-optimisations-jeu-6de2445616"
       }
+    ],
+    "87-route-et-banque": [
+      {
+        "tag": "snapshot-b-87-route-et-banque-09ff5f40da-313c4c64cb96",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-87-route-et-banque-09ff5f40da-313c4c64cb96/manifest.json",
+        "content_version": 327,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T12:13:36Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-87-route-et-banque-09ff5f40da-313c4c64cb96/TinyWorld-web.zip",
+        "web_sha256": "c08eb14b2af2cb20a893f8412b190f74cff18d3ba2e11a5a719dba8bb4b9f9b9",
+        "branch_id": "b-87-route-et-banque-09ff5f40da"
+      }
     ]
   }
 }
