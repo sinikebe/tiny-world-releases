@@ -219,6 +219,16 @@
     ],
     "75-cycle-jour-nuit-commun": [
       {
+        "tag": "snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-143f14116f63",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-143f14116f63/manifest.json",
+        "content_version": 234,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:28:37Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-143f14116f63/TinyWorld-web.zip",
+        "web_sha256": "1d3dd2bca9177db973d8ff56b55b09781ca387791eaa1c6794c4694e0baf0764",
+        "branch_id": "b-75-cycle-jour-nuit-commun-8f0888411b"
+      },
+      {
         "tag": "snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-8b21c110d2c4",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-cycle-jour-nuit-commun-8f0888411b-8b21c110d2c4/manifest.json",
         "content_version": 226,
