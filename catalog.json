@@ -108,6 +108,16 @@
     ],
     "conduite-pnj": [
       {
+        "tag": "snapshot-b-conduite-pnj-31e4887644-0c564aef91a8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-0c564aef91a8/manifest.json",
+        "content_version": 445,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:08:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-0c564aef91a8/TinyWorld-web.zip",
+        "web_sha256": "d3c12e598404447abd14a39f90160c98b7dfc9efcc255a9ec2069113774a1ede",
+        "branch_id": "b-conduite-pnj-31e4887644"
+      },
+      {
         "tag": "snapshot-b-conduite-pnj-31e4887644-05b8a73046b1",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-05b8a73046b1/manifest.json",
         "content_version": 432,
