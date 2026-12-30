@@ -183,48 +183,6 @@
         "web_sha256": "1259539228baec19419c95b3270789f8d937d4a14bdde122512f5c265e6ea12c"
       }
     ],
-    "75-personnalisation-vehicules": [
-      {
-        "tag": "snapshot-b-75-personnalisation-vehicules-9cfb325733-3f3386b5dd2c",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-3f3386b5dd2c/manifest.json",
-        "content_version": 260,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T02:21:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-3f3386b5dd2c/TinyWorld-web.zip",
-        "web_sha256": "58a45cb6af59510a6b58517f16d140a65dd25d1cb0935175bc54e4b4474f8557",
-        "branch_id": "b-75-personnalisation-vehicules-9cfb325733"
-      },
-      {
-        "tag": "snapshot-b-75-personnalisation-vehicules-9cfb325733-4cbe897605af",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-4cbe897605af/manifest.json",
-        "content_version": 244,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T01:50:13Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-4cbe897605af/TinyWorld-web.zip",
-        "web_sha256": "b3b42b0621a818b98b4c8cc1ef97094d61d1d5f798ec189ba0624d635b09bedc",
-        "branch_id": "b-75-personnalisation-vehicules-9cfb325733"
-      },
-      {
-        "tag": "snapshot-b-75-personnalisation-vehicules-9cfb325733-7dfeabcf1f5e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-7dfeabcf1f5e/manifest.json",
-        "content_version": 235,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T01:07:08Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-7dfeabcf1f5e/TinyWorld-web.zip",
-        "web_sha256": "127590c3e8ebe8e65fa5830bc6a3c1871d42a182111455299ae693cf4e782351",
-        "branch_id": "b-75-personnalisation-vehicules-9cfb325733"
-      },
-      {
-        "tag": "snapshot-b-75-personnalisation-vehicules-9cfb325733-78b7604120bd",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-78b7604120bd/manifest.json",
-        "content_version": 226,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T00:38:08Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-personnalisation-vehicules-9cfb325733-78b7604120bd/TinyWorld-web.zip",
-        "web_sha256": "8bed89bd022289a0328797e143efb37d6cbe500da57fab2d9ca1d8e656020efe",
-        "branch_id": "b-75-personnalisation-vehicules-9cfb325733"
-      }
-    ],
     "66-stand-dans-la-rue": [
       {
         "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-aa3946d1c2ca",
