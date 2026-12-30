@@ -239,18 +239,6 @@
         "branch_id": "b-66-stand-dans-la-rue-788c57f302"
       }
     ],
-    "nouveaux-lieux-de-paris": [
-      {
-        "tag": "snapshot-b-nouveaux-lieux-de-paris-69830b63af-e50a5d3ccb59",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-nouveaux-lieux-de-paris-69830b63af-e50a5d3ccb59/manifest.json",
-        "content_version": 240,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T01:25:34Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-nouveaux-lieux-de-paris-69830b63af-e50a5d3ccb59/TinyWorld-web.zip",
-        "web_sha256": "84ce8fcb82de7abdcebd771abf14c736aec5187cde047091d554732e53a8ae38",
-        "branch_id": "b-nouveaux-lieux-de-paris-69830b63af"
-      }
-    ],
     "harmoniser-marche-course": [
       {
         "tag": "snapshot-b-harmoniser-marche-course-29fc7b6cf3-5ef6dd24d42f",
