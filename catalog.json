@@ -71,6 +71,18 @@
         "web_sha256": "ef65bbd0a2ca24e3cec75a9a872018f7aabe907f3b9f3f881cddbdba89e0e222",
         "branch_id": "b-identifiant-prison-test-7f1727a309"
       }
+    ],
+    "bateau-canal-saint-martin": [
+      {
+        "tag": "snapshot-b-bateau-canal-saint-martin-c18eeca5e8-b02d07eb5ef6",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-bateau-canal-saint-martin-c18eeca5e8-b02d07eb5ef6/manifest.json",
+        "content_version": 429,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T20:07:32Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-bateau-canal-saint-martin-c18eeca5e8-b02d07eb5ef6/TinyWorld-web.zip",
+        "web_sha256": "380d3c753852f84b031b104af69b8ce7efb5ba2f4ec12d0bef5327bf83005780",
+        "branch_id": "b-bateau-canal-saint-martin-c18eeca5e8"
+      }
     ]
   }
 }
