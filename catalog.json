@@ -3,6 +3,15 @@
   "branches": {
     "main": [
       {
+        "tag": "v0.2.0+238",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B238/manifest.json",
+        "content_version": 238,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T02:25:02Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B238/TinyWorld-web.zip",
+        "web_sha256": "a73af34b1d94e8fb8fe54d6d65e33bf05cc8fff02b8a95989d4cc45492eec72a"
+      },
+      {
         "tag": "v0.2.0+234",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B234/manifest.json",
         "content_version": 234,
@@ -172,15 +181,6 @@
         "released_at": "2026-12-29T05:40:10Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B115/TinyWorld-web.zip",
         "web_sha256": "b458266762562e09379842411872f8f343ab607b6779874b76a9f8b6cdc85768"
-      },
-      {
-        "tag": "v0.2.0+113",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B113/manifest.json",
-        "content_version": 113,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T05:38:09Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B113/TinyWorld-web.zip",
-        "web_sha256": "15c4ae9e60ff50b17f5d5561579584be1c6f6d1882f04a601c48b29218262349"
       }
     ],
     "75-personnalisation-vehicules": [
