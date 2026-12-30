@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B162/TinyWorld-web.zip",
         "web_sha256": "b14dfaca62790277d87ad520f996bbb258c893048ac888ccc7b5f127c7136da0"
       }
+    ],
+    "75-commandes-conduite": [
+      {
+        "tag": "snapshot-b-75-commandes-conduite-85c06e0d4d-8acc1f73311d",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-commandes-conduite-85c06e0d4d-8acc1f73311d/manifest.json",
+        "content_version": 318,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T10:10:50Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-commandes-conduite-85c06e0d4d-8acc1f73311d/TinyWorld-web.zip",
+        "web_sha256": "c54506963fa5ec0ef5901ee5c483c07089606af704c21f435885fd83487d31a6",
+        "branch_id": "b-75-commandes-conduite-85c06e0d4d"
+      }
     ]
   }
 }
