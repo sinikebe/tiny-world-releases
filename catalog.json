@@ -94,18 +94,6 @@
         "branch_id": "b-se-souvenir-39b61b2c3e"
       }
     ],
-    "amendes-et-prison": [
-      {
-        "tag": "snapshot-b-amendes-et-prison-21e0f3b5aa-329b94184e06",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-amendes-et-prison-21e0f3b5aa-329b94184e06/manifest.json",
-        "content_version": 397,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T17:26:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-amendes-et-prison-21e0f3b5aa-329b94184e06/TinyWorld-web.zip",
-        "web_sha256": "cd5be15dd217fd3ef089f1651cc1d3847da0899acb776934bbf3aaab3acf8fc1",
-        "branch_id": "b-amendes-et-prison-21e0f3b5aa"
-      }
-    ],
     "identifiant-prison-test": [
       {
         "tag": "snapshot-b-identifiant-prison-test-7f1727a309-9a7a393969bf",
