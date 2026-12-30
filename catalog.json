@@ -185,6 +185,16 @@
     ],
     "benchmark-profilage": [
       {
+        "tag": "snapshot-b-benchmark-profilage-5a4e950581-3b123214e507",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-benchmark-profilage-5a4e950581-3b123214e507/manifest.json",
+        "content_version": 314,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T03:31:03Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-benchmark-profilage-5a4e950581-3b123214e507/TinyWorld-web.zip",
+        "web_sha256": "47ad07af397539f17ce8047e24381064b9263962e35f0da25b4a1883a263a54d",
+        "branch_id": "b-benchmark-profilage-5a4e950581"
+      },
+      {
         "tag": "snapshot-b-benchmark-profilage-5a4e950581-db8d4c5a5652",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-benchmark-profilage-5a4e950581-db8d4c5a5652/manifest.json",
         "content_version": 306,
