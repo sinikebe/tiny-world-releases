@@ -278,6 +278,18 @@
         "web_sha256": "4fcccc1ec0d779649d7fd5ba1a4cf1ba0e8c04b5b1672dd7290a94d600e61b49",
         "branch_id": "b-parler-ce73b45bf0"
       }
+    ],
+    "se-souvenir": [
+      {
+        "tag": "snapshot-b-se-souvenir-39b61b2c3e-37c67fefe377",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-se-souvenir-39b61b2c3e-37c67fefe377/manifest.json",
+        "content_version": 381,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T16:52:18Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-se-souvenir-39b61b2c3e-37c67fefe377/TinyWorld-web.zip",
+        "web_sha256": "d2249c460a3b3ad0548b0a65297ea6cba331826316d3e5d93684bcac20d927a7",
+        "branch_id": "b-se-souvenir-39b61b2c3e"
+      }
     ]
   }
 }
