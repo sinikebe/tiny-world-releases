@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B225/TinyWorld-web.zip",
         "web_sha256": "1df3ddf25325a26f09427b782fa1ebde92a52f7477ee3c50b9a503b79a03b43b"
       }
+    ],
+    "75-inventaires": [
+      {
+        "tag": "snapshot-b-75-inventaires-354ad68b41-5a8fabce8fd2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-inventaires-354ad68b41-5a8fabce8fd2/manifest.json",
+        "content_version": 339,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T13:29:13Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-inventaires-354ad68b41-5a8fabce8fd2/TinyWorld-web.zip",
+        "web_sha256": "6e4c2133c1cb79cc00798ae45939e44041b7eae0251f77869435a4d7901d34a8",
+        "branch_id": "b-75-inventaires-354ad68b41"
+      }
     ]
   }
 }
