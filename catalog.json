@@ -182,6 +182,18 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B153/TinyWorld-web.zip",
         "web_sha256": "7ad15053255549ba1f9408ae5651e9caa72c69aebdd52c03aa68cf79d55d1b85"
       }
+    ],
+    "88-crash-chargement-paris": [
+      {
+        "tag": "snapshot-b-88-crash-chargement-paris-3e1a3dbde5-6a9f49baad6e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-88-crash-chargement-paris-3e1a3dbde5-6a9f49baad6e/manifest.json",
+        "content_version": 316,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T09:56:47Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-88-crash-chargement-paris-3e1a3dbde5-6a9f49baad6e/TinyWorld-web.zip",
+        "web_sha256": "3228235a30d6d7115b10ab3a1eeb03c4764773f4edbd68428ffc9b245e5bcf41",
+        "branch_id": "b-88-crash-chargement-paris-3e1a3dbde5"
+      }
     ]
   }
 }
