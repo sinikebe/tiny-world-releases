@@ -270,6 +270,18 @@
         "web_sha256": "896e56a0d1a019154676625e36d180179049267632c24ac12a9175a5671bb4b2",
         "branch_id": "b-benchmark-profilage-5a4e950581"
       }
+    ],
+    "modes-camera": [
+      {
+        "tag": "snapshot-b-modes-camera-4f215ed148-b44d11654fba",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-modes-camera-4f215ed148-b44d11654fba/manifest.json",
+        "content_version": 255,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T02:25:40Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-modes-camera-4f215ed148-b44d11654fba/TinyWorld-web.zip",
+        "web_sha256": "fed2a178a9f53957ef0695a42843df6873566a57ea3904554b5576d6c1742559",
+        "branch_id": "b-modes-camera-4f215ed148"
+      }
     ]
   }
 }
