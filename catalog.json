@@ -218,6 +218,18 @@
         "web_sha256": "cdcefd12d3d7ecfc67db2589559225a623ab25fc4f1d7621d76d7a67ead1c34a",
         "branch_id": "b-75-commerce-61fb039f51"
       }
+    ],
+    "112-habitants-loges": [
+      {
+        "tag": "snapshot-b-112-habitants-loges-9bf00fd485-a700c310d4a6",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-112-habitants-loges-9bf00fd485-a700c310d4a6/manifest.json",
+        "content_version": 354,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T15:17:19Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-112-habitants-loges-9bf00fd485-a700c310d4a6/TinyWorld-web.zip",
+        "web_sha256": "feda25c6a96c5860177da761233143d331d80feb97262946aa5f76cacdc2d8de",
+        "branch_id": "b-112-habitants-loges-9bf00fd485"
+      }
     ]
   }
 }
