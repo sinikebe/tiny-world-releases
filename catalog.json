@@ -182,18 +182,6 @@
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B234/TinyWorld-web.zip",
         "web_sha256": "0a35b59b98343bf45f1f7eb74ddb8cef98780029f1ab6689d63366a446355071"
       }
-    ],
-    "75-sauvegardes": [
-      {
-        "tag": "snapshot-b-75-sauvegardes-5ddfc45499-2aa9ecd83743",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-sauvegardes-5ddfc45499-2aa9ecd83743/manifest.json",
-        "content_version": 341,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T13:45:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-sauvegardes-5ddfc45499-2aa9ecd83743/TinyWorld-web.zip",
-        "web_sha256": "e418dcb581a925a44ceced35d7eb4a1054d3dddee1aeed6299a8b29033dab335",
-        "branch_id": "b-75-sauvegardes-5ddfc45499"
-      }
     ]
   }
 }
