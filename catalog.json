@@ -108,18 +108,6 @@
         "branch_id": "b-police-qui-poursuit-d98e337e8e"
       }
     ],
-    "quartiers-a-velo-et-a-pied": [
-      {
-        "tag": "snapshot-b-quartiers-a-velo-et-a-pied-029bd9417c-bcd0825f8e71",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-quartiers-a-velo-et-a-pied-029bd9417c-bcd0825f8e71/manifest.json",
-        "content_version": 433,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T20:42:39Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-quartiers-a-velo-et-a-pied-029bd9417c-bcd0825f8e71/TinyWorld-web.zip",
-        "web_sha256": "e7af07330b82e242379d0ffda401b1c495d906a59f8477517894ad1c563ae728",
-        "branch_id": "b-quartiers-a-velo-et-a-pied-029bd9417c"
-      }
-    ],
     "ouverture-sans-ecran-fige": [
       {
         "tag": "snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-340d8d66cab8",
