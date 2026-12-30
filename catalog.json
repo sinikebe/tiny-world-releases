@@ -106,28 +106,6 @@
         "branch_id": "b-police-qui-poursuit-d98e337e8e"
       }
     ],
-    "conduite-pnj": [
-      {
-        "tag": "snapshot-b-conduite-pnj-31e4887644-0c564aef91a8",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-0c564aef91a8/manifest.json",
-        "content_version": 445,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T23:08:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-0c564aef91a8/TinyWorld-web.zip",
-        "web_sha256": "d3c12e598404447abd14a39f90160c98b7dfc9efcc255a9ec2069113774a1ede",
-        "branch_id": "b-conduite-pnj-31e4887644"
-      },
-      {
-        "tag": "snapshot-b-conduite-pnj-31e4887644-05b8a73046b1",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-05b8a73046b1/manifest.json",
-        "content_version": 432,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T20:54:37Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-conduite-pnj-31e4887644-05b8a73046b1/TinyWorld-web.zip",
-        "web_sha256": "a0fc0c65d130f31cce11b32ecf808c8cbd804735e5ad478eb4b3187a93e6f1e7",
-        "branch_id": "b-conduite-pnj-31e4887644"
-      }
-    ],
     "nouveaux-plats": [
       {
         "tag": "snapshot-b-nouveaux-plats-773bc8c9d2-34ea46658278",
