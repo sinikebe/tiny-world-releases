@@ -48,18 +48,6 @@
         "web_sha256": "7f92e80563176ba0a21d1be77ecd5b839ccd02df30b520b4f3831c6decd54f21"
       }
     ],
-    "tout-se-paie": [
-      {
-        "tag": "snapshot-b-tout-se-paie-6eab9dc102-de71cf95337e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tout-se-paie-6eab9dc102-de71cf95337e/manifest.json",
-        "content_version": 373,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T16:25:48Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tout-se-paie-6eab9dc102-de71cf95337e/TinyWorld-web.zip",
-        "web_sha256": "f9cc25f7bec322498ac8169f4a30266116ba98a768dde57f47ff0253e5eb8554",
-        "branch_id": "b-tout-se-paie-6eab9dc102"
-      }
-    ],
     "parking-colimacon": [
       {
         "tag": "snapshot-b-parking-colimacon-86264386ff-d0d220a938f3",
