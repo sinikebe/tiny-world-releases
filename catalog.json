@@ -228,6 +228,18 @@
         "web_sha256": "1163c906ba9748ade27b71f2d7e26f915f9c85c4ac16692c6f6e6bd7f68a8f52",
         "branch_id": "b-75-cycle-jour-nuit-commun-8f0888411b"
       }
+    ],
+    "66-stand-dans-la-rue": [
+      {
+        "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc/manifest.json",
+        "content_version": 236,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T01:17:14Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc/TinyWorld-web.zip",
+        "web_sha256": "02ff9ce3f5e134b629e0787e25bb1d3851538c218e29aedd3736f67c1b7610b8",
+        "branch_id": "b-66-stand-dans-la-rue-788c57f302"
+      }
     ]
   }
 }
