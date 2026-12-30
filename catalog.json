@@ -204,6 +204,18 @@
         "web_sha256": "76be7d34020db9d8bd3ac02a50ef458455a8aab513f2117f83f0687b004f2ebc",
         "branch_id": "b-91-new-york-dans-paris-549b24777a"
       }
+    ],
+    "100-optimisations-jeu": [
+      {
+        "tag": "snapshot-b-100-optimisations-jeu-6de2445616-7553c4a3d0aa",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-100-optimisations-jeu-6de2445616-7553c4a3d0aa/manifest.json",
+        "content_version": 329,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T12:12:14Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-100-optimisations-jeu-6de2445616-7553c4a3d0aa/TinyWorld-web.zip",
+        "web_sha256": "1eff6f77d6c3cf05044e576ad0f4d96092d94da2b283af8393b6b381d5460078",
+        "branch_id": "b-100-optimisations-jeu-6de2445616"
+      }
     ]
   }
 }
