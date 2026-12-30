@@ -282,6 +282,18 @@
         "web_sha256": "fed2a178a9f53957ef0695a42843df6873566a57ea3904554b5576d6c1742559",
         "branch_id": "b-modes-camera-4f215ed148"
       }
+    ],
+    "9-route-sans-chargement": [
+      {
+        "tag": "snapshot-b-9-route-sans-chargement-42548b7637-bbe516208cf2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-route-sans-chargement-42548b7637-bbe516208cf2/manifest.json",
+        "content_version": 265,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T02:26:36Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-9-route-sans-chargement-42548b7637-bbe516208cf2/TinyWorld-web.zip",
+        "web_sha256": "45724bafa84a5a126f81d93b5aa74822e0c1e25a58e381c066d63abd5ed3a62e",
+        "branch_id": "b-9-route-sans-chargement-42548b7637"
+      }
     ]
   }
 }
