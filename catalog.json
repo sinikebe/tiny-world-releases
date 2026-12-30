@@ -125,6 +125,18 @@
         "web_sha256": "ef65bbd0a2ca24e3cec75a9a872018f7aabe907f3b9f3f881cddbdba89e0e222",
         "branch_id": "b-identifiant-prison-test-7f1727a309"
       }
+    ],
+    "18-cle-android-release": [
+      {
+        "tag": "snapshot-b-18-cle-android-release-6ca3154752-4eb0a89cea3b",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-18-cle-android-release-6ca3154752-4eb0a89cea3b/manifest.json",
+        "content_version": 399,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T18:09:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-18-cle-android-release-6ca3154752-4eb0a89cea3b/TinyWorld-web.zip",
+        "web_sha256": "7087d6d92f0888a65237401b331abdff8e9f58b73048e9b97f5e4a85eec970c6",
+        "branch_id": "b-18-cle-android-release-6ca3154752"
+      }
     ]
   }
 }
