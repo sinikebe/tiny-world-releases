@@ -194,18 +194,6 @@
         "web_sha256": "feda25c6a96c5860177da761233143d331d80feb97262946aa5f76cacdc2d8de",
         "branch_id": "b-112-habitants-loges-9bf00fd485"
       }
-    ],
-    "115-site-emploi": [
-      {
-        "tag": "snapshot-b-115-site-emploi-04cdf8fd35-2a32cc9fd3a6",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-115-site-emploi-04cdf8fd35-2a32cc9fd3a6/manifest.json",
-        "content_version": 365,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T15:37:46Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-115-site-emploi-04cdf8fd35-2a32cc9fd3a6/TinyWorld-web.zip",
-        "web_sha256": "56a63395ce7e1123661a4c2c6d2149653bc4ab9219b4ca835821248370e5b90f",
-        "branch_id": "b-115-site-emploi-04cdf8fd35"
-      }
     ]
   }
 }
