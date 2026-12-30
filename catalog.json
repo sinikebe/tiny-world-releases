@@ -3,6 +3,15 @@
   "branches": {
     "main": [
       {
+        "tag": "v0.2.0+271",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B271/manifest.json",
+        "content_version": 271,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T03:03:42Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B271/TinyWorld-web.zip",
+        "web_sha256": "89f971191ede09eedea7d89c41a477d359c29b879dd5d5f4fe776f6606dd0cf3"
+      },
+      {
         "tag": "v0.2.0+258",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B258/manifest.json",
         "content_version": 258,
@@ -172,15 +181,6 @@
         "released_at": "2026-12-29T14:48:15Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B129/TinyWorld-web.zip",
         "web_sha256": "41cd3410cf732054d3d67cc32a0f51873c156933181151703dfca82759245c63"
-      },
-      {
-        "tag": "v0.2.0+120",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B120/manifest.json",
-        "content_version": 120,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T11:47:50Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B120/TinyWorld-web.zip",
-        "web_sha256": "1259539228baec19419c95b3270789f8d937d4a14bdde122512f5c265e6ea12c"
       }
     ],
     "66-stand-dans-la-rue": [
