@@ -194,28 +194,6 @@
         "web_sha256": "891b47a0c0f2b2ed1bfe5a7135db4aa89345673a6775195e5097d52e37f38998",
         "branch_id": "b-66-stand-gerant-0e08e4c4c1"
       }
-    ],
-    "parkings-magasins-et-bateaux": [
-      {
-        "tag": "snapshot-b-parkings-magasins-et-bateaux-5519261265-861982499d4e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parkings-magasins-et-bateaux-5519261265-861982499d4e/manifest.json",
-        "content_version": 230,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T00:28:16Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parkings-magasins-et-bateaux-5519261265-861982499d4e/TinyWorld-web.zip",
-        "web_sha256": "2547ae8f71a9ab8e1f40f8ed85975996817391c2feaeab9de09af824ff316178",
-        "branch_id": "b-parkings-magasins-et-bateaux-5519261265"
-      },
-      {
-        "tag": "snapshot-b-parkings-magasins-et-bateaux-5519261265-7fc80e50d41a",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parkings-magasins-et-bateaux-5519261265-7fc80e50d41a/manifest.json",
-        "content_version": 229,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T00:03:04Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-parkings-magasins-et-bateaux-5519261265-7fc80e50d41a/TinyWorld-web.zip",
-        "web_sha256": "081d68e32a7d2ec0ffde581bdf85196b42f0bc9f976a1ff53b204412c05d9e84",
-        "branch_id": "b-parkings-magasins-et-bateaux-5519261265"
-      }
     ]
   }
 }
