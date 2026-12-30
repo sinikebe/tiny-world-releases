@@ -261,6 +261,16 @@
     ],
     "modes-camera": [
       {
+        "tag": "snapshot-b-modes-camera-4f215ed148-97ae9a337266",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-modes-camera-4f215ed148-97ae9a337266/manifest.json",
+        "content_version": 261,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T02:39:10Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-modes-camera-4f215ed148-97ae9a337266/TinyWorld-web.zip",
+        "web_sha256": "fad41bd286859156d378a35203acdfbc77339d1c0b15ce0922350566c6e9ab29",
+        "branch_id": "b-modes-camera-4f215ed148"
+      },
+      {
         "tag": "snapshot-b-modes-camera-4f215ed148-b44d11654fba",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-modes-camera-4f215ed148-b44d11654fba/manifest.json",
         "content_version": 255,
