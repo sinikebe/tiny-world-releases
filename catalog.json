@@ -48,58 +48,6 @@
         "web_sha256": "5cd84f1965862a5597e4273b07e0e9908b135ff6ec7a126b643ed731eec3d16e"
       }
     ],
-    "75-vehicules-communs": [
-      {
-        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-b63ddc5fd642",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-b63ddc5fd642/manifest.json",
-        "content_version": 426,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T19:52:42Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-b63ddc5fd642/TinyWorld-web.zip",
-        "web_sha256": "596a6cfa3b17e1c2cde29b5552dcd03993e01effeafda4478ffdbef5ce54286a",
-        "branch_id": "b-75-vehicules-communs-9b614403ec"
-      },
-      {
-        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-176cdde9167a",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-176cdde9167a/manifest.json",
-        "content_version": 417,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T19:35:13Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-176cdde9167a/TinyWorld-web.zip",
-        "web_sha256": "397ce4959698fb0eb300d0d23cb2c65f59aac7d641ba0c6229607e6c00713d7b",
-        "branch_id": "b-75-vehicules-communs-9b614403ec"
-      },
-      {
-        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-6d7d6727c386",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-6d7d6727c386/manifest.json",
-        "content_version": 406,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T17:42:17Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-6d7d6727c386/TinyWorld-web.zip",
-        "web_sha256": "7d6587846763940f740c3136327ed39f1176e044938f4da7a897c9f2124dbdf4",
-        "branch_id": "b-75-vehicules-communs-9b614403ec"
-      },
-      {
-        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-d161bbe5c5e2",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-d161bbe5c5e2/manifest.json",
-        "content_version": 384,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T17:22:37Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-d161bbe5c5e2/TinyWorld-web.zip",
-        "web_sha256": "0adc5835f12367bfd4266a66861edda56fa9ebb9b39d8c2797ba344ccbe29208",
-        "branch_id": "b-75-vehicules-communs-9b614403ec"
-      },
-      {
-        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665/manifest.json",
-        "content_version": 365,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T16:40:59Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665/TinyWorld-web.zip",
-        "web_sha256": "317dd9c5b7c6669e5d4694ea76eba1ae45853e4b13cbc0c3b79b031234a9eca3",
-        "branch_id": "b-75-vehicules-communs-9b614403ec"
-      }
-    ],
     "se-souvenir": [
       {
         "tag": "snapshot-b-se-souvenir-39b61b2c3e-37c67fefe377",
