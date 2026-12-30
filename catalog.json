@@ -227,6 +227,16 @@
     ],
     "66-stand-dans-la-rue": [
       {
+        "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-948cd24c9737",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-948cd24c9737/manifest.json",
+        "content_version": 261,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T02:29:14Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-948cd24c9737/TinyWorld-web.zip",
+        "web_sha256": "fd19e5a00476405a4bbf2b38dd3968c019cbdfdf9a17640d634de6b6e10a6538",
+        "branch_id": "b-66-stand-dans-la-rue-788c57f302"
+      },
+      {
         "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc/manifest.json",
         "content_version": 236,
