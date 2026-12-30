@@ -95,6 +95,18 @@
         "web_sha256": "938db2ba8973d9a0c63571d163a27d085e73837cee63e56214ff10c16e64fca5",
         "branch_id": "b-cuisiner-a-la-main-b9e5f7e73d"
       }
+    ],
+    "textes-sur-le-fil-du-jeu": [
+      {
+        "tag": "snapshot-b-textes-sur-le-fil-du-jeu-867dda4411-8cdb335a976f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-textes-sur-le-fil-du-jeu-867dda4411-8cdb335a976f/manifest.json",
+        "content_version": 484,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T23:43:30Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-textes-sur-le-fil-du-jeu-867dda4411-8cdb335a976f/TinyWorld-web.zip",
+        "web_sha256": "65c72e9e8325e39ee44f56a485fb435322c57778be6cd9434d511def440726dd",
+        "branch_id": "b-textes-sur-le-fil-du-jeu-867dda4411"
+      }
     ]
   }
 }
