@@ -194,6 +194,18 @@
         "web_sha256": "cb815ec00a4e005c75f6a8b869cdd6af670bb6d114450fdfeafaec21edb1fcb3",
         "branch_id": "b-101-couleur-autonomie-b7bea26503"
       }
+    ],
+    "personnages-alleges": [
+      {
+        "tag": "snapshot-b-personnages-alleges-0d859f9e03-5fe8ac2c2706",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-personnages-alleges-0d859f9e03-5fe8ac2c2706/manifest.json",
+        "content_version": 333,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T12:49:30Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-personnages-alleges-0d859f9e03-5fe8ac2c2706/TinyWorld-web.zip",
+        "web_sha256": "0de10249973f1a59778152fbd14f795a89cfb3d815c9c5e5e96ad9ba5248d6bc",
+        "branch_id": "b-personnages-alleges-0d859f9e03"
+      }
     ]
   }
 }
