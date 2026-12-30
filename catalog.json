@@ -3,6 +3,15 @@
   "branches": {
     "main": [
       {
+        "tag": "v0.2.0+319",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B319/manifest.json",
+        "content_version": 319,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T10:18:00Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B319/TinyWorld-web.zip",
+        "web_sha256": "784e77b53b9121893a64d8a9c3afd64bbbb496a54901d7c6f72b78fc529c31dc"
+      },
+      {
         "tag": "v0.2.0+317",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B317/manifest.json",
         "content_version": 317,
@@ -172,15 +181,6 @@
         "released_at": "2026-12-29T17:27:39Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B164/TinyWorld-web.zip",
         "web_sha256": "b8d3f728b72bb919826eef98be93ca48e9ef926dc3d20b2c9d4c03c4746b5073"
-      },
-      {
-        "tag": "v0.2.0+162",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B162/manifest.json",
-        "content_version": 162,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-29T16:05:03Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/v0.2.0%2B162/TinyWorld-web.zip",
-        "web_sha256": "b14dfaca62790277d87ad520f996bbb258c893048ac888ccc7b5f127c7136da0"
       }
     ]
   }
