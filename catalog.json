@@ -194,6 +194,18 @@
         "web_sha256": "76be7d34020db9d8bd3ac02a50ef458455a8aab513f2117f83f0687b004f2ebc",
         "branch_id": "b-91-new-york-dans-paris-549b24777a"
       }
+    ],
+    "75-code-inutilise": [
+      {
+        "tag": "snapshot-b-75-code-inutilise-bb9c16f88f-093f2deee334",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-code-inutilise-bb9c16f88f-093f2deee334/manifest.json",
+        "content_version": 325,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T11:50:53Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-code-inutilise-bb9c16f88f-093f2deee334/TinyWorld-web.zip",
+        "web_sha256": "a6ddb18f9c03deb15ddab0c9b5fc505d2fc191d8965ef07ba82f38bf60f75b6d",
+        "branch_id": "b-75-code-inutilise-bb9c16f88f"
+      }
     ]
   }
 }
