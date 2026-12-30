@@ -183,38 +183,6 @@
         "web_sha256": "41cd3410cf732054d3d67cc32a0f51873c156933181151703dfca82759245c63"
       }
     ],
-    "66-stand-dans-la-rue": [
-      {
-        "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-aa3946d1c2ca",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-aa3946d1c2ca/manifest.json",
-        "content_version": 282,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T02:54:00Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-aa3946d1c2ca/TinyWorld-web.zip",
-        "web_sha256": "667cee4a96a6796eb988c918d996a48851f48dd728b92f0dc6b45d204a77f0a6",
-        "branch_id": "b-66-stand-dans-la-rue-788c57f302"
-      },
-      {
-        "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-948cd24c9737",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-948cd24c9737/manifest.json",
-        "content_version": 261,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T02:29:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-948cd24c9737/TinyWorld-web.zip",
-        "web_sha256": "fd19e5a00476405a4bbf2b38dd3968c019cbdfdf9a17640d634de6b6e10a6538",
-        "branch_id": "b-66-stand-dans-la-rue-788c57f302"
-      },
-      {
-        "tag": "snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc/manifest.json",
-        "content_version": 236,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T01:17:14Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-stand-dans-la-rue-788c57f302-4843995ec0fc/TinyWorld-web.zip",
-        "web_sha256": "02ff9ce3f5e134b629e0787e25bb1d3851538c218e29aedd3736f67c1b7610b8",
-        "branch_id": "b-66-stand-dans-la-rue-788c57f302"
-      }
-    ],
     "benchmark-profilage": [
       {
         "tag": "snapshot-b-benchmark-profilage-5a4e950581-eeb8a340922a",
