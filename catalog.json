@@ -230,6 +230,18 @@
         "web_sha256": "e27d35a3e597d4c1659f6d07ec4fc913ae696bdc928e5605824bd73035d67683",
         "branch_id": "b-cuisiner-au-stand-4662decc04"
       }
+    ],
+    "75-vehicules-communs": [
+      {
+        "tag": "snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665/manifest.json",
+        "content_version": 365,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T16:40:59Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-75-vehicules-communs-9b614403ec-4f9b5ae81665/TinyWorld-web.zip",
+        "web_sha256": "317dd9c5b7c6669e5d4694ea76eba1ae45853e4b13cbc0c3b79b031234a9eca3",
+        "branch_id": "b-75-vehicules-communs-9b614403ec"
+      }
     ]
   }
 }
