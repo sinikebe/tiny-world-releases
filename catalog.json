@@ -120,6 +120,16 @@
     ],
     "ouverture-sans-ecran-fige": [
       {
+        "tag": "snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-86e5c24075a8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-86e5c24075a8/manifest.json",
+        "content_version": 436,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-30T21:13:50Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-86e5c24075a8/TinyWorld-web.zip",
+        "web_sha256": "5271f81a9b13c8af4793e387a724e83928e8b206dbf637fcf8753eaba136ffc5",
+        "branch_id": "b-ouverture-sans-ecran-fige-ed2efbed41"
+      },
+      {
         "tag": "snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-340d8d66cab8",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-ouverture-sans-ecran-fige-ed2efbed41-340d8d66cab8/manifest.json",
         "content_version": 431,
