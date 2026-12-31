@@ -118,6 +118,16 @@
     ],
     "148-fiche-commune": [
       {
+        "tag": "snapshot-b-148-fiche-commune-cd92b24dac-de01df05ae06",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-fiche-commune-cd92b24dac-de01df05ae06/manifest.json",
+        "content_version": 524,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T04:03:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-fiche-commune-cd92b24dac-de01df05ae06/TinyWorld-web.zip",
+        "web_sha256": "bbb0be5de31d2500eb9c7845bb1b7079481149b0800a0652596e793f73c68621",
+        "branch_id": "b-148-fiche-commune-cd92b24dac"
+      },
+      {
         "tag": "snapshot-b-148-fiche-commune-cd92b24dac-f8d75c6324d4",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-fiche-commune-cd92b24dac-f8d75c6324d4/manifest.json",
         "content_version": 523,
