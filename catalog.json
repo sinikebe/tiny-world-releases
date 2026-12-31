@@ -115,6 +115,18 @@
         "web_sha256": "f9feb74287bd59fa2d46b8ecc7b3fa3aaca9d98bf17dcb8e81f091e92bcb8cfe",
         "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
       }
+    ],
+    "148-fiche-commune": [
+      {
+        "tag": "snapshot-b-148-fiche-commune-cd92b24dac-09cc96ce3847",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-fiche-commune-cd92b24dac-09cc96ce3847/manifest.json",
+        "content_version": 520,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T02:48:03Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-fiche-commune-cd92b24dac-09cc96ce3847/TinyWorld-web.zip",
+        "web_sha256": "4aeba7993d8edb5391528c5416fb05b32dc9f32ae827509d7d4d1c8ffc6b5d30",
+        "branch_id": "b-148-fiche-commune-cd92b24dac"
+      }
     ]
   }
 }
