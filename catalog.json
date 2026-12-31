@@ -170,6 +170,16 @@
     ],
     "148-vie-loin-du-joueur": [
       {
+        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-4a8d3c0bdaaa",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-4a8d3c0bdaaa/manifest.json",
+        "content_version": 556,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T23:55:37Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-4a8d3c0bdaaa/TinyWorld-web.zip",
+        "web_sha256": "2465aa5b4523a0bd9d53b94a2872959ee6dbbd6e5d38dd0cb9def69894b75056",
+        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
+      },
+      {
         "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-af59b4687239",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-af59b4687239/manifest.json",
         "content_version": 553,
