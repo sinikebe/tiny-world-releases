@@ -118,6 +118,16 @@
     ],
     "148-moteur-commun": [
       {
+        "tag": "snapshot-b-148-moteur-commun-61e9deac55-4cd9cf4411d8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-4cd9cf4411d8/manifest.json",
+        "content_version": 532,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T08:52:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-4cd9cf4411d8/TinyWorld-web.zip",
+        "web_sha256": "0794383acdb528e9e8dff54163d41357d25ef9acf92005e12fa7a6f06caaa2d5",
+        "branch_id": "b-148-moteur-commun-61e9deac55"
+      },
+      {
         "tag": "snapshot-b-148-moteur-commun-61e9deac55-4c06fd924355",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-4c06fd924355/manifest.json",
         "content_version": 531,
@@ -155,16 +165,6 @@
         "released_at": "2026-12-31T04:56:55Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-41ac1a20567a/TinyWorld-web.zip",
         "web_sha256": "98804607bacd9370caf3c983aa2596c5dd0451f16bba9876a0eb13ace1583f48",
-        "branch_id": "b-148-moteur-commun-61e9deac55"
-      },
-      {
-        "tag": "snapshot-b-148-moteur-commun-61e9deac55-0625b4f390d4",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-0625b4f390d4/manifest.json",
-        "content_version": 525,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T04:24:08Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-0625b4f390d4/TinyWorld-web.zip",
-        "web_sha256": "33541bfb9a7d16cd0ed2fee47ae8e5f0397d9a9f9f32531484b8de4e4d348877",
         "branch_id": "b-148-moteur-commun-61e9deac55"
       }
     ],
