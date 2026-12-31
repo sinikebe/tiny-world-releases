@@ -62,6 +62,16 @@
     ],
     "66-conducteurs-de-car": [
       {
+        "tag": "snapshot-b-66-conducteurs-de-car-6df6a82a75-5f65fa2c5664",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-conducteurs-de-car-6df6a82a75-5f65fa2c5664/manifest.json",
+        "content_version": 518,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T00:20:07Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-conducteurs-de-car-6df6a82a75-5f65fa2c5664/TinyWorld-web.zip",
+        "web_sha256": "d0b1dcc80fa8500bc19aca1e88cc8d838690672dad6273233218a23114529ead",
+        "branch_id": "b-66-conducteurs-de-car-6df6a82a75"
+      },
+      {
         "tag": "snapshot-b-66-conducteurs-de-car-6df6a82a75-8b2f5ee4278b",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-66-conducteurs-de-car-6df6a82a75-8b2f5ee4278b/manifest.json",
         "content_version": 502,
