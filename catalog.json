@@ -115,58 +115,6 @@
         "web_sha256": "f9feb74287bd59fa2d46b8ecc7b3fa3aaca9d98bf17dcb8e81f091e92bcb8cfe",
         "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
       }
-    ],
-    "148-metiers-horaires": [
-      {
-        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-9454c95ac3fa",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-9454c95ac3fa/manifest.json",
-        "content_version": 546,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T14:15:57Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-9454c95ac3fa/TinyWorld-web.zip",
-        "web_sha256": "c251a2220b6a78a84c6f28a2bb83517f64a8f687f4a4bb300dd4cf92ba60ac39",
-        "branch_id": "b-148-metiers-horaires-6ff8627e04"
-      },
-      {
-        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-a05d332728ca",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-a05d332728ca/manifest.json",
-        "content_version": 542,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T11:10:30Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-a05d332728ca/TinyWorld-web.zip",
-        "web_sha256": "5929dbc76d313b107cf339b1b604cc807224df7cac26b2d196bbdfa2a4564e48",
-        "branch_id": "b-148-metiers-horaires-6ff8627e04"
-      },
-      {
-        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-58ee7bd5336f",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-58ee7bd5336f/manifest.json",
-        "content_version": 541,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T10:34:04Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-58ee7bd5336f/TinyWorld-web.zip",
-        "web_sha256": "e8698a805b445818b1915aafd3c8eb6d2db4e5e9c56cd71e114378e2121b06a0",
-        "branch_id": "b-148-metiers-horaires-6ff8627e04"
-      },
-      {
-        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-18a629cddbcf",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-18a629cddbcf/manifest.json",
-        "content_version": 540,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T09:52:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-18a629cddbcf/TinyWorld-web.zip",
-        "web_sha256": "3759a5065a6f2d0b9aa5ca65368c1a4a8aedb0763afd4debed2cc66ec1b9a48a",
-        "branch_id": "b-148-metiers-horaires-6ff8627e04"
-      },
-      {
-        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a/manifest.json",
-        "content_version": 536,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T08:57:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a/TinyWorld-web.zip",
-        "web_sha256": "a3e19b3475bafb87440e6e86e2eb1e5ed54afb78bd0c426345e00a22aa287e56",
-        "branch_id": "b-148-metiers-horaires-6ff8627e04"
-      }
     ]
   }
 }
