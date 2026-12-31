@@ -118,6 +118,16 @@
     ],
     "148-choix-et-autonomie": [
       {
+        "tag": "snapshot-b-148-choix-et-autonomie-6d50a83911-3253fb4d230b",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-3253fb4d230b/manifest.json",
+        "content_version": 553,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T23:52:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-3253fb4d230b/TinyWorld-web.zip",
+        "web_sha256": "cab5f19fbe692f245884ed417b740d3f5fba5e89d694156fbd4a60f50d51d59c",
+        "branch_id": "b-148-choix-et-autonomie-6d50a83911"
+      },
+      {
         "tag": "snapshot-b-148-choix-et-autonomie-6d50a83911-ef5a224fd138",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-ef5a224fd138/manifest.json",
         "content_version": 552,
@@ -155,16 +165,6 @@
         "released_at": "2026-12-31T17:49:27Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-9fd21ceec5ad/TinyWorld-web.zip",
         "web_sha256": "d6cad67eb4907bd7bcbc30954f3e6dc4004781a6df2193ff3b8cf2639e0d4c98",
-        "branch_id": "b-148-choix-et-autonomie-6d50a83911"
-      },
-      {
-        "tag": "snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01/manifest.json",
-        "content_version": 548,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T15:24:34Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01/TinyWorld-web.zip",
-        "web_sha256": "a4b2ba6df9435fc3bd4a4a41d7df51eeee8a73dd22549e8b6902abf1d4c87a95",
         "branch_id": "b-148-choix-et-autonomie-6d50a83911"
       }
     ],
