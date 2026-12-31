@@ -115,6 +115,18 @@
         "web_sha256": "f9feb74287bd59fa2d46b8ecc7b3fa3aaca9d98bf17dcb8e81f091e92bcb8cfe",
         "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
       }
+    ],
+    "148-choix-et-autonomie": [
+      {
+        "tag": "snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01/manifest.json",
+        "content_version": 548,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T15:24:34Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01/TinyWorld-web.zip",
+        "web_sha256": "a4b2ba6df9435fc3bd4a4a41d7df51eeee8a73dd22549e8b6902abf1d4c87a95",
+        "branch_id": "b-148-choix-et-autonomie-6d50a83911"
+      }
     ]
   }
 }
