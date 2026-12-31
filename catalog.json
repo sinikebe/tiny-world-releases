@@ -118,6 +118,16 @@
     ],
     "148-choix-et-autonomie": [
       {
+        "tag": "snapshot-b-148-choix-et-autonomie-6d50a83911-9fd21ceec5ad",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-9fd21ceec5ad/manifest.json",
+        "content_version": 549,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T17:49:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-9fd21ceec5ad/TinyWorld-web.zip",
+        "web_sha256": "d6cad67eb4907bd7bcbc30954f3e6dc4004781a6df2193ff3b8cf2639e0d4c98",
+        "branch_id": "b-148-choix-et-autonomie-6d50a83911"
+      },
+      {
         "tag": "snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-choix-et-autonomie-6d50a83911-e7ca81d83e01/manifest.json",
         "content_version": 548,
