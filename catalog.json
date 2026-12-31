@@ -167,6 +167,18 @@
         "web_sha256": "a4b2ba6df9435fc3bd4a4a41d7df51eeee8a73dd22549e8b6902abf1d4c87a95",
         "branch_id": "b-148-choix-et-autonomie-6d50a83911"
       }
+    ],
+    "148-vie-loin-du-joueur": [
+      {
+        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-af59b4687239",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-af59b4687239/manifest.json",
+        "content_version": 553,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T23:30:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-af59b4687239/TinyWorld-web.zip",
+        "web_sha256": "6ae04d1480356358286aa89547e1c734780cafca9b85f235eaff319064c398a7",
+        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
+      }
     ]
   }
 }
