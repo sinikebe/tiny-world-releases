@@ -170,6 +170,16 @@
     ],
     "148-metiers-horaires": [
       {
+        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a/manifest.json",
+        "content_version": 536,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T08:57:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a/TinyWorld-web.zip",
+        "web_sha256": "a3e19b3475bafb87440e6e86e2eb1e5ed54afb78bd0c426345e00a22aa287e56",
+        "branch_id": "b-148-metiers-horaires-6ff8627e04"
+      },
+      {
         "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244/manifest.json",
         "content_version": 531,
