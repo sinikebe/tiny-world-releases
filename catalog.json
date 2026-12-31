@@ -94,38 +94,6 @@
         "branch_id": "b-nouveaux-plats-773bc8c9d2"
       }
     ],
-    "cuisiner-a-la-main": [
-      {
-        "tag": "snapshot-b-cuisiner-a-la-main-b9e5f7e73d-8db73cebe513",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-8db73cebe513/manifest.json",
-        "content_version": 505,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T23:57:58Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-8db73cebe513/TinyWorld-web.zip",
-        "web_sha256": "f8e1dd4b262a64de52e4730425019d22316f02b8b5030ad7be95239497db821b",
-        "branch_id": "b-cuisiner-a-la-main-b9e5f7e73d"
-      },
-      {
-        "tag": "snapshot-b-cuisiner-a-la-main-b9e5f7e73d-da62172ca8dc",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-da62172ca8dc/manifest.json",
-        "content_version": 500,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T23:46:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-da62172ca8dc/TinyWorld-web.zip",
-        "web_sha256": "47488bd3514c084f29e1be1d9f006cf98d8f90b2f98eaa624cfaed5b82f90bef",
-        "branch_id": "b-cuisiner-a-la-main-b9e5f7e73d"
-      },
-      {
-        "tag": "snapshot-b-cuisiner-a-la-main-b9e5f7e73d-f308d0cbb8b8",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-f308d0cbb8b8/manifest.json",
-        "content_version": 468,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T23:29:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cuisiner-a-la-main-b9e5f7e73d-f308d0cbb8b8/TinyWorld-web.zip",
-        "web_sha256": "938db2ba8973d9a0c63571d163a27d085e73837cee63e56214ff10c16e64fca5",
-        "branch_id": "b-cuisiner-a-la-main-b9e5f7e73d"
-      }
-    ],
     "passage-sans-foule": [
       {
         "tag": "snapshot-b-passage-sans-foule-de25666ba6-a1bb95952afd",
