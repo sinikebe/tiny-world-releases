@@ -157,6 +157,18 @@
         "web_sha256": "33541bfb9a7d16cd0ed2fee47ae8e5f0397d9a9f9f32531484b8de4e4d348877",
         "branch_id": "b-148-moteur-commun-61e9deac55"
       }
+    ],
+    "148-metiers-horaires": [
+      {
+        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244/manifest.json",
+        "content_version": 531,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T06:53:59Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244/TinyWorld-web.zip",
+        "web_sha256": "e8b9cf441834ef4186e6649cba87bbee538d81671dc9d695095bf65355b26907",
+        "branch_id": "b-148-metiers-horaires-6ff8627e04"
+      }
     ]
   }
 }
