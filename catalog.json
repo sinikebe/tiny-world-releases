@@ -118,6 +118,16 @@
     ],
     "148-metiers-horaires": [
       {
+        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-9454c95ac3fa",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-9454c95ac3fa/manifest.json",
+        "content_version": 546,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T14:15:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-9454c95ac3fa/TinyWorld-web.zip",
+        "web_sha256": "c251a2220b6a78a84c6f28a2bb83517f64a8f687f4a4bb300dd4cf92ba60ac39",
+        "branch_id": "b-148-metiers-horaires-6ff8627e04"
+      },
+      {
         "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-a05d332728ca",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-a05d332728ca/manifest.json",
         "content_version": 542,
@@ -155,16 +165,6 @@
         "released_at": "2026-12-31T08:57:27Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-5cc06b06a87a/TinyWorld-web.zip",
         "web_sha256": "a3e19b3475bafb87440e6e86e2eb1e5ed54afb78bd0c426345e00a22aa287e56",
-        "branch_id": "b-148-metiers-horaires-6ff8627e04"
-      },
-      {
-        "tag": "snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244/manifest.json",
-        "content_version": 531,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T06:53:59Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-metiers-horaires-6ff8627e04-504d59e1d244/TinyWorld-web.zip",
-        "web_sha256": "e8b9cf441834ef4186e6649cba87bbee538d81671dc9d695095bf65355b26907",
         "branch_id": "b-148-metiers-horaires-6ff8627e04"
       }
     ]
