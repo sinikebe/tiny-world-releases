@@ -167,6 +167,18 @@
         "web_sha256": "4aeba7993d8edb5391528c5416fb05b32dc9f32ae827509d7d4d1c8ffc6b5d30",
         "branch_id": "b-148-fiche-commune-cd92b24dac"
       }
+    ],
+    "148-moteur-commun": [
+      {
+        "tag": "snapshot-b-148-moteur-commun-61e9deac55-0625b4f390d4",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-0625b4f390d4/manifest.json",
+        "content_version": 525,
+        "version_name": "0.2.0",
+        "released_at": "2026-12-31T04:24:08Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-moteur-commun-61e9deac55-0625b4f390d4/TinyWorld-web.zip",
+        "web_sha256": "33541bfb9a7d16cd0ed2fee47ae8e5f0397d9a9f9f32531484b8de4e4d348877",
+        "branch_id": "b-148-moteur-commun-61e9deac55"
+      }
     ]
   }
 }
