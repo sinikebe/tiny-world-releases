@@ -242,6 +242,16 @@
     ],
     "169-demi-tour-impasse": [
       {
+        "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-370bdfdb113f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-370bdfdb113f/manifest.json",
+        "content_version": 720,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T18:23:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-370bdfdb113f/TinyWorld-web.zip",
+        "web_sha256": "c9c5735f7ffca3fc8abdf5140761b18c8e12f2277a01e18586c96245b0153cf6",
+        "branch_id": "b-169-demi-tour-impasse-9e273bc3f2"
+      },
+      {
         "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-629ca6fcdc8a",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-629ca6fcdc8a/manifest.json",
         "content_version": 693,
