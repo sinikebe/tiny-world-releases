@@ -203,18 +203,6 @@
         "web_sha256": "ece0da58b8fef7d58ba5b724db219c069ebd91176257b45f2f1d9af6a93074f8",
         "branch_id": "b-neobanque-emprunts-f56ea8c752"
       }
-    ],
-    "151-agir-dans-le-decor": [
-      {
-        "tag": "snapshot-b-151-agir-dans-le-decor-a04f05adb0-8cb3b44301c4",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-agir-dans-le-decor-a04f05adb0-8cb3b44301c4/manifest.json",
-        "content_version": 566,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:04:00Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-agir-dans-le-decor-a04f05adb0-8cb3b44301c4/TinyWorld-web.zip",
-        "web_sha256": "c45a44b716d6ffe056e6ed369151ca450d008c253b60a077a3784b82a734398a",
-        "branch_id": "b-151-agir-dans-le-decor-a04f05adb0"
-      }
     ]
   }
 }
