@@ -170,6 +170,16 @@
     ],
     "148-besoins-a-zero": [
       {
+        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-d5b348d76a3f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-d5b348d76a3f/manifest.json",
+        "content_version": 582,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T05:22:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-d5b348d76a3f/TinyWorld-web.zip",
+        "web_sha256": "00e1a4c6061ec4f1879ad1ec2850bfd78c6d8c1fea73675d340d53f9292f92cb",
+        "branch_id": "b-148-besoins-a-zero-f849321cec"
+      },
+      {
         "tag": "snapshot-b-148-besoins-a-zero-f849321cec-14d79fdd1b13",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-14d79fdd1b13/manifest.json",
         "content_version": 581,
