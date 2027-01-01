@@ -118,6 +118,16 @@
     ],
     "148-vie-loin-du-joueur": [
       {
+        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-0f1adaf89c18",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-0f1adaf89c18/manifest.json",
+        "content_version": 580,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T08:20:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-0f1adaf89c18/TinyWorld-web.zip",
+        "web_sha256": "d097110cf90d1920b67533460d3840889256d9b3b95b5f0cac25c5dcf55e54ed",
+        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
+      },
+      {
         "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-e43d158373c7",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-e43d158373c7/manifest.json",
         "content_version": 579,
@@ -155,16 +165,6 @@
         "released_at": "2027-01-01T02:25:26Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-7a3d1072ce8f/TinyWorld-web.zip",
         "web_sha256": "7a04e72cd25a0cdb2a8d9c2bb29bd668a5851e3c407a11aa0fc2509f971e40c6",
-        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
-      },
-      {
-        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-e70801460f27",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-e70801460f27/manifest.json",
-        "content_version": 559,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T01:32:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-e70801460f27/TinyWorld-web.zip",
-        "web_sha256": "7655bb9362f6c93e7a03675953d9d25ea05e41d835ca3b2e0f114a2a5097bbf1",
         "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
       }
     ],
