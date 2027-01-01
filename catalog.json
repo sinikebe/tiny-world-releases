@@ -359,6 +359,18 @@
         "web_sha256": "40d548c6849df265a2c34d0a629655ed76425947e9ef328a2f71f41167d613d7",
         "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
       }
+    ],
+    "169-demi-tour-impasse": [
+      {
+        "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-cabcfd6085a5",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-cabcfd6085a5/manifest.json",
+        "content_version": 634,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T11:25:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-cabcfd6085a5/TinyWorld-web.zip",
+        "web_sha256": "5ed0b7a85fdf0715f18569a141168a87e062a0d17cfe93a2e62564e3aed27b62",
+        "branch_id": "b-169-demi-tour-impasse-9e273bc3f2"
+      }
     ]
   }
 }
