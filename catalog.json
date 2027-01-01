@@ -179,18 +179,6 @@
         "web_sha256": "8bad746edf71ca683999542914f9e01c675b45f8f8eef9b364fe020626314077",
         "branch_id": "b-148-besoins-a-zero-f849321cec"
       }
-    ],
-    "tests-caisse-et-trajets": [
-      {
-        "tag": "snapshot-b-tests-caisse-et-trajets-cc9a6c3617-4c07c761d31d",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tests-caisse-et-trajets-cc9a6c3617-4c07c761d31d/manifest.json",
-        "content_version": 564,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T03:32:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tests-caisse-et-trajets-cc9a6c3617-4c07c761d31d/TinyWorld-web.zip",
-        "web_sha256": "e3aeb5b2a26f376343fdd23053e3cd1029c0a901ec01bed31ad885511c77243e",
-        "branch_id": "b-tests-caisse-et-trajets-cc9a6c3617"
-      }
     ]
   }
 }
