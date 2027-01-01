@@ -314,38 +314,6 @@
         "branch_id": "b-56-retour-tests-ddf9168cbd"
       }
     ],
-    "56-tests-actifs": [
-      {
-        "tag": "snapshot-b-56-tests-actifs-66c5585647-b2a0734cfcb2",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-b2a0734cfcb2/manifest.json",
-        "content_version": 614,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T18:04:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-b2a0734cfcb2/TinyWorld-web.zip",
-        "web_sha256": "b9c4c5f23f8f758a4a82e21a2f9df92faf88617a3ad0c48bcd7ede1afa4d13a5",
-        "branch_id": "b-56-tests-actifs-66c5585647"
-      },
-      {
-        "tag": "snapshot-b-56-tests-actifs-66c5585647-46ac4f91570c",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-46ac4f91570c/manifest.json",
-        "content_version": 613,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T17:45:23Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-46ac4f91570c/TinyWorld-web.zip",
-        "web_sha256": "c35f3922adaa696b8290d9ccb9298e5b36b185bfda83a834e2d3a8787a22415c",
-        "branch_id": "b-56-tests-actifs-66c5585647"
-      },
-      {
-        "tag": "snapshot-b-56-tests-actifs-66c5585647-0a5c5aadc70f",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-0a5c5aadc70f/manifest.json",
-        "content_version": 612,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T16:17:29Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-0a5c5aadc70f/TinyWorld-web.zip",
-        "web_sha256": "61af8ff4509070041e6f957166698aaa4025177c20a28a19fa87bfbeb5495aa4",
-        "branch_id": "b-56-tests-actifs-66c5585647"
-      }
-    ],
     "56-accord-rencontres": [
       {
         "tag": "snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02",
