@@ -170,6 +170,16 @@
     ],
     "151-cuisine-au-stand": [
       {
+        "tag": "snapshot-b-151-cuisine-au-stand-a16970ff34-46401448be73",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-46401448be73/manifest.json",
+        "content_version": 603,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T12:56:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-46401448be73/TinyWorld-web.zip",
+        "web_sha256": "2a6846e01eb8e9c6a4a9ffcfcff8b9a3ff8ebf54fac351b6c5d090db6b181909",
+        "branch_id": "b-151-cuisine-au-stand-a16970ff34"
+      },
+      {
         "tag": "snapshot-b-151-cuisine-au-stand-a16970ff34-340e47234c2b",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-340e47234c2b/manifest.json",
         "content_version": 601,
