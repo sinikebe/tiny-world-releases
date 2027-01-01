@@ -280,28 +280,6 @@
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
     ],
-    "visage-clavier-seul": [
-      {
-        "tag": "snapshot-b-visage-clavier-seul-fde6aa1673-45f9f9ccf40e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visage-clavier-seul-fde6aa1673-45f9f9ccf40e/manifest.json",
-        "content_version": 669,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T20:55:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visage-clavier-seul-fde6aa1673-45f9f9ccf40e/TinyWorld-web.zip",
-        "web_sha256": "fb1ec0f1bc8b87a9820cf2a0009cc2eded58e30b2620023528ff1febb7981edd",
-        "branch_id": "b-visage-clavier-seul-fde6aa1673"
-      },
-      {
-        "tag": "snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4/manifest.json",
-        "content_version": 666,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T18:45:38Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4/TinyWorld-web.zip",
-        "web_sha256": "f05f5576c47bd22573126adc0087c0dfa29b1527d5680e9278ba854264e479ff",
-        "branch_id": "b-visage-clavier-seul-fde6aa1673"
-      }
-    ],
     "cabane-dans-la-foret-des-pins": [
       {
         "tag": "snapshot-b-cabane-dans-la-foret-des-pins-669c414d7b-5699bc6df926",
