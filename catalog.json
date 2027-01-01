@@ -280,38 +280,6 @@
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
     ],
-    "56-detection-tests": [
-      {
-        "tag": "snapshot-b-56-detection-tests-4bf709affe-503d0547f12e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-503d0547f12e/manifest.json",
-        "content_version": 677,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T19:25:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-503d0547f12e/TinyWorld-web.zip",
-        "web_sha256": "2f1152d077acf5ce5ae061f8986cb0872685fbd682f5f6573f2521acf0790b9e",
-        "branch_id": "b-56-detection-tests-4bf709affe"
-      },
-      {
-        "tag": "snapshot-b-56-detection-tests-4bf709affe-6d541032ff26",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-6d541032ff26/manifest.json",
-        "content_version": 609,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T15:38:00Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-6d541032ff26/TinyWorld-web.zip",
-        "web_sha256": "4f1deaed2165b42982dd15c76f1c85341ab67bea988b5924826adc595ed091b6",
-        "branch_id": "b-56-detection-tests-4bf709affe"
-      },
-      {
-        "tag": "snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8/manifest.json",
-        "content_version": 607,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T14:15:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8/TinyWorld-web.zip",
-        "web_sha256": "98b45d9f7da381e829d244b484affd08b820d33232ff22dad13c0152ea881a27",
-        "branch_id": "b-56-detection-tests-4bf709affe"
-      }
-    ],
     "56-retour-tests": [
       {
         "tag": "snapshot-b-56-retour-tests-ddf9168cbd-aaae62f82ddd",
