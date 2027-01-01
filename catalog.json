@@ -227,18 +227,6 @@
         "web_sha256": "0058382175bc6ad78a82b5583b27c81003058f104a43a89bb501bb37ffda7137",
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
-    ],
-    "vue-choisie-en-marchant": [
-      {
-        "tag": "snapshot-b-vue-choisie-en-marchant-07071c809a-2c58b14bb4bd",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-vue-choisie-en-marchant-07071c809a-2c58b14bb4bd/manifest.json",
-        "content_version": 759,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T23:18:09Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-vue-choisie-en-marchant-07071c809a-2c58b14bb4bd/TinyWorld-web.zip",
-        "web_sha256": "841cc6efd0333a22791c0269fd0437447f13dccf8e06d988f156055fd1669b67",
-        "branch_id": "b-vue-choisie-en-marchant-07071c809a"
-      }
     ]
   }
 }
