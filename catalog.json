@@ -233,6 +233,18 @@
         "web_sha256": "ece0da58b8fef7d58ba5b724db219c069ebd91176257b45f2f1d9af6a93074f8",
         "branch_id": "b-neobanque-emprunts-f56ea8c752"
       }
+    ],
+    "151-cuisine-au-stand": [
+      {
+        "tag": "snapshot-b-151-cuisine-au-stand-a16970ff34-28d4cdde66e2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-28d4cdde66e2/manifest.json",
+        "content_version": 575,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T04:42:23Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-28d4cdde66e2/TinyWorld-web.zip",
+        "web_sha256": "f5eadd7e5d14546a97af1e01c72924a56803720eaba27a909a60b3001cb57038",
+        "branch_id": "b-151-cuisine-au-stand-a16970ff34"
+      }
     ]
   }
 }
