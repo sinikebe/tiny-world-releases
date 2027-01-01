@@ -334,58 +334,6 @@
         "branch_id": "b-56-retour-tests-ddf9168cbd"
       }
     ],
-    "56-accord-rencontres": [
-      {
-        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-9fc35c051ab7",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-9fc35c051ab7/manifest.json",
-        "content_version": 704,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T19:44:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-9fc35c051ab7/TinyWorld-web.zip",
-        "web_sha256": "521cb03dd25eab655b798bafaefbdeabaf7fb2439384248841842baa39db039f",
-        "branch_id": "b-56-accord-rencontres-f301c2476d"
-      },
-      {
-        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02/manifest.json",
-        "content_version": 684,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T18:36:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02/TinyWorld-web.zip",
-        "web_sha256": "ce63ce46d175ea54892fa8889513f232c96e992d9a1ebbcbda74f6e7c61faabf",
-        "branch_id": "b-56-accord-rencontres-f301c2476d"
-      },
-      {
-        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-b17b827ccc94",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b17b827ccc94/manifest.json",
-        "content_version": 682,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T18:07:55Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b17b827ccc94/TinyWorld-web.zip",
-        "web_sha256": "a7775ac6d91f08946493ed8f6b7d504ce338d604a0bac9de0c7bb13049ca24cc",
-        "branch_id": "b-56-accord-rencontres-f301c2476d"
-      },
-      {
-        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-b5a61952ac65",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b5a61952ac65/manifest.json",
-        "content_version": 680,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T17:56:28Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b5a61952ac65/TinyWorld-web.zip",
-        "web_sha256": "564de53e5f12b499f4019985cfdc5eba7c3542a5ee76f48bda78df508e3fca11",
-        "branch_id": "b-56-accord-rencontres-f301c2476d"
-      },
-      {
-        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-b5e95a7ee485",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b5e95a7ee485/manifest.json",
-        "content_version": 656,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T17:30:28Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b5e95a7ee485/TinyWorld-web.zip",
-        "web_sha256": "e22451ba5efca66f0b148951d2a7e89d8d2d9fb2a4d9a33a524c34c4c13067d7",
-        "branch_id": "b-56-accord-rencontres-f301c2476d"
-      }
-    ],
     "visage-clavier-seul": [
       {
         "tag": "snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4",
