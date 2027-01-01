@@ -72,38 +72,6 @@
         "branch_id": "b-passage-sans-foule-de25666ba6"
       }
     ],
-    "livraisons-des-pins": [
-      {
-        "tag": "snapshot-b-livraisons-des-pins-045f9a867d-0a0097ecb5fe",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-0a0097ecb5fe/manifest.json",
-        "content_version": 613,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T13:58:58Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-0a0097ecb5fe/TinyWorld-web.zip",
-        "web_sha256": "3c82962f9d00428210a0e5e87fd12c6ad15a559d2286eb00d50f816cda821542",
-        "branch_id": "b-livraisons-des-pins-045f9a867d"
-      },
-      {
-        "tag": "snapshot-b-livraisons-des-pins-045f9a867d-77beca0c7a60",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-77beca0c7a60/manifest.json",
-        "content_version": 511,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-31T00:06:30Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-77beca0c7a60/TinyWorld-web.zip",
-        "web_sha256": "2f580650434cae709d929ddbec69f9343388a7a5b5646318acae7ad24ccb6b7e",
-        "branch_id": "b-livraisons-des-pins-045f9a867d"
-      },
-      {
-        "tag": "snapshot-b-livraisons-des-pins-045f9a867d-9fe0b009a733",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-9fe0b009a733/manifest.json",
-        "content_version": 495,
-        "version_name": "0.2.0",
-        "released_at": "2026-12-30T23:48:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-9fe0b009a733/TinyWorld-web.zip",
-        "web_sha256": "53ba53b9503d891cd5eaa480e3777580dcbc68506ac16670dab19930368e4f2b",
-        "branch_id": "b-livraisons-des-pins-045f9a867d"
-      }
-    ],
     "caddie-epicerie-des-pins": [
       {
         "tag": "snapshot-b-caddie-epicerie-des-pins-e429a94c71-56cb3a4a2cef",
