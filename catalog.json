@@ -245,6 +245,18 @@
         "web_sha256": "f5eadd7e5d14546a97af1e01c72924a56803720eaba27a909a60b3001cb57038",
         "branch_id": "b-151-cuisine-au-stand-a16970ff34"
       }
+    ],
+    "151-ramasser-les-bouteilles": [
+      {
+        "tag": "snapshot-b-151-ramasser-les-bouteilles-6897c6d851-5c95e6c329ab",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-ramasser-les-bouteilles-6897c6d851-5c95e6c329ab/manifest.json",
+        "content_version": 568,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T04:54:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-ramasser-les-bouteilles-6897c6d851-5c95e6c329ab/TinyWorld-web.zip",
+        "web_sha256": "0a55d3b48c81c1b47e70e2eed4402e734159d89b21330aad9a431d7b87f3bdf0",
+        "branch_id": "b-151-ramasser-les-bouteilles-6897c6d851"
+      }
     ]
   }
 }
