@@ -423,6 +423,18 @@
         "web_sha256": "13937d40a89a6bd114a14d175c03233b6a416754ecd62e43a96133055cbdde86",
         "branch_id": "b-56-simulations-longues-d57f6cf9cb"
       }
+    ],
+    "56-exports-depasses": [
+      {
+        "tag": "snapshot-b-56-exports-depasses-107d98e14c-5a9657ede0f9",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-exports-depasses-107d98e14c-5a9657ede0f9/manifest.json",
+        "content_version": 606,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T15:12:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-exports-depasses-107d98e14c-5a9657ede0f9/TinyWorld-web.zip",
+        "web_sha256": "abfaece4de0df7588cb3dcd5c720d2dd3407945df3818d36302c7d67239a1a85",
+        "branch_id": "b-56-exports-depasses-107d98e14c"
+      }
     ]
   }
 }
