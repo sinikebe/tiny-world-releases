@@ -138,6 +138,16 @@
     ],
     "151-ramasser-les-bouteilles": [
       {
+        "tag": "snapshot-b-151-ramasser-les-bouteilles-6897c6d851-4d882d6c66be",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-ramasser-les-bouteilles-6897c6d851-4d882d6c66be/manifest.json",
+        "content_version": 612,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T14:11:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-ramasser-les-bouteilles-6897c6d851-4d882d6c66be/TinyWorld-web.zip",
+        "web_sha256": "8cc1691008eca04ef8c9b6cfb7c9153653e4018e0214d9bdbd5623462685ed4f",
+        "branch_id": "b-151-ramasser-les-bouteilles-6897c6d851"
+      },
+      {
         "tag": "snapshot-b-151-ramasser-les-bouteilles-6897c6d851-a419b6edfe1f",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-ramasser-les-bouteilles-6897c6d851-a419b6edfe1f/manifest.json",
         "content_version": 595,
