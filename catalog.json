@@ -179,38 +179,6 @@
         "web_sha256": "8bad746edf71ca683999542914f9e01c675b45f8f8eef9b364fe020626314077",
         "branch_id": "b-148-besoins-a-zero-f849321cec"
       }
-    ],
-    "151-caisse-du-stand": [
-      {
-        "tag": "snapshot-b-151-caisse-du-stand-265d739e50-5e8d6a902898",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-caisse-du-stand-265d739e50-5e8d6a902898/manifest.json",
-        "content_version": 560,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T03:20:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-caisse-du-stand-265d739e50-5e8d6a902898/TinyWorld-web.zip",
-        "web_sha256": "68c28aa1c696cfb96662a74e4f60be08b5288929d500bfe8c81021f2483f6ec7",
-        "branch_id": "b-151-caisse-du-stand-265d739e50"
-      },
-      {
-        "tag": "snapshot-b-151-caisse-du-stand-265d739e50-c36117407616",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-caisse-du-stand-265d739e50-c36117407616/manifest.json",
-        "content_version": 558,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T03:01:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-caisse-du-stand-265d739e50-c36117407616/TinyWorld-web.zip",
-        "web_sha256": "581136e108bbceb7b6d6ed9cbfe4a675a238fe07b187144f43172f3aea96fb5a",
-        "branch_id": "b-151-caisse-du-stand-265d739e50"
-      },
-      {
-        "tag": "snapshot-b-151-caisse-du-stand-265d739e50-ad2cd5c0b945",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-caisse-du-stand-265d739e50-ad2cd5c0b945/manifest.json",
-        "content_version": 557,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T02:53:05Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-caisse-du-stand-265d739e50-ad2cd5c0b945/TinyWorld-web.zip",
-        "web_sha256": "0f2fa508591903d5c4332161becc0b97b47cedfb6165cbbfc329b4913f3a895a",
-        "branch_id": "b-151-caisse-du-stand-265d739e50"
-      }
     ]
   }
 }
