@@ -204,6 +204,16 @@
     ],
     "neobanque-emprunts": [
       {
+        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-abef6a94c7cf",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-abef6a94c7cf/manifest.json",
+        "content_version": 571,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T04:35:59Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-abef6a94c7cf/TinyWorld-web.zip",
+        "web_sha256": "dab62dfa26dcb7961a24163fa651dbd80aa04bbb9cc74fabe8f18f20de40ee1b",
+        "branch_id": "b-neobanque-emprunts-f56ea8c752"
+      },
+      {
         "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-49c20781e0b7",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-49c20781e0b7/manifest.json",
         "content_version": 567,
