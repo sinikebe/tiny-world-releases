@@ -96,6 +96,16 @@
     ],
     "caddie-epicerie-des-pins": [
       {
+        "tag": "snapshot-b-caddie-epicerie-des-pins-e429a94c71-56cb3a4a2cef",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-caddie-epicerie-des-pins-e429a94c71-56cb3a4a2cef/manifest.json",
+        "content_version": 597,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T13:01:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-caddie-epicerie-des-pins-e429a94c71-56cb3a4a2cef/TinyWorld-web.zip",
+        "web_sha256": "fc2ae6e1be6456db41665f8427d727d97395a5de325cad67cc75718ab4f4486a",
+        "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
+      },
+      {
         "tag": "snapshot-b-caddie-epicerie-des-pins-e429a94c71-f4710a6acf61",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-caddie-epicerie-des-pins-e429a94c71-f4710a6acf61/manifest.json",
         "content_version": 508,
