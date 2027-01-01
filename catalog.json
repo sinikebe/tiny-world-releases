@@ -357,6 +357,18 @@
         "web_sha256": "5d225208e71782570b760dc316c89b7668ba974db3a8603d435f718e45751823",
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
+    ],
+    "56-populations-tests": [
+      {
+        "tag": "snapshot-b-56-populations-tests-22fe26ebba-5a12c871102a",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-populations-tests-22fe26ebba-5a12c871102a/manifest.json",
+        "content_version": 606,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T14:12:54Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-populations-tests-22fe26ebba-5a12c871102a/TinyWorld-web.zip",
+        "web_sha256": "a34d8fd31aa6945a420aa3ad6ba887a057106b424b1fe91e543cdef2a9c411ef",
+        "branch_id": "b-56-populations-tests-22fe26ebba"
+      }
     ]
   }
 }
