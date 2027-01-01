@@ -191,6 +191,18 @@
         "web_sha256": "0cff5eb1818cdeccc1f763edbc1f1b484d3c6373a5da73f4e3b98a82c75ab8a2",
         "branch_id": "b-148-competence-cuisine-02188d4222"
       }
+    ],
+    "neobanque-emprunts": [
+      {
+        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-79814dc9f9f7",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-79814dc9f9f7/manifest.json",
+        "content_version": 566,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T04:00:29Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-79814dc9f9f7/TinyWorld-web.zip",
+        "web_sha256": "ece0da58b8fef7d58ba5b724db219c069ebd91176257b45f2f1d9af6a93074f8",
+        "branch_id": "b-neobanque-emprunts-f56ea8c752"
+      }
     ]
   }
 }
