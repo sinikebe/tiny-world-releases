@@ -273,6 +273,18 @@
         "web_sha256": "65bc784d458037e495a9919646ed48064c5b3912e85b561701f4b5d032b89b07",
         "branch_id": "b-vitesse-des-jauges-fd9d582b3e"
       }
+    ],
+    "musiciens-de-rue": [
+      {
+        "tag": "snapshot-b-musiciens-de-rue-ec1d7cd319-28f3baad3ea0",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-musiciens-de-rue-ec1d7cd319-28f3baad3ea0/manifest.json",
+        "content_version": 709,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T22:02:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-musiciens-de-rue-ec1d7cd319-28f3baad3ea0/TinyWorld-web.zip",
+        "web_sha256": "cca06949dc76575e670b05b4b08fe233a83c898f6b26eb9b8a4fcd0adab1a054",
+        "branch_id": "b-musiciens-de-rue-ec1d7cd319"
+      }
     ]
   }
 }
