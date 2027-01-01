@@ -118,6 +118,16 @@
     ],
     "148-competence-cuisine": [
       {
+        "tag": "snapshot-b-148-competence-cuisine-02188d4222-d0e2380e38a8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-competence-cuisine-02188d4222-d0e2380e38a8/manifest.json",
+        "content_version": 595,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T10:38:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-competence-cuisine-02188d4222-d0e2380e38a8/TinyWorld-web.zip",
+        "web_sha256": "c27e64cc9087095020c07da0d9d806b133fe12f8723874b6d1e245fc2c125ef9",
+        "branch_id": "b-148-competence-cuisine-02188d4222"
+      },
+      {
         "tag": "snapshot-b-148-competence-cuisine-02188d4222-879adb398fa5",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-competence-cuisine-02188d4222-879adb398fa5/manifest.json",
         "content_version": 567,
