@@ -74,6 +74,16 @@
     ],
     "livraisons-des-pins": [
       {
+        "tag": "snapshot-b-livraisons-des-pins-045f9a867d-0a0097ecb5fe",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-0a0097ecb5fe/manifest.json",
+        "content_version": 613,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T13:58:58Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-0a0097ecb5fe/TinyWorld-web.zip",
+        "web_sha256": "3c82962f9d00428210a0e5e87fd12c6ad15a559d2286eb00d50f816cda821542",
+        "branch_id": "b-livraisons-des-pins-045f9a867d"
+      },
+      {
         "tag": "snapshot-b-livraisons-des-pins-045f9a867d-77beca0c7a60",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-livraisons-des-pins-045f9a867d-77beca0c7a60/manifest.json",
         "content_version": 511,
