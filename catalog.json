@@ -179,6 +179,18 @@
         "web_sha256": "8bad746edf71ca683999542914f9e01c675b45f8f8eef9b364fe020626314077",
         "branch_id": "b-148-besoins-a-zero-f849321cec"
       }
+    ],
+    "148-competence-cuisine": [
+      {
+        "tag": "snapshot-b-148-competence-cuisine-02188d4222-879adb398fa5",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-competence-cuisine-02188d4222-879adb398fa5/manifest.json",
+        "content_version": 567,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T03:54:26Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-competence-cuisine-02188d4222-879adb398fa5/TinyWorld-web.zip",
+        "web_sha256": "0cff5eb1818cdeccc1f763edbc1f1b484d3c6373a5da73f4e3b98a82c75ab8a2",
+        "branch_id": "b-148-competence-cuisine-02188d4222"
+      }
     ]
   }
 }
