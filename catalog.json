@@ -320,6 +320,16 @@
     ],
     "148-possessions-et-cles": [
       {
+        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-aea83ddf4752",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-aea83ddf4752/manifest.json",
+        "content_version": 615,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T11:00:58Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-aea83ddf4752/TinyWorld-web.zip",
+        "web_sha256": "5299400c67ee0243a557d6791cfc172fd65aa180b535285f01fd192ab560b49b",
+        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
+      },
+      {
         "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-8c6a8aa24b3c",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-8c6a8aa24b3c/manifest.json",
         "content_version": 611,
