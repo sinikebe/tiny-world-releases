@@ -116,58 +116,6 @@
         "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
       }
     ],
-    "148-besoins-a-zero": [
-      {
-        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-0951984b8597",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-0951984b8597/manifest.json",
-        "content_version": 589,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T09:38:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-0951984b8597/TinyWorld-web.zip",
-        "web_sha256": "74220556b1832eb823773a274270dfb30eff59a8403b3ccd557f278dd60e8eb0",
-        "branch_id": "b-148-besoins-a-zero-f849321cec"
-      },
-      {
-        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-12ab96f1a624",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-12ab96f1a624/manifest.json",
-        "content_version": 586,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T08:27:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-12ab96f1a624/TinyWorld-web.zip",
-        "web_sha256": "3c21aba33185ce693f98470a5d3622020c98ecdac1baa546e662486cbed6e75e",
-        "branch_id": "b-148-besoins-a-zero-f849321cec"
-      },
-      {
-        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-bc90596a0d3e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-bc90596a0d3e/manifest.json",
-        "content_version": 584,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T07:12:27Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-bc90596a0d3e/TinyWorld-web.zip",
-        "web_sha256": "de870ae04490b3bc521aa1ab6f1660e51f4921fc9af424f0e5cc96b9ba2eb400",
-        "branch_id": "b-148-besoins-a-zero-f849321cec"
-      },
-      {
-        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-d5b348d76a3f",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-d5b348d76a3f/manifest.json",
-        "content_version": 582,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T05:22:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-d5b348d76a3f/TinyWorld-web.zip",
-        "web_sha256": "00e1a4c6061ec4f1879ad1ec2850bfd78c6d8c1fea73675d340d53f9292f92cb",
-        "branch_id": "b-148-besoins-a-zero-f849321cec"
-      },
-      {
-        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-14d79fdd1b13",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-14d79fdd1b13/manifest.json",
-        "content_version": 581,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T05:05:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-14d79fdd1b13/TinyWorld-web.zip",
-        "web_sha256": "f1c9e328d3789110d4ba9bfd3b5b0ebde9f8588f3a30ac17ea8c95c7778f3824",
-        "branch_id": "b-148-besoins-a-zero-f849321cec"
-      }
-    ],
     "148-competence-cuisine": [
       {
         "tag": "snapshot-b-148-competence-cuisine-02188d4222-879adb398fa5",
