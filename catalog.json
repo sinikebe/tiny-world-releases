@@ -387,6 +387,18 @@
         "web_sha256": "e22451ba5efca66f0b148951d2a7e89d8d2d9fb2a4d9a33a524c34c4c13067d7",
         "branch_id": "b-56-accord-rencontres-f301c2476d"
       }
+    ],
+    "visage-clavier-seul": [
+      {
+        "tag": "snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4/manifest.json",
+        "content_version": 666,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T18:45:38Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visage-clavier-seul-fde6aa1673-b895ada4d6b4/TinyWorld-web.zip",
+        "web_sha256": "f05f5576c47bd22573126adc0087c0dfa29b1527d5680e9278ba854264e479ff",
+        "branch_id": "b-visage-clavier-seul-fde6aa1673"
+      }
     ]
   }
 }
