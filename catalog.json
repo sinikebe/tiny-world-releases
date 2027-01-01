@@ -348,6 +348,16 @@
     ],
     "56-accord-rencontres": [
       {
+        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02/manifest.json",
+        "content_version": 684,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T18:36:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-9154131c1d02/TinyWorld-web.zip",
+        "web_sha256": "ce63ce46d175ea54892fa8889513f232c96e992d9a1ebbcbda74f6e7c61faabf",
+        "branch_id": "b-56-accord-rencontres-f301c2476d"
+      },
+      {
         "tag": "snapshot-b-56-accord-rencontres-f301c2476d-b17b827ccc94",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b17b827ccc94/manifest.json",
         "content_version": 682,
