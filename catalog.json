@@ -397,6 +397,18 @@
         "web_sha256": "f05f5576c47bd22573126adc0087c0dfa29b1527d5680e9278ba854264e479ff",
         "branch_id": "b-visage-clavier-seul-fde6aa1673"
       }
+    ],
+    "cabane-dans-la-foret-des-pins": [
+      {
+        "tag": "snapshot-b-cabane-dans-la-foret-des-pins-669c414d7b-df8b0c15f927",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cabane-dans-la-foret-des-pins-669c414d7b-df8b0c15f927/manifest.json",
+        "content_version": 668,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T19:49:03Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-cabane-dans-la-foret-des-pins-669c414d7b-df8b0c15f927/TinyWorld-web.zip",
+        "web_sha256": "0b3fd59f50689f3b899e7552c445ff34bff5a76cbc6d831d0ba456b03e3722b3",
+        "branch_id": "b-cabane-dans-la-foret-des-pins-669c414d7b"
+      }
     ]
   }
 }
