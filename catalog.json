@@ -116,58 +116,6 @@
         "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
       }
     ],
-    "148-vie-loin-du-joueur": [
-      {
-        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-da1807cd89ac",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-da1807cd89ac/manifest.json",
-        "content_version": 581,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T09:06:26Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-da1807cd89ac/TinyWorld-web.zip",
-        "web_sha256": "1f1cdafee28b09563c8072c03e2872e5dbd3e8c35274601e0739981028fab47a",
-        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
-      },
-      {
-        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-0f1adaf89c18",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-0f1adaf89c18/manifest.json",
-        "content_version": 580,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T08:20:55Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-0f1adaf89c18/TinyWorld-web.zip",
-        "web_sha256": "d097110cf90d1920b67533460d3840889256d9b3b95b5f0cac25c5dcf55e54ed",
-        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
-      },
-      {
-        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-e43d158373c7",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-e43d158373c7/manifest.json",
-        "content_version": 579,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T07:08:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-e43d158373c7/TinyWorld-web.zip",
-        "web_sha256": "2a0a804937ec3feefd6a595f6308f60324bfed481e5cb9c3c2d9fc90936a6c07",
-        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
-      },
-      {
-        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-98e47f37f7c7",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-98e47f37f7c7/manifest.json",
-        "content_version": 578,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:58:28Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-98e47f37f7c7/TinyWorld-web.zip",
-        "web_sha256": "977621fae7e6c0894c715826f4b40e30554ec6a64dc06af13f46c611cc3717ea",
-        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
-      },
-      {
-        "tag": "snapshot-b-148-vie-loin-du-joueur-6762efed56-2005e881ccae",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-2005e881ccae/manifest.json",
-        "content_version": 574,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:10:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-vie-loin-du-joueur-6762efed56-2005e881ccae/TinyWorld-web.zip",
-        "web_sha256": "7d5232c5e00a05b131828cbecd7d5d776d27dedd214d80fb602276252b89e86f",
-        "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
-      }
-    ],
     "148-besoins-a-zero": [
       {
         "tag": "snapshot-b-148-besoins-a-zero-f849321cec-0951984b8597",
