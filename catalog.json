@@ -170,6 +170,16 @@
     ],
     "148-visiteurs": [
       {
+        "tag": "snapshot-b-148-visiteurs-02e0828ed9-8e9cc14ced0f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-visiteurs-02e0828ed9-8e9cc14ced0f/manifest.json",
+        "content_version": 621,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T15:33:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-visiteurs-02e0828ed9-8e9cc14ced0f/TinyWorld-web.zip",
+        "web_sha256": "a204f8be37042f880623f03616cb03d378aea6c980feed3e47cf71208a848a48",
+        "branch_id": "b-148-visiteurs-02e0828ed9"
+      },
+      {
         "tag": "snapshot-b-148-visiteurs-02e0828ed9-d6de975c2bdf",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-visiteurs-02e0828ed9-d6de975c2bdf/manifest.json",
         "content_version": 619,
@@ -207,16 +217,6 @@
         "released_at": "2027-01-01T09:39:26Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-visiteurs-02e0828ed9-e25ceb318cb5/TinyWorld-web.zip",
         "web_sha256": "58dda7f5489de67fc9e05d54b45b2ef95fc36f0062f6f0d3238f968e5e433e53",
-        "branch_id": "b-148-visiteurs-02e0828ed9"
-      },
-      {
-        "tag": "snapshot-b-148-visiteurs-02e0828ed9-8c60930d3e0f",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-visiteurs-02e0828ed9-8c60930d3e0f/manifest.json",
-        "content_version": 595,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T09:13:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-visiteurs-02e0828ed9-8c60930d3e0f/TinyWorld-web.zip",
-        "web_sha256": "3bd80346cc3ce495592291da2af0c6e5c52138d68f8f6225539dec4097df75e5",
         "branch_id": "b-148-visiteurs-02e0828ed9"
       }
     ],
