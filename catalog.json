@@ -335,6 +335,18 @@
         "web_sha256": "12aa0c8822acd1c798cb6677dcd416e0b18e98665a30c5d6b0de72d59e8cbfea",
         "branch_id": "b-lac-des-pins-8118ffbca8"
       }
+    ],
+    "batir-sa-maison-aux-pins": [
+      {
+        "tag": "snapshot-b-batir-sa-maison-aux-pins-4d5fa0f67f-10d1763b631e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-batir-sa-maison-aux-pins-4d5fa0f67f-10d1763b631e/manifest.json",
+        "content_version": 698,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T21:31:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-batir-sa-maison-aux-pins-4d5fa0f67f-10d1763b631e/TinyWorld-web.zip",
+        "web_sha256": "87332a741c965dd2fa2d34206730bcdeea615097c581bfa13f2efc26d482f901",
+        "branch_id": "b-batir-sa-maison-aux-pins-4d5fa0f67f"
+      }
     ]
   }
 }
