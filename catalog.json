@@ -304,6 +304,16 @@
     ],
     "56-retour-tests": [
       {
+        "tag": "snapshot-b-56-retour-tests-ddf9168cbd-aaae62f82ddd",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-retour-tests-ddf9168cbd-aaae62f82ddd/manifest.json",
+        "content_version": 681,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T19:20:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-retour-tests-ddf9168cbd-aaae62f82ddd/TinyWorld-web.zip",
+        "web_sha256": "a861a00269b663b114a16acd4cd747f38b765ff0a22c2e29b24aa48d0436531d",
+        "branch_id": "b-56-retour-tests-ddf9168cbd"
+      },
+      {
         "tag": "snapshot-b-56-retour-tests-ddf9168cbd-3b34564906cf",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-retour-tests-ddf9168cbd-3b34564906cf/manifest.json",
         "content_version": 612,
