@@ -170,6 +170,16 @@
     ],
     "148-besoins-a-zero": [
       {
+        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-12ab96f1a624",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-12ab96f1a624/manifest.json",
+        "content_version": 586,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T08:27:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-12ab96f1a624/TinyWorld-web.zip",
+        "web_sha256": "3c21aba33185ce693f98470a5d3622020c98ecdac1baa546e662486cbed6e75e",
+        "branch_id": "b-148-besoins-a-zero-f849321cec"
+      },
+      {
         "tag": "snapshot-b-148-besoins-a-zero-f849321cec-bc90596a0d3e",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-bc90596a0d3e/manifest.json",
         "content_version": 584,
@@ -207,16 +217,6 @@
         "released_at": "2027-01-01T04:19:56Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-ae7f6cfc27be/TinyWorld-web.zip",
         "web_sha256": "0bf4f25f6e7d85907ca9894ff0b917f5d65521cac49ce79f26fbcd121c2c34af",
-        "branch_id": "b-148-besoins-a-zero-f849321cec"
-      },
-      {
-        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-159293edd357",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-159293edd357/manifest.json",
-        "content_version": 560,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T01:43:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-159293edd357/TinyWorld-web.zip",
-        "web_sha256": "8bad746edf71ca683999542914f9e01c675b45f8f8eef9b364fe020626314077",
         "branch_id": "b-148-besoins-a-zero-f849321cec"
       }
     ],
