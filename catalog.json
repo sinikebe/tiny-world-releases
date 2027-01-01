@@ -167,6 +167,18 @@
         "web_sha256": "6ae04d1480356358286aa89547e1c734780cafca9b85f235eaff319064c398a7",
         "branch_id": "b-148-vie-loin-du-joueur-6762efed56"
       }
+    ],
+    "148-besoins-a-zero": [
+      {
+        "tag": "snapshot-b-148-besoins-a-zero-f849321cec-159293edd357",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-159293edd357/manifest.json",
+        "content_version": 560,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T01:43:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-besoins-a-zero-f849321cec-159293edd357/TinyWorld-web.zip",
+        "web_sha256": "8bad746edf71ca683999542914f9e01c675b45f8f8eef9b364fe020626314077",
+        "branch_id": "b-148-besoins-a-zero-f849321cec"
+      }
     ]
   }
 }
