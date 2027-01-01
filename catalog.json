@@ -211,18 +211,6 @@
         "web_sha256": "0f2fa508591903d5c4332161becc0b97b47cedfb6165cbbfc329b4913f3a895a",
         "branch_id": "b-151-caisse-du-stand-265d739e50"
       }
-    ],
-    "151-sauvegardes-et-trajets": [
-      {
-        "tag": "snapshot-b-151-sauvegardes-et-trajets-7cdf7832c3-9f9442cc3e1d",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-sauvegardes-et-trajets-7cdf7832c3-9f9442cc3e1d/manifest.json",
-        "content_version": 555,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T03:07:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-sauvegardes-et-trajets-7cdf7832c3-9f9442cc3e1d/TinyWorld-web.zip",
-        "web_sha256": "e5995907cd05959122a7f80a195e3d030210240913a017083eb424aff16fb32d",
-        "branch_id": "b-151-sauvegardes-et-trajets-7cdf7832c3"
-      }
     ]
   }
 }
