@@ -379,6 +379,18 @@
         "web_sha256": "a34d8fd31aa6945a420aa3ad6ba887a057106b424b1fe91e543cdef2a9c411ef",
         "branch_id": "b-56-populations-tests-22fe26ebba"
       }
+    ],
+    "56-detection-tests": [
+      {
+        "tag": "snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8/manifest.json",
+        "content_version": 607,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T14:15:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8/TinyWorld-web.zip",
+        "web_sha256": "98b45d9f7da381e829d244b484affd08b820d33232ff22dad13c0152ea881a27",
+        "branch_id": "b-56-detection-tests-4bf709affe"
+      }
     ]
   }
 }
