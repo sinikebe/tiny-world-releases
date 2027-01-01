@@ -445,6 +445,18 @@
         "web_sha256": "f922d112b32321876c970bf2f31333052fc18e4f0bc0ddc36e20f98f575d1abd",
         "branch_id": "b-56-retour-tests-ddf9168cbd"
       }
+    ],
+    "56-tests-actifs": [
+      {
+        "tag": "snapshot-b-56-tests-actifs-66c5585647-0a5c5aadc70f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-0a5c5aadc70f/manifest.json",
+        "content_version": 612,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T16:17:29Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-0a5c5aadc70f/TinyWorld-web.zip",
+        "web_sha256": "61af8ff4509070041e6f957166698aaa4025177c20a28a19fa87bfbeb5495aa4",
+        "branch_id": "b-56-tests-actifs-66c5585647"
+      }
     ]
   }
 }
