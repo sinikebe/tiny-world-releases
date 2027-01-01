@@ -433,6 +433,18 @@
         "web_sha256": "61af8ff4509070041e6f957166698aaa4025177c20a28a19fa87bfbeb5495aa4",
         "branch_id": "b-56-tests-actifs-66c5585647"
       }
+    ],
+    "56-accord-rencontres": [
+      {
+        "tag": "snapshot-b-56-accord-rencontres-f301c2476d-b5e95a7ee485",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b5e95a7ee485/manifest.json",
+        "content_version": 656,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T17:30:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-accord-rencontres-f301c2476d-b5e95a7ee485/TinyWorld-web.zip",
+        "web_sha256": "e22451ba5efca66f0b148951d2a7e89d8d2d9fb2a4d9a33a524c34c4c13067d7",
+        "branch_id": "b-56-accord-rencontres-f301c2476d"
+      }
     ]
   }
 }
