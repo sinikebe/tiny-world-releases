@@ -230,6 +230,16 @@
     ],
     "musiciens-de-rue": [
       {
+        "tag": "snapshot-b-musiciens-de-rue-ec1d7cd319-57458fce079e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-musiciens-de-rue-ec1d7cd319-57458fce079e/manifest.json",
+        "content_version": 749,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T22:12:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-musiciens-de-rue-ec1d7cd319-57458fce079e/TinyWorld-web.zip",
+        "web_sha256": "ecc1717b055accd1c1e8312627aa6ee5a83eef3b96f13c845f60166458b88aa1",
+        "branch_id": "b-musiciens-de-rue-ec1d7cd319"
+      },
+      {
         "tag": "snapshot-b-musiciens-de-rue-ec1d7cd319-28f3baad3ea0",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-musiciens-de-rue-ec1d7cd319-28f3baad3ea0/manifest.json",
         "content_version": 709,
