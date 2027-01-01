@@ -213,6 +213,18 @@
         "web_sha256": "e5995907cd05959122a7f80a195e3d030210240913a017083eb424aff16fb32d",
         "branch_id": "b-151-sauvegardes-et-trajets-7cdf7832c3"
       }
+    ],
+    "56-docs-sans-build": [
+      {
+        "tag": "snapshot-b-56-docs-sans-build-aeb6cafd7a-f56c252620fa",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-docs-sans-build-aeb6cafd7a-f56c252620fa/manifest.json",
+        "content_version": 557,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T03:07:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-docs-sans-build-aeb6cafd7a-f56c252620fa/TinyWorld-web.zip",
+        "web_sha256": "8a494d1092f1494dd0da0b32b93f783a4657ae8a6b9c7370f298622f1ad917b7",
+        "branch_id": "b-56-docs-sans-build-aeb6cafd7a"
+      }
     ]
   }
 }
