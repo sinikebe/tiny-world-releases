@@ -179,18 +179,6 @@
         "web_sha256": "8bad746edf71ca683999542914f9e01c675b45f8f8eef9b364fe020626314077",
         "branch_id": "b-148-besoins-a-zero-f849321cec"
       }
-    ],
-    "consignes-socle-commun": [
-      {
-        "tag": "snapshot-b-consignes-socle-commun-0fbb22d791-df8f3fb88f1e",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-consignes-socle-commun-0fbb22d791-df8f3fb88f1e/manifest.json",
-        "content_version": 555,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T02:44:47Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-consignes-socle-commun-0fbb22d791-df8f3fb88f1e/TinyWorld-web.zip",
-        "web_sha256": "f8f03955cc40f907441d754d18ce619a69d6c6dd12e68fea9acec7aef0385d55",
-        "branch_id": "b-consignes-socle-commun-0fbb22d791"
-      }
     ]
   }
 }
