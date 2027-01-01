@@ -178,6 +178,16 @@
     ],
     "148-conduite-et-permis": [
       {
+        "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-17ce8b15cf99",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-17ce8b15cf99/manifest.json",
+        "content_version": 809,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T23:35:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-17ce8b15cf99/TinyWorld-web.zip",
+        "web_sha256": "5a13425acf91e5fdaf4e4741eb208befab94a97d5b43d00e7e5c786239733cf7",
+        "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
+      },
+      {
         "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-9f3ae71971c4",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-9f3ae71971c4/manifest.json",
         "content_version": 808,
@@ -215,16 +225,6 @@
         "released_at": "2027-01-01T15:50:56Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-bfa9aa6c3903/TinyWorld-web.zip",
         "web_sha256": "7af80a2d5d3944ec46d30643b3336b57d90ab2d1d88670b46061695d3c3657dc",
-        "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
-      },
-      {
-        "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5/manifest.json",
-        "content_version": 681,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T14:53:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5/TinyWorld-web.zip",
-        "web_sha256": "0058382175bc6ad78a82b5583b27c81003058f104a43a89bb501bb37ffda7137",
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
     ]
