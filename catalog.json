@@ -360,6 +360,16 @@
     ],
     "56-tests-actifs": [
       {
+        "tag": "snapshot-b-56-tests-actifs-66c5585647-b2a0734cfcb2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-b2a0734cfcb2/manifest.json",
+        "content_version": 614,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T18:04:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-b2a0734cfcb2/TinyWorld-web.zip",
+        "web_sha256": "b9c4c5f23f8f758a4a82e21a2f9df92faf88617a3ad0c48bcd7ede1afa4d13a5",
+        "branch_id": "b-56-tests-actifs-66c5585647"
+      },
+      {
         "tag": "snapshot-b-56-tests-actifs-66c5585647-46ac4f91570c",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-tests-actifs-66c5585647-46ac4f91570c/manifest.json",
         "content_version": 613,
