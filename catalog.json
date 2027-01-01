@@ -178,6 +178,16 @@
     ],
     "148-conduite-et-permis": [
       {
+        "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-9f3ae71971c4",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-9f3ae71971c4/manifest.json",
+        "content_version": 808,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T22:51:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-9f3ae71971c4/TinyWorld-web.zip",
+        "web_sha256": "1460af03385d01154613d7f4e31dd286fc5752c25952a286d24a4397f03b5a69",
+        "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
+      },
+      {
         "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-b31bf54fe909",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-b31bf54fe909/manifest.json",
         "content_version": 752,
@@ -215,16 +225,6 @@
         "released_at": "2027-01-01T14:53:25Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5/TinyWorld-web.zip",
         "web_sha256": "0058382175bc6ad78a82b5583b27c81003058f104a43a89bb501bb37ffda7137",
-        "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
-      },
-      {
-        "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-c271a324a3be",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-c271a324a3be/manifest.json",
-        "content_version": 634,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T12:15:57Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-c271a324a3be/TinyWorld-web.zip",
-        "web_sha256": "f556c8cbe1b176a135ecef4f7bdf7a848cb805679493ce1128f22dcc56d047cc",
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
     ]
