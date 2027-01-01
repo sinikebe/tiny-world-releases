@@ -323,6 +323,18 @@
         "web_sha256": "e40644702e5150f7665b5efe5da51165264f9dbf8cf990f9d20a4bd15776d81c",
         "branch_id": "b-195-escalier-metro-degage-a33949953a"
       }
+    ],
+    "lac-des-pins": [
+      {
+        "tag": "snapshot-b-lac-des-pins-8118ffbca8-20f938bc738e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-lac-des-pins-8118ffbca8-20f938bc738e/manifest.json",
+        "content_version": 686,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T21:30:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-lac-des-pins-8118ffbca8-20f938bc738e/TinyWorld-web.zip",
+        "web_sha256": "12aa0c8822acd1c798cb6677dcd416e0b18e98665a30c5d6b0de72d59e8cbfea",
+        "branch_id": "b-lac-des-pins-8118ffbca8"
+      }
     ]
   }
 }
