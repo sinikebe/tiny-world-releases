@@ -371,6 +371,18 @@
         "web_sha256": "5ed0b7a85fdf0715f18569a141168a87e062a0d17cfe93a2e62564e3aed27b62",
         "branch_id": "b-169-demi-tour-impasse-9e273bc3f2"
       }
+    ],
+    "148-conduite-et-permis": [
+      {
+        "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-4dd2f53d181c",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-4dd2f53d181c/manifest.json",
+        "content_version": 632,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T11:34:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-4dd2f53d181c/TinyWorld-web.zip",
+        "web_sha256": "5d225208e71782570b760dc316c89b7668ba974db3a8603d435f718e45751823",
+        "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
+      }
     ]
   }
 }
