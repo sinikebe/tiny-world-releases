@@ -136,58 +136,6 @@
         "branch_id": "b-caddie-epicerie-des-pins-e429a94c71"
       }
     ],
-    "neobanque-emprunts": [
-      {
-        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-aacb292276bd",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-aacb292276bd/manifest.json",
-        "content_version": 615,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T13:41:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-aacb292276bd/TinyWorld-web.zip",
-        "web_sha256": "0d7914ec20d5581d30d24ceb84a568ce295b8f1fce26ca2ed5a7d477b0ea0ab6",
-        "branch_id": "b-neobanque-emprunts-f56ea8c752"
-      },
-      {
-        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-c0270c07ccb2",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-c0270c07ccb2/manifest.json",
-        "content_version": 597,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T12:00:55Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-c0270c07ccb2/TinyWorld-web.zip",
-        "web_sha256": "6d07a603f3fc65cf08b295476fdf6f113329a4e5104a707137e563799e86de2f",
-        "branch_id": "b-neobanque-emprunts-f56ea8c752"
-      },
-      {
-        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-9a47392a5c8b",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-9a47392a5c8b/manifest.json",
-        "content_version": 596,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T10:19:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-9a47392a5c8b/TinyWorld-web.zip",
-        "web_sha256": "c5a44151743789c164a7cf0f03dc509a44cd4edce47dc36c09d26724dcdf88a7",
-        "branch_id": "b-neobanque-emprunts-f56ea8c752"
-      },
-      {
-        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-abef6a94c7cf",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-abef6a94c7cf/manifest.json",
-        "content_version": 571,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:35:59Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-abef6a94c7cf/TinyWorld-web.zip",
-        "web_sha256": "dab62dfa26dcb7961a24163fa651dbd80aa04bbb9cc74fabe8f18f20de40ee1b",
-        "branch_id": "b-neobanque-emprunts-f56ea8c752"
-      },
-      {
-        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-49c20781e0b7",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-49c20781e0b7/manifest.json",
-        "content_version": 567,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:17:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-49c20781e0b7/TinyWorld-web.zip",
-        "web_sha256": "7167057b150c7ab067b58bf8435d26c2cff926d4bd61eb09c106db74a81fa962",
-        "branch_id": "b-neobanque-emprunts-f56ea8c752"
-      }
-    ],
     "151-ramasser-les-bouteilles": [
       {
         "tag": "snapshot-b-151-ramasser-les-bouteilles-6897c6d851-a419b6edfe1f",
