@@ -402,6 +402,16 @@
     ],
     "56-detection-tests": [
       {
+        "tag": "snapshot-b-56-detection-tests-4bf709affe-6d541032ff26",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-6d541032ff26/manifest.json",
+        "content_version": 609,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T15:38:00Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-6d541032ff26/TinyWorld-web.zip",
+        "web_sha256": "4f1deaed2165b42982dd15c76f1c85341ab67bea988b5924826adc595ed091b6",
+        "branch_id": "b-56-detection-tests-4bf709affe"
+      },
+      {
         "tag": "snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-detection-tests-4bf709affe-f26cdbc574c8/manifest.json",
         "content_version": 607,
