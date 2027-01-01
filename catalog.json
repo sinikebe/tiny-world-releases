@@ -128,6 +128,16 @@
     ],
     "neobanque-emprunts": [
       {
+        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-aacb292276bd",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-aacb292276bd/manifest.json",
+        "content_version": 615,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T13:41:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-aacb292276bd/TinyWorld-web.zip",
+        "web_sha256": "0d7914ec20d5581d30d24ceb84a568ce295b8f1fce26ca2ed5a7d477b0ea0ab6",
+        "branch_id": "b-neobanque-emprunts-f56ea8c752"
+      },
+      {
         "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-c0270c07ccb2",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-c0270c07ccb2/manifest.json",
         "content_version": 597,
@@ -165,16 +175,6 @@
         "released_at": "2027-01-01T04:17:24Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-49c20781e0b7/TinyWorld-web.zip",
         "web_sha256": "7167057b150c7ab067b58bf8435d26c2cff926d4bd61eb09c106db74a81fa962",
-        "branch_id": "b-neobanque-emprunts-f56ea8c752"
-      },
-      {
-        "tag": "snapshot-b-neobanque-emprunts-f56ea8c752-79814dc9f9f7",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-79814dc9f9f7/manifest.json",
-        "content_version": 566,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:00:29Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-neobanque-emprunts-f56ea8c752-79814dc9f9f7/TinyWorld-web.zip",
-        "web_sha256": "ece0da58b8fef7d58ba5b724db219c069ebd91176257b45f2f1d9af6a93074f8",
         "branch_id": "b-neobanque-emprunts-f56ea8c752"
       }
     ],
