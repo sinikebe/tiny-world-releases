@@ -313,6 +313,18 @@
         "web_sha256": "87332a741c965dd2fa2d34206730bcdeea615097c581bfa13f2efc26d482f901",
         "branch_id": "b-batir-sa-maison-aux-pins-4d5fa0f67f"
       }
+    ],
+    "fermier-aux-pins": [
+      {
+        "tag": "snapshot-b-fermier-aux-pins-26bea91c5f-b5c935ac1210",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-fermier-aux-pins-26bea91c5f-b5c935ac1210/manifest.json",
+        "content_version": 693,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T21:43:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-fermier-aux-pins-26bea91c5f-b5c935ac1210/TinyWorld-web.zip",
+        "web_sha256": "283d1c07cf64825107eeb8da49ecaaed5d68e075737e79d5b537b230d91d3283",
+        "branch_id": "b-fermier-aux-pins-26bea91c5f"
+      }
     ]
   }
 }
