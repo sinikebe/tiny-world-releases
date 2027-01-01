@@ -126,6 +126,16 @@
     ],
     "148-possessions-et-cles": [
       {
+        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-68ef08eff322",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-68ef08eff322/manifest.json",
+        "content_version": 705,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T19:30:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-68ef08eff322/TinyWorld-web.zip",
+        "web_sha256": "8b891551192a5a4139a56efa34fcd9a4696ae2560c3654031926210dee8d6850",
+        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
+      },
+      {
         "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-404223029f3a",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-404223029f3a/manifest.json",
         "content_version": 664,
@@ -163,16 +173,6 @@
         "released_at": "2027-01-01T14:05:27Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-87ef2f7139f4/TinyWorld-web.zip",
         "web_sha256": "4e4412f419cd04ae4e2834ced088cc4878c74e7e7c72a1de0249cbcf31e6231a",
-        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
-      },
-      {
-        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-4435599b7420",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-4435599b7420/manifest.json",
-        "content_version": 623,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T12:03:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-4435599b7420/TinyWorld-web.zip",
-        "web_sha256": "512aa5d46ffe48b3eadb9c782ad5a8f78310214865da91be7ff2e6d91a917fb0",
         "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
       }
     ],
