@@ -303,6 +303,18 @@
         "web_sha256": "0b3fd59f50689f3b899e7552c445ff34bff5a76cbc6d831d0ba456b03e3722b3",
         "branch_id": "b-cabane-dans-la-foret-des-pins-669c414d7b"
       }
+    ],
+    "195-escalier-metro-degage": [
+      {
+        "tag": "snapshot-b-195-escalier-metro-degage-a33949953a-e0fdb1224a5f",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-195-escalier-metro-degage-a33949953a-e0fdb1224a5f/manifest.json",
+        "content_version": 686,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T20:11:29Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-195-escalier-metro-degage-a33949953a-e0fdb1224a5f/TinyWorld-web.zip",
+        "web_sha256": "e40644702e5150f7665b5efe5da51165264f9dbf8cf990f9d20a4bd15776d81c",
+        "branch_id": "b-195-escalier-metro-degage-a33949953a"
+      }
     ]
   }
 }
