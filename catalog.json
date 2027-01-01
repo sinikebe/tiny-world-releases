@@ -216,6 +216,16 @@
     ],
     "56-docs-sans-build": [
       {
+        "tag": "snapshot-b-56-docs-sans-build-aeb6cafd7a-4766d6f0e5d9",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-docs-sans-build-aeb6cafd7a-4766d6f0e5d9/manifest.json",
+        "content_version": 559,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T03:11:40Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-docs-sans-build-aeb6cafd7a-4766d6f0e5d9/TinyWorld-web.zip",
+        "web_sha256": "2c00c1867c9b6f93393ce455284c9d8dd0e0915f8f9e2ac12801f08e0548dcb8",
+        "branch_id": "b-56-docs-sans-build-aeb6cafd7a"
+      },
+      {
         "tag": "snapshot-b-56-docs-sans-build-aeb6cafd7a-f56c252620fa",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-docs-sans-build-aeb6cafd7a-f56c252620fa/manifest.json",
         "content_version": 557,
