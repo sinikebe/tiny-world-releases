@@ -250,18 +250,6 @@
         "branch_id": "b-batir-sa-maison-aux-pins-4d5fa0f67f"
       }
     ],
-    "vitesse-des-jauges": [
-      {
-        "tag": "snapshot-b-vitesse-des-jauges-fd9d582b3e-05e0ef3ded69",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-vitesse-des-jauges-fd9d582b3e-05e0ef3ded69/manifest.json",
-        "content_version": 692,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T22:00:26Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-vitesse-des-jauges-fd9d582b3e-05e0ef3ded69/TinyWorld-web.zip",
-        "web_sha256": "65bc784d458037e495a9919646ed48064c5b3912e85b561701f4b5d032b89b07",
-        "branch_id": "b-vitesse-des-jauges-fd9d582b3e"
-      }
-    ],
     "musiciens-de-rue": [
       {
         "tag": "snapshot-b-musiciens-de-rue-ec1d7cd319-28f3baad3ea0",
