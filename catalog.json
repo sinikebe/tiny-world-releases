@@ -168,38 +168,6 @@
         "branch_id": "b-neobanque-emprunts-f56ea8c752"
       }
     ],
-    "151-cuisine-au-stand": [
-      {
-        "tag": "snapshot-b-151-cuisine-au-stand-a16970ff34-46401448be73",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-46401448be73/manifest.json",
-        "content_version": 603,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T12:56:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-46401448be73/TinyWorld-web.zip",
-        "web_sha256": "2a6846e01eb8e9c6a4a9ffcfcff8b9a3ff8ebf54fac351b6c5d090db6b181909",
-        "branch_id": "b-151-cuisine-au-stand-a16970ff34"
-      },
-      {
-        "tag": "snapshot-b-151-cuisine-au-stand-a16970ff34-340e47234c2b",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-340e47234c2b/manifest.json",
-        "content_version": 601,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T10:59:29Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-340e47234c2b/TinyWorld-web.zip",
-        "web_sha256": "5a3400626d5dfe3f1b5566ed4cd016880f0475003d3a60fcb75bda2021138cac",
-        "branch_id": "b-151-cuisine-au-stand-a16970ff34"
-      },
-      {
-        "tag": "snapshot-b-151-cuisine-au-stand-a16970ff34-28d4cdde66e2",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-28d4cdde66e2/manifest.json",
-        "content_version": 575,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T04:42:23Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-151-cuisine-au-stand-a16970ff34-28d4cdde66e2/TinyWorld-web.zip",
-        "web_sha256": "f5eadd7e5d14546a97af1e01c72924a56803720eaba27a909a60b3001cb57038",
-        "branch_id": "b-151-cuisine-au-stand-a16970ff34"
-      }
-    ],
     "151-ramasser-les-bouteilles": [
       {
         "tag": "snapshot-b-151-ramasser-les-bouteilles-6897c6d851-a419b6edfe1f",
