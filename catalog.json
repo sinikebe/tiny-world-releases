@@ -358,6 +358,16 @@
     ],
     "148-conduite-et-permis": [
       {
+        "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5/manifest.json",
+        "content_version": 681,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T14:53:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-25ab3fa98bc5/TinyWorld-web.zip",
+        "web_sha256": "0058382175bc6ad78a82b5583b27c81003058f104a43a89bb501bb37ffda7137",
+        "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
+      },
+      {
         "tag": "snapshot-b-148-conduite-et-permis-5970a6a0ae-c271a324a3be",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-conduite-et-permis-5970a6a0ae-c271a324a3be/manifest.json",
         "content_version": 634,
