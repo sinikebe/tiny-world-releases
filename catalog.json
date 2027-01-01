@@ -227,6 +227,18 @@
         "web_sha256": "7af80a2d5d3944ec46d30643b3336b57d90ab2d1d88670b46061695d3c3657dc",
         "branch_id": "b-148-conduite-et-permis-5970a6a0ae"
       }
+    ],
+    "utiliser-tout-dans-les-maisons": [
+      {
+        "tag": "snapshot-b-utiliser-tout-dans-les-maisons-f0e77daa8c-1fd285cb1f33",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-utiliser-tout-dans-les-maisons-f0e77daa8c-1fd285cb1f33/manifest.json",
+        "content_version": 761,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T23:58:54Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-utiliser-tout-dans-les-maisons-f0e77daa8c-1fd285cb1f33/TinyWorld-web.zip",
+        "web_sha256": "d7f39b3770f908e31afa34c8d78267b9f000990e7c2576d1652d374f4c39dcbf",
+        "branch_id": "b-utiliser-tout-dans-les-maisons-f0e77daa8c"
+      }
     ]
   }
 }
