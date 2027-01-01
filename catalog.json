@@ -304,6 +304,16 @@
     ],
     "195-escalier-metro-degage": [
       {
+        "tag": "snapshot-b-195-escalier-metro-degage-a33949953a-c3f258e6a4ec",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-195-escalier-metro-degage-a33949953a-c3f258e6a4ec/manifest.json",
+        "content_version": 687,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-01T21:25:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-195-escalier-metro-degage-a33949953a-c3f258e6a4ec/TinyWorld-web.zip",
+        "web_sha256": "6c26ed177c835f416d7922bb747c694559a2c41f232029e9bc90674daeacac9c",
+        "branch_id": "b-195-escalier-metro-degage-a33949953a"
+      },
+      {
         "tag": "snapshot-b-195-escalier-metro-degage-a33949953a-e0fdb1224a5f",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-195-escalier-metro-degage-a33949953a-e0fdb1224a5f/manifest.json",
         "content_version": 686,
