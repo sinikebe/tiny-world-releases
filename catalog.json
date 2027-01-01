@@ -398,18 +398,6 @@
         "branch_id": "b-56-detection-tests-4bf709affe"
       }
     ],
-    "56-simulations-longues": [
-      {
-        "tag": "snapshot-b-56-simulations-longues-d57f6cf9cb-b77074c16381",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-simulations-longues-d57f6cf9cb-b77074c16381/manifest.json",
-        "content_version": 606,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T14:52:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-56-simulations-longues-d57f6cf9cb-b77074c16381/TinyWorld-web.zip",
-        "web_sha256": "13937d40a89a6bd114a14d175c03233b6a416754ecd62e43a96133055cbdde86",
-        "branch_id": "b-56-simulations-longues-d57f6cf9cb"
-      }
-    ],
     "56-retour-tests": [
       {
         "tag": "snapshot-b-56-retour-tests-ddf9168cbd-3b34564906cf",
