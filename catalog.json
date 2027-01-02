@@ -227,6 +227,18 @@
         "web_sha256": "de57739893dcb21eab386d9a960c48d0d03a3635f504dc4113654fc011582ba4",
         "branch_id": "b-92-web-sans-copies-inutiles-f50acdc58e"
       }
+    ],
+    "recolte-tout-ou-rien": [
+      {
+        "tag": "snapshot-b-recolte-tout-ou-rien-9106b2c6c1-3d631e730bd8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-recolte-tout-ou-rien-9106b2c6c1-3d631e730bd8/manifest.json",
+        "content_version": 889,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T04:01:30Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-recolte-tout-ou-rien-9106b2c6c1-3d631e730bd8/TinyWorld-web.zip",
+        "web_sha256": "eb4f62ab3403a4266971168f9a0164319df234ccd1e4980dd7059acaa502d516",
+        "branch_id": "b-recolte-tout-ou-rien-9106b2c6c1"
+      }
     ]
   }
 }
