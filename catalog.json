@@ -150,6 +150,16 @@
     ],
     "visiteurs-et-cars": [
       {
+        "tag": "snapshot-b-visiteurs-et-cars-b6d289eb1e-8db2eb08cd19",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-8db2eb08cd19/manifest.json",
+        "content_version": 918,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T07:36:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-8db2eb08cd19/TinyWorld-web.zip",
+        "web_sha256": "400603afdbc43a00786ba97931b250a3f28f55618e8dddce50c005c6854b54c7",
+        "branch_id": "b-visiteurs-et-cars-b6d289eb1e"
+      },
+      {
         "tag": "snapshot-b-visiteurs-et-cars-b6d289eb1e-4fe30494bea0",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-4fe30494bea0/manifest.json",
         "content_version": 917,
