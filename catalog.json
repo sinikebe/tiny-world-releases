@@ -86,6 +86,16 @@
     ],
     "voitures-solides": [
       {
+        "tag": "snapshot-b-voitures-solides-d1bdd8f891-ff4638f2e5c2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-solides-d1bdd8f891-ff4638f2e5c2/manifest.json",
+        "content_version": 897,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T04:26:30Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-solides-d1bdd8f891-ff4638f2e5c2/TinyWorld-web.zip",
+        "web_sha256": "824ffa74a1ceee5394dd175a5e25c60873b21251e90013d9e3cdefa8df4bc685",
+        "branch_id": "b-voitures-solides-d1bdd8f891"
+      },
+      {
         "tag": "snapshot-b-voitures-solides-d1bdd8f891-0a81c3463c72",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-solides-d1bdd8f891-0a81c3463c72/manifest.json",
         "content_version": 783,
