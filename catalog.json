@@ -284,18 +284,6 @@
         "branch_id": "b-toilettes-bain-cuisine-cabane-1a627fb54d"
       }
     ],
-    "entrepot-des-pins": [
-      {
-        "tag": "snapshot-b-entrepot-des-pins-d9bd96009b-43942525de34",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-entrepot-des-pins-d9bd96009b-43942525de34/manifest.json",
-        "content_version": 766,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-02T01:05:28Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-entrepot-des-pins-d9bd96009b-43942525de34/TinyWorld-web.zip",
-        "web_sha256": "19f341eea126d553d3a88b14f5d35a6a1e3c4d012add489e24307517f96ff463",
-        "branch_id": "b-entrepot-des-pins-d9bd96009b"
-      }
-    ],
     "recettes-dans-la-maison-des-pins": [
       {
         "tag": "snapshot-b-recettes-dans-la-maison-des-pins-98c591c5df-00b7283b42af",
