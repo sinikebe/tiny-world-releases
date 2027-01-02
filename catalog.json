@@ -340,6 +340,16 @@
     ],
     "soigner-les-betes": [
       {
+        "tag": "snapshot-b-soigner-les-betes-8136830957-9d2c857b0ecc",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-soigner-les-betes-8136830957-9d2c857b0ecc/manifest.json",
+        "content_version": 790,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T03:26:54Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-soigner-les-betes-8136830957-9d2c857b0ecc/TinyWorld-web.zip",
+        "web_sha256": "9b236ab986f2b7bbf96861b808daf4779ae54d1790787b852f613bc249df29a6",
+        "branch_id": "b-soigner-les-betes-8136830957"
+      },
+      {
         "tag": "snapshot-b-soigner-les-betes-8136830957-b7fe102c97c0",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-soigner-les-betes-8136830957-b7fe102c97c0/manifest.json",
         "content_version": 782,
