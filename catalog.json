@@ -162,6 +162,16 @@
     ],
     "carte-lisible-et-zoom": [
       {
+        "tag": "snapshot-b-carte-lisible-et-zoom-ff0bce94bd-c6c9459d81f7",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-carte-lisible-et-zoom-ff0bce94bd-c6c9459d81f7/manifest.json",
+        "content_version": 925,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T12:40:28Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-carte-lisible-et-zoom-ff0bce94bd-c6c9459d81f7/TinyWorld-web.zip",
+        "web_sha256": "e1a0a0316722a6f24cdcbc345ec95a6db4a20d34314f2d5b93ddcf08cd1aa6ad",
+        "branch_id": "b-carte-lisible-et-zoom-ff0bce94bd"
+      },
+      {
         "tag": "snapshot-b-carte-lisible-et-zoom-ff0bce94bd-0134be916f16",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-carte-lisible-et-zoom-ff0bce94bd-0134be916f16/manifest.json",
         "content_version": 923,
