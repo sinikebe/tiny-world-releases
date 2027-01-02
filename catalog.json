@@ -251,6 +251,18 @@
         "web_sha256": "60d5b6cff5612cc3a41b0795772d8112bfdbc2adbc17c15385c192e522df9e98",
         "branch_id": "b-107-tests-sans-ecran-7dae2d8dbb"
       }
+    ],
+    "toilettes-bain-cuisine-cabane": [
+      {
+        "tag": "snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-dacf8ec036d0",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-dacf8ec036d0/manifest.json",
+        "content_version": 765,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T00:43:54Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-dacf8ec036d0/TinyWorld-web.zip",
+        "web_sha256": "592758bd6ab6f88956d053de5d29e3a9d1d7f8a396e8d237e586b0c263737623",
+        "branch_id": "b-toilettes-bain-cuisine-cabane-1a627fb54d"
+      }
     ]
   }
 }
