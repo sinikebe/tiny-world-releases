@@ -264,6 +264,16 @@
     ],
     "toilettes-bain-cuisine-cabane": [
       {
+        "tag": "snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-c5d20b979cc2",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-c5d20b979cc2/manifest.json",
+        "content_version": 774,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T01:27:25Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-c5d20b979cc2/TinyWorld-web.zip",
+        "web_sha256": "0fb591fd79906a7bf65cc999153a499c7a93d4b099acbbcd49dd132f1958a7a1",
+        "branch_id": "b-toilettes-bain-cuisine-cabane-1a627fb54d"
+      },
+      {
         "tag": "snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-dacf8ec036d0",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-toilettes-bain-cuisine-cabane-1a627fb54d-dacf8ec036d0/manifest.json",
         "content_version": 765,
