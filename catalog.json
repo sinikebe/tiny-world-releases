@@ -329,6 +329,18 @@
         "web_sha256": "1eaea720bd81e5760965aef94d9ffa561edcbb49979f79b7e56503532edf0914",
         "branch_id": "b-chemins-separes-aux-pins-96b5c983b3"
       }
+    ],
+    "soigner-les-betes": [
+      {
+        "tag": "snapshot-b-soigner-les-betes-8136830957-b7fe102c97c0",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-soigner-les-betes-8136830957-b7fe102c97c0/manifest.json",
+        "content_version": 782,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T02:02:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-soigner-les-betes-8136830957-b7fe102c97c0/TinyWorld-web.zip",
+        "web_sha256": "7e4396fd577b42eecc46ab56f4d83a993d87fc5aa4f116af9a6aaf1d68f36ced",
+        "branch_id": "b-soigner-les-betes-8136830957"
+      }
     ]
   }
 }
