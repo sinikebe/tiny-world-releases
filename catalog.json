@@ -72,58 +72,6 @@
         "branch_id": "b-passage-sans-foule-de25666ba6"
       }
     ],
-    "148-possessions-et-cles": [
-      {
-        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-e4f2e58d8992",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-e4f2e58d8992/manifest.json",
-        "content_version": 800,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-02T02:27:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-e4f2e58d8992/TinyWorld-web.zip",
-        "web_sha256": "b238760a10c582e165d7cd1d2b81e82fa35570ba1f5510e17405f890c2f8c467",
-        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
-      },
-      {
-        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-4efda4fffcaf",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-4efda4fffcaf/manifest.json",
-        "content_version": 790,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-02T01:12:25Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-4efda4fffcaf/TinyWorld-web.zip",
-        "web_sha256": "8a19d1f2d8f2965847ff22391cd7c77aa52ad97d2d31d01d44511a4566357707",
-        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
-      },
-      {
-        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-aceaa44653eb",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-aceaa44653eb/manifest.json",
-        "content_version": 783,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-02T00:14:26Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-aceaa44653eb/TinyWorld-web.zip",
-        "web_sha256": "4e2287d95376888798be1592a56808ccbeb72c503c832433d4c557cf60a9c675",
-        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
-      },
-      {
-        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-b83f34e8d4ba",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-b83f34e8d4ba/manifest.json",
-        "content_version": 782,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T23:50:56Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-b83f34e8d4ba/TinyWorld-web.zip",
-        "web_sha256": "894fa3db3983ee56d065168c176f306cae3d209d1b0b7d1f1adccb5437d09d29",
-        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
-      },
-      {
-        "tag": "snapshot-b-148-possessions-et-cles-9cc9737a0e-f1b9443c5d61",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-f1b9443c5d61/manifest.json",
-        "content_version": 781,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T22:50:26Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-148-possessions-et-cles-9cc9737a0e-f1b9443c5d61/TinyWorld-web.zip",
-        "web_sha256": "08ac3546d618e7dc9239c99ffee9d4d5c852605171ce068269e4a10b7bbc50df",
-        "branch_id": "b-148-possessions-et-cles-9cc9737a0e"
-      }
-    ],
     "169-demi-tour-impasse": [
       {
         "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-5f2b36ae4fbb",
