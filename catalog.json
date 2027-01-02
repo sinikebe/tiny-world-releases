@@ -147,6 +147,18 @@
         "web_sha256": "de57739893dcb21eab386d9a960c48d0d03a3635f504dc4113654fc011582ba4",
         "branch_id": "b-92-web-sans-copies-inutiles-f50acdc58e"
       }
+    ],
+    "usure-batteries": [
+      {
+        "tag": "snapshot-b-usure-batteries-237627f9fc-26750685cafe",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-usure-batteries-237627f9fc-26750685cafe/manifest.json",
+        "content_version": 923,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T11:55:27Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-usure-batteries-237627f9fc-26750685cafe/TinyWorld-web.zip",
+        "web_sha256": "3d13287a8a3cfe32183f4424834cc4c4c521dc45ec9892b61c0f07d27f65db1e",
+        "branch_id": "b-usure-batteries-237627f9fc"
+      }
     ]
   }
 }
