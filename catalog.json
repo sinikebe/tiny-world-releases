@@ -150,6 +150,16 @@
     ],
     "visiteurs-et-cars": [
       {
+        "tag": "snapshot-b-visiteurs-et-cars-b6d289eb1e-3687c3b0f24e",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-3687c3b0f24e/manifest.json",
+        "content_version": 921,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T10:39:02Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-3687c3b0f24e/TinyWorld-web.zip",
+        "web_sha256": "2bdec94148bb9f1dec3695406a3c68f34a051f885fc95f6a0623384ba056b887",
+        "branch_id": "b-visiteurs-et-cars-b6d289eb1e"
+      },
+      {
         "tag": "snapshot-b-visiteurs-et-cars-b6d289eb1e-b08b08e0c0cf",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-b08b08e0c0cf/manifest.json",
         "content_version": 920,
@@ -187,16 +197,6 @@
         "released_at": "2027-01-02T06:37:26Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-4fe30494bea0/TinyWorld-web.zip",
         "web_sha256": "38645e2fc2b67ec835bd509fda56bd93b77ab6f091779eba9d7e78d81fe2a330",
-        "branch_id": "b-visiteurs-et-cars-b6d289eb1e"
-      },
-      {
-        "tag": "snapshot-b-visiteurs-et-cars-b6d289eb1e-526f91c6eadd",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-526f91c6eadd/manifest.json",
-        "content_version": 916,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-02T06:30:24Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-526f91c6eadd/TinyWorld-web.zip",
-        "web_sha256": "6ab9ab3a902e4e1c009fbf9d3f1da66598ff04ef0929139a916f2f12e8de18b1",
         "branch_id": "b-visiteurs-et-cars-b6d289eb1e"
       }
     ]
