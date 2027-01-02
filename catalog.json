@@ -297,6 +297,18 @@
         "web_sha256": "83da9ac74b43476d9857f0c7a99c7795585b1ba4af0a627d978221b38a4aec05",
         "branch_id": "b-tracteur-aux-pins-e01df3da81"
       }
+    ],
+    "chemins-separes-aux-pins": [
+      {
+        "tag": "snapshot-b-chemins-separes-aux-pins-96b5c983b3-ff3217a9adbc",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-chemins-separes-aux-pins-96b5c983b3-ff3217a9adbc/manifest.json",
+        "content_version": 779,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T01:41:56Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-chemins-separes-aux-pins-96b5c983b3-ff3217a9adbc/TinyWorld-web.zip",
+        "web_sha256": "1eaea720bd81e5760965aef94d9ffa561edcbb49979f79b7e56503532edf0914",
+        "branch_id": "b-chemins-separes-aux-pins-96b5c983b3"
+      }
     ]
   }
 }
