@@ -147,6 +147,18 @@
         "web_sha256": "de57739893dcb21eab386d9a960c48d0d03a3635f504dc4113654fc011582ba4",
         "branch_id": "b-92-web-sans-copies-inutiles-f50acdc58e"
       }
+    ],
+    "visiteurs-et-cars": [
+      {
+        "tag": "snapshot-b-visiteurs-et-cars-b6d289eb1e-526f91c6eadd",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-526f91c6eadd/manifest.json",
+        "content_version": 916,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T06:30:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-visiteurs-et-cars-b6d289eb1e-526f91c6eadd/TinyWorld-web.zip",
+        "web_sha256": "6ab9ab3a902e4e1c009fbf9d3f1da66598ff04ef0929139a916f2f12e8de18b1",
+        "branch_id": "b-visiteurs-et-cars-b6d289eb1e"
+      }
     ]
   }
 }
