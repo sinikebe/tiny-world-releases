@@ -330,6 +330,16 @@
     ],
     "murs-visibles": [
       {
+        "tag": "snapshot-b-murs-visibles-8463f8df97-13e5903a6523",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-murs-visibles-8463f8df97-13e5903a6523/manifest.json",
+        "content_version": 784,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T03:34:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-murs-visibles-8463f8df97-13e5903a6523/TinyWorld-web.zip",
+        "web_sha256": "9734d42b714db257405d88d64d7120a2dac82a6a2b5c7f184f69c34740b655ff",
+        "branch_id": "b-murs-visibles-8463f8df97"
+      },
+      {
         "tag": "snapshot-b-murs-visibles-8463f8df97-80a878d3f56b",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-murs-visibles-8463f8df97-80a878d3f56b/manifest.json",
         "content_version": 773,
