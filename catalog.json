@@ -126,6 +126,16 @@
     ],
     "169-demi-tour-impasse": [
       {
+        "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-5f2b36ae4fbb",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-5f2b36ae4fbb/manifest.json",
+        "content_version": 853,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T02:40:26Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-5f2b36ae4fbb/TinyWorld-web.zip",
+        "web_sha256": "1543164ccb088a988d59f979dd01cc5e71181f3219958c190cf51eef05f32602",
+        "branch_id": "b-169-demi-tour-impasse-9e273bc3f2"
+      },
+      {
         "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-2a22529288dd",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-2a22529288dd/manifest.json",
         "content_version": 832,
@@ -163,16 +173,6 @@
         "released_at": "2027-01-01T22:48:57Z",
         "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-6d094bb76937/TinyWorld-web.zip",
         "web_sha256": "07fdf9b027a197d87d6b61b0bc4d9c452c6d6ae7796b073c62332130d6727e61",
-        "branch_id": "b-169-demi-tour-impasse-9e273bc3f2"
-      },
-      {
-        "tag": "snapshot-b-169-demi-tour-impasse-9e273bc3f2-a2fa5b79e452",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-a2fa5b79e452/manifest.json",
-        "content_version": 766,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-01T20:40:57Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-169-demi-tour-impasse-9e273bc3f2-a2fa5b79e452/TinyWorld-web.zip",
-        "web_sha256": "f9f9bedd1b208650c198b91c7018391757a0f5e8cd72e794a5c107f8766418b1",
         "branch_id": "b-169-demi-tour-impasse-9e273bc3f2"
       }
     ],
