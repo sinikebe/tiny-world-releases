@@ -307,6 +307,18 @@
         "web_sha256": "784689302c1168380104087038b38e9b8b3a6e43d266ab8aa3203041ab0f2f5e",
         "branch_id": "b-voitures-solides-d1bdd8f891"
       }
+    ],
+    "tracteur-aux-pins": [
+      {
+        "tag": "snapshot-b-tracteur-aux-pins-e01df3da81-f273dcec81b8",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tracteur-aux-pins-e01df3da81-f273dcec81b8/manifest.json",
+        "content_version": 774,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T01:34:57Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tracteur-aux-pins-e01df3da81-f273dcec81b8/TinyWorld-web.zip",
+        "web_sha256": "83da9ac74b43476d9857f0c7a99c7795585b1ba4af0a627d978221b38a4aec05",
+        "branch_id": "b-tracteur-aux-pins-e01df3da81"
+      }
     ]
   }
 }
