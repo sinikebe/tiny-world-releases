@@ -118,6 +118,16 @@
     ],
     "tracteur-aux-pins": [
       {
+        "tag": "snapshot-b-tracteur-aux-pins-e01df3da81-a36318863e11",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tracteur-aux-pins-e01df3da81-a36318863e11/manifest.json",
+        "content_version": 882,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T03:56:00Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tracteur-aux-pins-e01df3da81-a36318863e11/TinyWorld-web.zip",
+        "web_sha256": "c47c36a0da2b1f563d53ae64539eaeb960fcbf29e7586c9f32949dc15262b639",
+        "branch_id": "b-tracteur-aux-pins-e01df3da81"
+      },
+      {
         "tag": "snapshot-b-tracteur-aux-pins-e01df3da81-73d75f6e7848",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-tracteur-aux-pins-e01df3da81-73d75f6e7848/manifest.json",
         "content_version": 775,
