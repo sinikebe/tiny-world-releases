@@ -204,18 +204,6 @@
         "branch_id": "b-murs-visibles-8463f8df97"
       }
     ],
-    "moudre-au-moulin": [
-      {
-        "tag": "snapshot-b-moudre-au-moulin-994e4c7e77-957203f2a259",
-        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-moudre-au-moulin-994e4c7e77-957203f2a259/manifest.json",
-        "content_version": 795,
-        "version_name": "0.2.0",
-        "released_at": "2027-01-02T03:27:54Z",
-        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-moudre-au-moulin-994e4c7e77-957203f2a259/TinyWorld-web.zip",
-        "web_sha256": "f1915e82d20ba2bfc079bb14bd4d62111d47099b58ffe7b31beaae68d98f8af1",
-        "branch_id": "b-moudre-au-moulin-994e4c7e77"
-      }
-    ],
     "92-web-sans-copies-inutiles": [
       {
         "tag": "snapshot-b-92-web-sans-copies-inutiles-f50acdc58e-4e1aafee6bcb",
