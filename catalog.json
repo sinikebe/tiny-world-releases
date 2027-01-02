@@ -295,6 +295,18 @@
         "web_sha256": "e2afabfd6da90ef1d665f4b95727be647b41efb3a7eb8b6350dc42efb0ea6baf",
         "branch_id": "b-recettes-dans-la-maison-des-pins-98c591c5df"
       }
+    ],
+    "voitures-solides": [
+      {
+        "tag": "snapshot-b-voitures-solides-d1bdd8f891-24b9ec15e7dc",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-solides-d1bdd8f891-24b9ec15e7dc/manifest.json",
+        "content_version": 763,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T01:32:55Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-solides-d1bdd8f891-24b9ec15e7dc/TinyWorld-web.zip",
+        "web_sha256": "784689302c1168380104087038b38e9b8b3a6e43d266ab8aa3203041ab0f2f5e",
+        "branch_id": "b-voitures-solides-d1bdd8f891"
+      }
     ]
   }
 }
