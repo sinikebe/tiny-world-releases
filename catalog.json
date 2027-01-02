@@ -159,6 +159,18 @@
         "web_sha256": "3d13287a8a3cfe32183f4424834cc4c4c521dc45ec9892b61c0f07d27f65db1e",
         "branch_id": "b-usure-batteries-237627f9fc"
       }
+    ],
+    "carte-lisible-et-zoom": [
+      {
+        "tag": "snapshot-b-carte-lisible-et-zoom-ff0bce94bd-0134be916f16",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-carte-lisible-et-zoom-ff0bce94bd-0134be916f16/manifest.json",
+        "content_version": 923,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T12:26:26Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-carte-lisible-et-zoom-ff0bce94bd-0134be916f16/TinyWorld-web.zip",
+        "web_sha256": "b2845316a89ff8a42d15abbf434470ef4e8e9842529cf1985122a92deb024f69",
+        "branch_id": "b-carte-lisible-et-zoom-ff0bce94bd"
+      }
     ]
   }
 }
