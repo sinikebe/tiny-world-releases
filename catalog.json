@@ -242,6 +242,16 @@
     ],
     "recettes-dans-la-maison-des-pins": [
       {
+        "tag": "snapshot-b-recettes-dans-la-maison-des-pins-98c591c5df-14d5c92b7721",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-recettes-dans-la-maison-des-pins-98c591c5df-14d5c92b7721/manifest.json",
+        "content_version": 784,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T03:24:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-recettes-dans-la-maison-des-pins-98c591c5df-14d5c92b7721/TinyWorld-web.zip",
+        "web_sha256": "34e87cec4fce24187a1b9876f3d3404ceb194e5e6c9d0e862100a86767031ee5",
+        "branch_id": "b-recettes-dans-la-maison-des-pins-98c591c5df"
+      },
+      {
         "tag": "snapshot-b-recettes-dans-la-maison-des-pins-98c591c5df-b04fca121c22",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-recettes-dans-la-maison-des-pins-98c591c5df-b04fca121c22/manifest.json",
         "content_version": 777,
