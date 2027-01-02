@@ -171,6 +171,18 @@
         "web_sha256": "b2845316a89ff8a42d15abbf434470ef4e8e9842529cf1985122a92deb024f69",
         "branch_id": "b-carte-lisible-et-zoom-ff0bce94bd"
       }
+    ],
+    "voitures-garees-reelles": [
+      {
+        "tag": "snapshot-b-voitures-garees-reelles-102b5b37d1-bb2db482a578",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-garees-reelles-102b5b37d1-bb2db482a578/manifest.json",
+        "content_version": 923,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T12:33:54Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-garees-reelles-102b5b37d1-bb2db482a578/TinyWorld-web.zip",
+        "web_sha256": "3b6d47f81f89d31f8d7e558cda1bdd638346c0f3416cc33d0012d546dce119e0",
+        "branch_id": "b-voitures-garees-reelles-102b5b37d1"
+      }
     ]
   }
 }
