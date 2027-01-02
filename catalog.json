@@ -152,6 +152,16 @@
     ],
     "voitures-garees-reelles": [
       {
+        "tag": "snapshot-b-voitures-garees-reelles-102b5b37d1-1c0785d6c568",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-garees-reelles-102b5b37d1-1c0785d6c568/manifest.json",
+        "content_version": 949,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T13:38:24Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-garees-reelles-102b5b37d1-1c0785d6c568/TinyWorld-web.zip",
+        "web_sha256": "4b37f5f94ebe0b3568a491b96da817be369cd96a063d3f7fee176b07b5674552",
+        "branch_id": "b-voitures-garees-reelles-102b5b37d1"
+      },
+      {
         "tag": "snapshot-b-voitures-garees-reelles-102b5b37d1-0a2edac67959",
         "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-voitures-garees-reelles-102b5b37d1-0a2edac67959/manifest.json",
         "content_version": 924,
