@@ -213,6 +213,18 @@
         "web_sha256": "3b6d47f81f89d31f8d7e558cda1bdd638346c0f3416cc33d0012d546dce119e0",
         "branch_id": "b-voitures-garees-reelles-102b5b37d1"
       }
+    ],
+    "habitants-en-metro": [
+      {
+        "tag": "snapshot-b-habitants-en-metro-d372ddbd4b-02f56d1c925d",
+        "manifest_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-habitants-en-metro-d372ddbd4b-02f56d1c925d/manifest.json",
+        "content_version": 923,
+        "version_name": "0.2.0",
+        "released_at": "2027-01-02T13:18:29Z",
+        "web_url": "https://github.com/sinikebe/tiny-world-releases/releases/download/snapshot-b-habitants-en-metro-d372ddbd4b-02f56d1c925d/TinyWorld-web.zip",
+        "web_sha256": "1686513ea5e363c65bdbf2f19bf7816b2d6048dd9d37b7594a7058bc560aa0e2",
+        "branch_id": "b-habitants-en-metro-d372ddbd4b"
+      }
     ]
   }
 }
